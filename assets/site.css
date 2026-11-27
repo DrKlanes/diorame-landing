@@ -472,6 +472,9 @@ button { font: inherit; color: inherit; background: none; border: 0; }
   font-family: var(--f-num); font-size: var(--t-12); letter-spacing: .02em; color: rgba(255,255,255,.55);
 }
 .col-base a { color: rgba(255,255,255,.8); text-decoration: underline; text-underline-offset: 3px; }
+.col-base .privacy { flex-basis: 100%; }
+.col-base .privacy summary { display: inline-block; cursor: pointer; color: rgba(255,255,255,.8); text-decoration: underline; text-underline-offset: 3px; padding-block: 6px; }
+.col-base .privacy p { max-width: 62ch; margin-top: 4px; line-height: 1.6; color: rgba(255,255,255,.7); }
 @media (max-width: 860px) { .col-who, .col-links { grid-column: 1 / -1; } }
 
 /* ==========================================================================
