@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=25">
+  <link rel="stylesheet" href="../assets/site.css?v=26">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -189,7 +189,7 @@
       "name": "¿Cuáles son los movimientos de cámara?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once: Avance, Espiral, Yoyo, Pulso, Giro, Arco, Grúa, Travelling, Órbita, Zoom y Narrativa. Todos usan la profundidad real de tus capas. Puedes añadir cámara en mano en tres intensidades y ajustar la velocidad general."
+        "text": "Hay 12 presets. El primero, Plana, es estático: tu escena de frente, como en Dibujo. Los otros 11 se mueven: Avance, Espiral, Yoyo, Pulso, Giro, Arco, Grúa, Travelling, Órbita, Zoom y Narrativa. Estos usan la profundidad real de tus capas y admiten cámara en mano en tres intensidades y ajuste de velocidad."
       }
     },
     {
@@ -206,6 +206,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Trece: Super Riso, trama riso, pixel art, profundidad de campo, grano de película, aberración cromática, niebla, brillo, viñeta, distorsión de lente, partículas, grunge y vibración de línea. Todos ajustables y combinables."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo usar los efectos sin el movimiento 3D?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con Plana, el primer preset de Cine. Tu escena se ve de frente y quieta, como en Dibujo, píxel a píxel: sin perspectiva ni paralaje. Y encima, los efectos de Cine, todos: Super Riso (riso, fotocopia y stencil), grano, pixel art, distorsión de lente y el resto. Encuadras con el desplazamiento y el zoom de Dibujo y exportas una ilustración plana con acabado riso o fotocopia."
       }
     },
     {
@@ -229,7 +237,7 @@
       "name": "¿Qué es Super Riso?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Un efecto del modo Cine que da a tu escena el aspecto de una impresión hecha a mano, en tiempo real y con tres técnicas: Riso, Fotocopia y Stencil. Se aplica a cada fotograma mientras la cámara se mueve, así que también funciona con tus animaciones. Comparten estilos de un clic, ajustes de impresión, reimpresión animada de 4 a 12 fps y exportación a calidad completa. En iPad se aligera solo."
+        "text": "Un efecto del modo Cine que da a tu escena el aspecto de una impresión hecha a mano, en tiempo real y con tres técnicas: Riso, Fotocopia y Stencil. Se aplica a cada fotograma, con la cámara en movimiento o quieta en Plana, así que también funciona con tus animaciones. Comparten estilos de un clic, ajustes de impresión, reimpresión animada de 4 a 12 fps y exportación a calidad completa. En iPad se aligera solo."
       }
     },
     {
@@ -400,7 +408,7 @@
         <ul class="rv">
           <li><b>0 €</b><span>Ahora y siempre. Sin cuenta, sin trucos.</span></li>
           <li><b>2</b><span>herramientas de dibujo: Blob y Brush.</span></li>
-          <li><b>11</b><span>movimientos de cámara con parallax real.</span></li>
+          <li><b>12</b><span>presets de cámara: Plana, quieta, y 11 con parallax real.</span></li>
           <li><b>13</b><span>efectos de cine, del grano a la niebla.</span></li>
           <li><b>3</b><span>técnicas de impresión: riso, fotocopia y stencil.</span></li>
         </ul>
@@ -509,10 +517,11 @@
 
         <div class="grid cine-grid">
           <div class="cine-col rv">
-            <h3 class="h-3">11 movimientos de cámara</h3>
+            <h3 class="h-3">12 presets de cámara</h3>
             <ul class="cams">
-              <li>Avance</li><li>Espiral</li><li>Yoyo</li><li>Pulso</li><li>Giro</li><li>Arco</li><li>Grúa</li><li>Travelling</li><li>Órbita</li><li>Zoom</li><li class="is-star">Narrativa</li>
+              <li class="is-flat">Plana</li><li>Avance</li><li>Espiral</li><li>Yoyo</li><li>Pulso</li><li>Giro</li><li>Arco</li><li>Grúa</li><li>Travelling</li><li>Órbita</li><li>Zoom</li><li class="is-star">Narrativa</li>
             </ul>
+            <p class="cine-star"><span class="hand">Plana</span> no se mueve: tu escena de frente, como en Dibujo, con todos los efectos. Para una ilustración fija con acabado riso o fotocopia, sin perspectiva ni paralaje.</p>
             <p class="cine-star"><span class="hand">Narrativa</span> lee tus capas y compone sola un travelling de fondo a frente, deteniéndose en cada una. El foco viaja con la cámara. Un clic.</p>
           </div>
           <div class="cine-col rv">
@@ -585,7 +594,7 @@
           <article class="door rv">
             <svg class="door-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="2"/><path d="M9.5 8V6.5c0-.28.22-.5.5-.5h4c.28 0 .5.22.5.5V8"/><circle cx="12" cy="13.5" r="2.5"/></svg>
             <h3 class="h-3">Dentro de Diorame, en Cine</h3>
-            <p>Super Riso es uno de los efectos del modo Cine. Se aplica a cada fotograma mientras la cámara se mueve, así que tu escena y tu animación salen impresas. Con reimpresión animada de 4 a 12 fps, como un stop motion, y exportación a PNG HQ, MP4 y GIF a calidad completa.</p>
+            <p>Super Riso es uno de los efectos del modo Cine. Se aplica a cada fotograma, con la cámara en movimiento o quieta en Plana, así que tu escena y tu animación salen impresas. Con reimpresión animada de 4 a 12 fps, como un stop motion, y exportación a PNG HQ, MP4 y GIF a calidad completa.</p>
           </article>
           <article class="door rv">
             <img class="door-ico door-ico--img" src="../assets/img/super-riso-mascota.webp" width="320" height="408" alt="" loading="lazy">
@@ -746,7 +755,7 @@
             <h3 class="faq-gname">Cine</h3>
             <details class="qa">
               <summary><span>¿Cuáles son los movimientos de cámara?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Once: Avance, Espiral, Yoyo, Pulso, Giro, Arco, Grúa, Travelling, Órbita, Zoom y Narrativa. Todos usan la profundidad real de tus capas. Puedes añadir cámara en mano en tres intensidades y ajustar la velocidad general.</p></div></div>
+              <div class="qa-a"><div><p>Hay 12 presets. El primero, Plana, es estático: tu escena de frente, como en Dibujo. Los otros 11 se mueven: Avance, Espiral, Yoyo, Pulso, Giro, Arco, Grúa, Travelling, Órbita, Zoom y Narrativa. Estos usan la profundidad real de tus capas y admiten cámara en mano en tres intensidades y ajuste de velocidad.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>¿Qué es la cámara Narrativa?</span><i aria-hidden="true"></i></summary>
@@ -755,6 +764,10 @@
             <details class="qa">
               <summary><span>¿Qué efectos incluye?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Trece: Super Riso, trama riso, pixel art, profundidad de campo, grano de película, aberración cromática, niebla, brillo, viñeta, distorsión de lente, partículas, grunge y vibración de línea. Todos ajustables y combinables.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo usar los efectos sin el movimiento 3D?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí, con Plana, el primer preset de Cine. Tu escena se ve de frente y quieta, como en Dibujo, píxel a píxel: sin perspectiva ni paralaje. Y encima, los efectos de Cine, todos: Super Riso (riso, fotocopia y stencil), grano, pixel art, distorsión de lente y el resto. Encuadras con el desplazamiento y el zoom de Dibujo y exportas una ilustración plana con acabado riso o fotocopia.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>¿Qué es el modo Pixel Art?</span><i aria-hidden="true"></i></summary>
@@ -769,7 +782,7 @@
             <h3 class="faq-gname">Super Riso e impresión</h3>
             <details class="qa">
               <summary><span>¿Qué es Super Riso?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Un efecto del modo Cine que da a tu escena el aspecto de una impresión hecha a mano, en tiempo real y con tres técnicas: Riso, Fotocopia y Stencil. Se aplica a cada fotograma mientras la cámara se mueve, así que también funciona con tus animaciones. Comparten estilos de un clic, ajustes de impresión, reimpresión animada de 4 a 12 fps y exportación a calidad completa. En iPad se aligera solo.</p></div></div>
+              <div class="qa-a"><div><p>Un efecto del modo Cine que da a tu escena el aspecto de una impresión hecha a mano, en tiempo real y con tres técnicas: Riso, Fotocopia y Stencil. Se aplica a cada fotograma, con la cámara en movimiento o quieta en Plana, así que también funciona con tus animaciones. Comparten estilos de un clic, ajustes de impresión, reimpresión animada de 4 a 12 fps y exportación a calidad completa. En iPad se aligera solo.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>¿Puedo hacer ilustración estilo risografía?</span><i aria-hidden="true"></i></summary>
