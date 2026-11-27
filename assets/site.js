@@ -15,7 +15,7 @@
   var share = document.getElementById('share-btn');
   if (share) {
     share.addEventListener('click', function () {
-      var url = 'https://diorame.com/';
+      var url = 'https://diorame.com/?utm_source=lp_share&utm_medium=share&utm_campaign=lp_share';
       var done = function () {
         var label = share.firstChild;
         label.textContent = share.dataset.done + ' ';

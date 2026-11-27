@@ -28,10 +28,15 @@
   <noscript><p><a href="/en/">English</a> · <a href="/es/">Español</a></p></noscript>
   <script>
     (function () {
-      var saved = localStorage.getItem('diorame-lang');
-      var lang = saved || (navigator.language || navigator.userLanguage || 'en');
-      var target = lang.toLowerCase().startsWith('es') ? '/es/' : '/en/';
-      window.location.replace(target);
+      /* Storage bloqueado lanza al tocarlo: nada de esto puede frenar el redirect. */
+      var saved = null;
+      try { saved = localStorage.getItem('diorame-lang'); } catch (e) {}
+      var lang = saved || navigator.language || navigator.userLanguage || 'en';
+      var target = lang.toLowerCase().indexOf('es') === 0 ? '/es/' : '/en/';
+      /* El redirect pisa document.referrer: se guarda el original ('' si no hay)
+         para que la página de destino lo lea una vez. */
+      try { sessionStorage.setItem('diorame-entry-ref', document.referrer); } catch (e) {}
+      window.location.replace(target + window.location.search + window.location.hash);
     })();
   </script>
 </body>
