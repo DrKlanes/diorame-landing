@@ -766,3 +766,59 @@ body { transition: background-color .5s ease; }
 .cine-more { margin-top: clamp(28px, 3vw, 40px); }
 .cine-more .link { font-size: var(--t-14); font-weight: 600; color: var(--purple-l); }
 .cine-more .link:hover, .cine-more .link:focus-visible { color: #fff; }
+
+/* ---------- Formas perfectas (Dibuja): demo en bucle ---------- */
+.qs { margin-top: clamp(56px, 7vw, 104px); }
+.qs-grid { align-items: center; row-gap: 32px; }
+.qs-demo { grid-column: 1 / span 7; margin: 0; }
+.qs-copy { grid-column: 9 / span 4; }
+.qs-copy .h-2 { margin-bottom: 14px; }
+.qs-copy .lead { font-size: var(--t-18); margin-bottom: 22px; }
+.qs-copy .steps { gap: 14px; font-size: var(--t-16); }
+.qs-copy .steps li { padding-left: 48px; }
+.qs-copy .steps li::before { width: 32px; height: 32px; top: -3px; }
+.qs-note { margin-top: 20px; font-size: var(--t-14); color: var(--ink-3); max-width: 46ch; }
+.qs-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.qs-card {
+  position: relative; background: rgba(255, 255, 255, .55); border: 1.5px solid var(--ink); border-radius: var(--r-md);
+  box-shadow: var(--shadow-print); padding: 10px 10px 6px;
+}
+.qs-card svg { width: 100%; height: auto; overflow: visible; }
+.qs-name { font-family: var(--f-num); font-size: var(--t-12); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.qs-hand, .qs-snap, .qs-perf { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.qs-hand { stroke: var(--ink-2); stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.qs-ring { fill: none; stroke: var(--purple); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transform-box: fill-box; transform-origin: center; transform: rotate(-90deg); }
+.qs-snap { stroke: var(--purple); stroke-width: 3.5; opacity: 0; }
+.qs-perf { stroke: var(--purple-d); stroke-width: 3.5; opacity: 0; }
+.qs-tag { font-family: var(--f-num); font-size: 14px; font-weight: 600; fill: var(--purple-d); opacity: 0; }
+.qs-cap { display: grid; margin-top: 18px; font-family: var(--f-hand); font-size: var(--t-28); line-height: 1.1; color: var(--ink); text-align: center; min-height: 1.2em; }
+.qs-cap > span { grid-area: 1 / 1; opacity: 0; }
+.qs-key {
+  display: inline-block; font-family: var(--f-num); font-size: .6em; font-weight: 600; padding: .1em .55em; border: 1.5px solid var(--ink);
+  border-radius: 8px; box-shadow: 2px 2px 0 var(--ink); background: #fff; vertical-align: .12em;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .qs-hand { animation: qsHand 9s linear infinite; }
+  .qs-ring { animation: qsRing 9s linear infinite; }
+  .qs-snap { animation: qsSnap 9s steps(1, end) infinite; }
+  .qs-perf, .qs-tag { animation: qsPerf 9s steps(1, end) infinite; }
+  .qs-cap .c1 { animation: qsC1 9s steps(1, end) infinite; }
+  .qs-cap .c2 { animation: qsC2 9s steps(1, end) infinite; }
+  .qs-cap .c3 { animation: qsC3 9s steps(1, end) infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qs-hand { stroke-dashoffset: 0; stroke-dasharray: none; stroke: var(--ink-3); stroke-width: 2; }
+  .qs-perf, .qs-tag { opacity: 1; }
+  .qs-cap .c3 { opacity: 1; }
+}
+@keyframes qsHand { 0% { stroke-dashoffset: 1; opacity: 1; } 22% { stroke-dashoffset: 0; opacity: 1; } 40% { stroke-dashoffset: 0; opacity: 1; } 41%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes qsRing { 0%, 21% { opacity: 0; stroke-dashoffset: 1; } 22% { opacity: 1; stroke-dashoffset: 1; } 40% { opacity: 1; stroke-dashoffset: 0; } 41%, 100% { opacity: 0; stroke-dashoffset: 0; } }
+@keyframes qsSnap { 0%, 40% { opacity: 0; } 41%, 65% { opacity: 1; } 66%, 100% { opacity: 0; } }
+@keyframes qsPerf { 0%, 65% { opacity: 0; } 66%, 95% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@keyframes qsC1 { 0%, 40% { opacity: 1; } 41%, 100% { opacity: 0; } }
+@keyframes qsC2 { 0%, 40% { opacity: 0; } 41%, 65% { opacity: 1; } 66%, 100% { opacity: 0; } }
+@keyframes qsC3 { 0%, 65% { opacity: 0; } 66%, 95% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@media (max-width: 960px) {
+  .qs-demo, .qs-copy { grid-column: 1 / -1; }
+  .qs-cap { font-size: var(--t-22); }
+}
