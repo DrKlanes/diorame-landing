@@ -1,0 +1,16 @@
+# CLAUDE.md (landing)
+
+Static bilingual site (ES/EN) for Diorame. Read `README.md` first: it lists the pages, the structure, the deploy and the copy rules.
+
+## Documentation rule
+
+A change is not done without its docs in the same commit. When a commit adds, renames or removes a page, an asset folder, a deploy step or a copy rule, `README.md` (and this file, if the rule changes) is updated in that same commit, together with `sitemap.xml`, the footer links and the language switcher.
+
+The closing message of every task states which docs were touched, or says explicitly that none needed to be.
+
+## Working rules
+
+- Describe app behaviour only after checking it in the app's code (`../app`, and its `REFERENCE.md` / `CLAUDE.md`).
+- Both languages ship together, ES first. Bump `?v=N` of `assets/site.css` in every page when the stylesheet changes.
+- Copy: Spanish of Spain, no long dash, Diorame is free forever, no version numbers.
+- Commit style: `feat:`, `fix:`, `docs:`, `chore:`. Push to `main` deploys.
