@@ -867,7 +867,6 @@ body { transition: background-color .5s ease; }
 .chip-list .chip-kofi { padding-left: 52px; color: var(--ink); font-weight: 600; }
 .chip-list .chip-kofi::before { display: none; }
 .chip-kofi img { position: absolute; left: 0; top: .05em; width: 40px; height: auto; transform: rotate(-6deg); }
-.ig-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; color: var(--purple-d); }
-.ig-link svg { width: 18px; height: 18px; flex-shrink: 0; }
-.ig-link b { color: inherit; }
-@media (hover: hover) { .ig-link:hover { color: var(--purple); } }
+.nav-ig { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; color: var(--ink-2); }
+.nav-ig svg { width: 20px; height: 20px; }
+@media (hover: hover) { .nav-ig:hover { color: var(--purple); } }
