@@ -233,13 +233,19 @@ button { font: inherit; color: inherit; background: none; border: 0; }
 @media (hover: hover) { .marquee:hover .marquee-track { animation-play-state: paused; } }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
-/* En móvil Diorame no se abre: se ofrece enviarse el enlace */
+/* En móvil (< 768px, el mismo corte que la app) Diorame no se abre: se ofrece enviarse el enlace,
+   con el motivo (iconos tablet + ordenador) pegado al botón. */
 .only-mobile { display: none; }
-@media (max-width: 700px) {
+.share-wrap { display: none; }
+@media (max-width: 767px) {
   .only-mobile { display: inline-flex; }
   .no-mobile { display: none !important; }
+  .share-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
 }
-.mobile-note { margin-top: 14px; font-size: var(--t-14); color: var(--ink-2); max-width: 34ch; }
+.dev-note { display: flex; align-items: center; gap: 12px; margin: 0; max-width: 42ch; font-size: var(--t-14); line-height: 1.4; color: var(--ink-2); }
+.dev-note b { display: block; font-weight: 700; color: var(--ink); }
+.dev-ico { display: inline-flex; gap: 6px; flex-shrink: 0; color: var(--purple); }
+.dev-ico svg { width: 26px; height: 26px; }
 
 /* Escenario del diorama: protagonista, sangra hasta el borde */
 .hero-stage {

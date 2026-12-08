@@ -41,6 +41,7 @@ Pushing to `main` runs `deploy.yml`, which publishes the repository root to the 
 - Accent `#9a0ff8`, pill buttons, paper and ink look, hand-made feel. Tokens are in the first lines of `assets/site.css`.
 - Every visible text exists in both languages. Descriptions of app behaviour are checked against the app's code before they are written.
 - Animations respect `prefers-reduced-motion`.
+- Phones (viewport < 768px, the same cut as the app's mobile lock screen) never get "open the app". Every hero (home and sub-pages) swaps it for the `.share-wrap` block in `site.css`: a "send yourself the link" button (`#share-btn`, handled in `site.js`) with the tablet and desktop icons and a two-line note glued right under it, so the reason is visible. The nav, maker and footer open buttons are hidden on phones (`.no-mobile`). A new page with an open-app hero button must copy that block.
 
 ## Local preview
 

@@ -12,5 +12,6 @@ The closing message of every task states which docs were touched, or says explic
 
 - Describe app behaviour only after checking it in the app's code (`../app`, and its `REFERENCE.md` / `CLAUDE.md`).
 - Both languages ship together, ES first. Bump `?v=N` of `assets/site.css` in every page when the stylesheet changes.
+- Phone behaviour: below 768px the hero "open app" button becomes the `.share-wrap` send-link block (button + tablet/desktop icons + note). Keep the 768px cut equal to the app (`useIsMobile`) and the wording close to its lock screen (`modal.mobile.*`).
 - Copy: Spanish of Spain, no long dash, Diorame is free forever, no version numbers.
 - Commit style: `feat:`, `fix:`, `docs:`, `chore:`. Push to `main` deploys.
