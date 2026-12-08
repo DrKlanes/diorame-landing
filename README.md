@@ -1,62 +1,55 @@
 # diorame-landing
 
-Static HTML landing page for [Diorame](https://diorame.com) — a free browser-based 2D illustration app with automatic 3D depth, cinematic cameras, and Risograph-inspired filters.
+Static site for [Diorame](https://diorame.com), a free, browser-based 2D illustration app with automatic 3D depth, cinematic cameras and Risograph-style printing. Bilingual (Spanish of Spain and English), plain HTML, CSS and JS: no framework, no build step.
 
-Migrated from Figma Sites to GitHub Pages for full control over hosting, SEO, and localization.
+## Pages
+
+| Page | EN | ES |
+|------|----|----|
+| Landing | `/en/` | `/es/` |
+| Risograph app (SEO discovery page, live) | `/en/risograph-app/` | `/es/app-risografia/` |
+| Parallax illustration (SEO discovery page, live) | `/en/parallax-illustration/` | `/es/ilustracion-parallax/` |
+| Install as an app (PWA guide, live) | `/en/install-app/` | `/es/instalar-app/` |
+
+Every page has its twin in the other language, linked with `hreflang` and listed in `sitemap.xml`. When you add or rename a page, update both languages, the footer links, the language switcher, `sitemap.xml` and this table in the same commit.
 
 ## Structure
 
 ```
-diorame-landing/
-├── en/
-│   ├── index.html   # English landing page → diorame.com
-│   └── CNAME        # → diorame.com
-├── es/
-│   ├── index.html   # Spanish landing page → es.diorame.com
-│   └── CNAME        # → es.diorame.com
+landing/
+├── index.html          # noindex redirect to /en/ or /es/ by browser language
+├── en/, es/            # landing and its sub-pages, one folder per language
 ├── assets/
-│   ├── logo.png
-│   ├── hero-bg.png
-│   ├── ipad.png
-│   ├── character.png
-│   ├── blob-icon.png
-│   ├── brush-icon.png
-│   ├── dumaker.png
-│   ├── view-screen.png
-│   ├── arrow.svg
-│   ├── favicon.png
-│   └── og-image.png
-├── .github/
-│   └── workflows/
-│       └── deploy.yml
-├── LICENSE
-└── README.md
+│   ├── site.css        # the one stylesheet, shared (bump ?v=N in every page when it changes)
+│   ├── site.js         # shared behaviour (menu, reveal, FAQ, plates)
+│   ├── analytics.js    # GoatCounter, anonymous, no cookies
+│   ├── fonts/          # self-hosted Manrope, Sora and Chewy
+│   ├── paper/          # paper textures
+│   ├── diorama/        # hero layers
+│   ├── img/, video/    # optimised images (webp) and clips
+├── sitemap.xml, robots.txt
+└── .github/workflows/deploy.yml
 ```
 
 ## Deployment
 
-Pushing to `main` triggers two parallel GitHub Actions jobs:
+Pushing to `main` runs `deploy.yml`, which publishes the repository root to the `gh-pages` branch (GitHub Pages, custom domain `diorame.com`). The app itself lives at `diorame.dumaker.com` and the print studio at `super-riso.dumaker.com`; links to the app carry `?ref=landing`.
 
-| Branch | Serves | Custom domain |
-|--------|--------|---------------|
-| `gh-pages-en` | `en/` | `diorame.com` |
-| `gh-pages-es` | `es/` | `es.diorame.com` |
+## Copy and design rules
 
-Each branch contains a `CNAME` file for GitHub Pages custom domain configuration.
+- Spanish of Spain; no long dash; Diorame is free forever (say "úsalo", never "pruébalo"); no version numbers.
+- Accent `#9a0ff8`, pill buttons, paper and ink look, hand-made feel. Tokens are in the first lines of `assets/site.css`.
+- Every visible text exists in both languages. Descriptions of app behaviour are checked against the app's code before they are written.
+- Animations respect `prefers-reduced-motion`.
 
-## Tech stack
+## Local preview
 
-- Single HTML file per language — no frameworks, no build step
-- CSS embedded in each HTML file
-- Fonts: [Manrope](https://fonts.google.com/specimen/Manrope) (body) and [Chewy](https://fonts.google.com/specimen/Chewy) (display) via Google Fonts
-- Images: all assets downloaded from the original Figma Sites export
+```
+python -m http.server 8743
+```
 
-## SEO
-
-- Full meta tags: `title`, `description`, `og:*`, `twitter:*`
-- `hreflang` alternate links in both versions pointing to `diorame.com` and `es.diorame.com`
-- FAQ [Schema.org](https://schema.org/FAQPage) JSON-LD in the English version
+then open `http://localhost:8743/es/` or `/en/`.
 
 ## License
 
-[CC BY-NC-SA 4.0](LICENSE) — © 2026 Moisés (Dumaker)
+[CC BY-NC-SA 4.0](LICENSE), (c) 2026 Moisés (Dumaker)

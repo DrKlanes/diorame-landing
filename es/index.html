@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=26">
+  <link rel="stylesheet" href="../assets/site.css?v=28">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -86,6 +86,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "En cualquier navegador moderno de escritorio o tablet: Chrome, Firefox, Safari y Edge. Los móviles no están soportados, por diseño: en una pantalla tan pequeña no hay sitio para sacarle partido. Super Riso Lab sí funciona en móvil, aunque está pensado para escritorio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo instalar Diorame como app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, desde Chrome, Edge o Safari. Tendrás su icono en el escritorio, el Dock o la pantalla de inicio, y se abre en su propia ventana, sin pestañas. Es gratis y se hace en unos segundos desde el propio navegador."
       }
     },
     {
@@ -456,6 +464,44 @@
             <p class="sr-about">Y además: borrador, texto con 5 fuentes propias, mover capas y paletas de color fijas. Las restricciones son parte del diseño, no un límite. Exporta a PNG, SVG o vídeo, o guarda tu proyecto en un archivo .dior.</p>
           </div>
         </div>
+
+        <div class="grid qs-grid qs" id="formas-perfectas">
+          <figure class="qs-demo rv" role="img" aria-label="Animación: un trazo hecho a mano de una línea, un rectángulo y un óvalo se mantiene quieto y se convierte en la forma limpia; con Mayús pasa a línea a 15°, cuadrado y círculo.">
+            <div class="qs-cards"><div class="qs-card"><p class="qs-name">Línea</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M30 112 C58 111 78 103 102 100 C128 96 150 90 170 84 C186 80 196 78 206 74"/>
+<circle class="qs-ring" pathLength="1" cx="206" cy="74" r="9"/>
+<line class="qs-snap" x1="30" y1="112" x2="206" y2="74"/>
+<line class="qs-perf" x1="30" y1="112" x2="204" y2="65.4"/>
+<text class="qs-tag" x="150" y="128" text-anchor="middle">15°</text>
+</svg></div><div class="qs-card"><p class="qs-name">Rectángulo</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M40 40 C90 36 140 41 192 37 C197 70 190 100 194 124 C140 129 90 120 38 126 C43 90 36 66 41 41"/>
+<circle class="qs-ring" pathLength="1" cx="40" cy="40" r="9"/>
+<rect class="qs-snap" x="40" y="38" width="152" height="86" rx="2"/>
+<rect class="qs-perf" x="56.5" y="21.5" width="119" height="119" rx="2"/>
+<text class="qs-tag" x="116" y="154" text-anchor="middle">cuadrado</text>
+</svg></div><div class="qs-card"><p class="qs-name">Óvalo</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M205 80 C206 52 165 30 120 30 C72 30 36 52 36 82 C36 110 74 130 122 130 C170 130 204 108 207 76"/>
+<circle class="qs-ring" pathLength="1" cx="206" cy="78" r="9"/>
+<ellipse class="qs-snap" cx="120" cy="80" rx="85" ry="50"/>
+<circle class="qs-perf" cx="120" cy="80" r="67.5"/>
+<text class="qs-tag" x="120" y="156" text-anchor="middle">círculo</text>
+</svg></div></div>
+            <figcaption class="qs-cap" aria-hidden="true"><span class="c1">Dibuja y deja quieto el final…</span><span class="c2">…y la forma se limpia sola.</span><span class="c3">Con <span class="qs-key">Mayús</span>, perfecta.</span></figcaption>
+          </figure>
+          <div class="qs-copy rv">
+            <h3 class="h-2">Formas perfectas</h3>
+            <p class="lead">Con Blob o Brush, dibuja a mano una línea, una caja o un óvalo y deja quieto el final del trazo. Diorame lo convierte en geometría limpia.</p>
+            <ol class="steps">
+              <li><b>Dibuja y mantén.</b> Deja el puntero quieto medio segundo. El trazo pasa a ser una línea recta, un rectángulo o una elipse. Blob solo da formas cerradas: un rectángulo (bastan tres lados) o una elipse.</li>
+              <li><b>Ajusta sin soltar.</b> Mientras sigues sujetando, mueve el puntero: la línea cambia de largo y de ángulo, y las formas cerradas se agrandan y giran sin deformarse.</li>
+              <li><b>Hazla perfecta.</b> Mantén <b>Mayús</b> y sale un cuadrado, un círculo o una línea en pasos de 15°. En tablet, toca con un dedo justo al soltar. ¿No era eso? <b>Esc</b> te devuelve el trazo a mano.</li>
+            </ol>
+            <p class="qs-note">Viene activado. Puedes apagarlo con el interruptor «Formas al mantener», o dejar fija la perfección con «Forma perfecta», en la barra de dibujo.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -700,6 +746,10 @@
               <div class="qa-a"><div><p>En cualquier navegador moderno de escritorio o tablet: Chrome, Firefox, Safari y Edge. Los móviles no están soportados, por diseño: en una pantalla tan pequeña no hay sitio para sacarle partido. Super Riso Lab sí funciona en móvil, aunque está pensado para escritorio.</p></div></div>
             </details>
             <details class="qa">
+              <summary><span>¿Puedo instalar Diorame como app?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí, desde Chrome, Edge o Safari. Tendrás su icono en el escritorio, el Dock o la pantalla de inicio, y se abre en su propia ventana, sin pestañas. Es gratis y se hace en unos segundos. <a class="link" href="/es/instalar-app/">Guía para instalarlo, paso a paso</a>.</p></div></div>
+            </details>
+            <details class="qa">
               <summary><span>¿Funciona con Apple Pencil o un stylus?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Sí. Diorame está optimizado para tablet y funciona con cualquier lápiz compatible con tu navegador, Apple Pencil incluido. Los gestos para zoom, desplazamiento, órbita y deshacer o rehacer también funcionan.</p></div></div>
             </details>
@@ -837,6 +887,7 @@
         <a href="https://super-riso.dumaker.com" target="_blank" rel="noopener">Super Riso Lab</a>
         <a href="/es/app-risografia/">App de risografía</a>
         <a href="/es/ilustracion-parallax/">Ilustración parallax</a>
+        <a href="/es/instalar-app/">Instalar como app</a>
         <a data-lp="lp_video_click/tour/footer_link" href="https://youtu.be/Xr5cw77hJls" target="_blank" rel="noopener noreferrer">Tour por la interfaz (2 min)</a>
         <a href="https://github.com/DrKlanes/diorame" target="_blank" rel="noopener">Código en GitHub</a>
         <a href="https://ko-fi.com/dumaker" target="_blank" rel="noopener">Apóyalo en Ko-fi</a>
