@@ -769,7 +769,7 @@ body { transition: background-color .5s ease; }
 
 /* ---------- Formas perfectas (Dibuja): demo en bucle ---------- */
 .qs { margin-top: clamp(56px, 7vw, 104px); }
-.qs-grid { align-items: center; row-gap: 32px; }
+.qs-grid { align-items: start; row-gap: 32px; }
 .qs-demo { grid-column: 7 / span 6; order: 2; margin: 0; display: flex; flex-direction: column; }
 .qs-copy { grid-column: 1 / span 6; order: 1; padding-right: clamp(0px, 3vw, 48px); }
 .qs-copy .h-2 { margin-bottom: 14px; }
