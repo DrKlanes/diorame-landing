@@ -844,3 +844,29 @@ body { transition: background-color .5s ease; }
 .inst-ff { max-width: 62ch; padding: 22px 24px; border: 1.5px dashed var(--ink); border-radius: var(--r-md); background: rgba(255, 255, 255, .4); }
 .inst-ff p + p { margin-top: 10px; }
 @media (max-width: 960px) { .inst-split { grid-template-columns: 1fr; } .inst-why { grid-template-columns: 1fr; } }
+
+/* ── Colabora / Chip in ── */
+.chip { border-top: 1px solid var(--rule); }
+.chip .wrap.chip-grid { width: calc(100% - 2 * var(--gutter, 24px)); }
+.chip-grid {
+  row-gap: 28px; align-items: start;
+  padding: clamp(28px, 4vw, 56px);
+  background: linear-gradient(rgba(154, 15, 248, .08), rgba(154, 15, 248, .08)), var(--grain) 0 0 / 1024px repeat, var(--paper-2);
+  border: 1.5px solid var(--ink); border-radius: 28px; box-shadow: 4px 4px 0 var(--ink);
+}
+.chip-title { grid-column: 1 / span 5; font-weight: 700; font-size: var(--t-40); line-height: 1.05; letter-spacing: -.03em; }
+.chip-title .hand { display: block; color: var(--purple); font-size: 1.3em; letter-spacing: 0; margin-top: .1em; transform: rotate(-2deg); transform-origin: left center; }
+.chip-text { grid-column: 6 / span 7; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; font-size: var(--t-18); line-height: 1.55; color: var(--ink-2); }
+.chip-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.chip-list li { position: relative; padding-left: 26px; }
+.chip-list li::before { content: ''; position: absolute; left: 4px; top: .62em; width: 9px; height: 9px; border-radius: 50%; background: var(--purple); }
+.chip-list b { color: var(--ink); }
+.chip-text a:not(.btn) { color: var(--purple-d); text-decoration: underline; text-underline-offset: 4px; }
+.chip-text .btn { margin-top: 6px; }
+@media (max-width: 860px) { .chip-title, .chip-text { grid-column: 1 / -1; } }
+.chip-list .chip-kofi { padding-left: 52px; color: var(--ink); font-weight: 600; }
+.chip-list .chip-kofi::before { display: none; }
+.chip-kofi img { position: absolute; left: 0; top: .05em; width: 40px; height: auto; transform: rotate(-6deg); }
+.nav-ig { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; color: var(--ink-2); }
+.nav-ig svg { width: 20px; height: 20px; }
+@media (hover: hover) { .nav-ig:hover { color: var(--purple); } }
