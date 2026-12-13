@@ -876,3 +876,16 @@ body { transition: background-color .5s ease; }
 .nav-ig { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; color: var(--ink-2); }
 .nav-ig svg { width: 20px; height: 20px; }
 @media (hover: hover) { .nav-ig:hover { color: var(--purple); } }
+
+/* Import section (home) */
+.imp-grid { align-items: start; row-gap: 40px; }
+.imp-copy { grid-column: 1 / span 7; order: 0; padding-right: 0; }
+.imp-spec { grid-column: 9 / span 4; }
+.imp-spec .h-3 { margin-bottom: 14px; }
+@media (max-width: 960px) { .imp-copy, .imp-spec { grid-column: 1 / -1; } }
+/* demo video of the Import section: 4:5, no extra crop */
+.plate--import { aspect-ratio: 4 / 5; margin-bottom: 28px; }
+.plate--import video { transform: none; }
+/* the Colabora section is also called .chip (same class as the pill button): no grey band, the card is enough */
+.sec.chip { background: none; border-top: 0; }
+.sec.chip + .faq { border-top: 0; }
