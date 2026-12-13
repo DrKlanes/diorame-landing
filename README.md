@@ -11,6 +11,8 @@ Static site for [Diorame](https://diorame.com), a free, browser-based 2D illustr
 | Parallax illustration (SEO discovery page, live) | `/en/parallax-illustration/` | `/es/ilustracion-parallax/` |
 | Install as an app (PWA guide, live) | `/en/install-app/` | `/es/instalar-app/` |
 
+Home sections, in order: Draw (`#dibuja` / `#draw`), Import (`#importa` / `#import`: images and PSD as layers, up to 10), Animate, Cinema (with DoF Sweep and video export / Record take), Super Riso, Print, FAQ. A new section goes in the nav, the phone menu and the JSON-LD FAQ in both languages.
+
 Every page has its twin in the other language, linked with `hreflang` and listed in `sitemap.xml`. When you add or rename a page, update both languages, the footer links, the language switcher, `sitemap.xml` and this table in the same commit.
 
 ## Structure

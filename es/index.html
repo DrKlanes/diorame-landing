@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
 
   <title>Diorame · App de dibujo gratuita con profundidad 3D y efectos de cámara cinemáticos</title>
-  <meta name="description" content="Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Sin instalación ni cuenta.">
+  <meta name="description" content="Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas o importa tus imágenes y PSD, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Sin instalación ni cuenta.">
   <meta name="robots" content="index,follow">
   <meta name="author" content="Dumaker">
   <meta name="theme-color" content="#f4f0e8">
@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://diorame.com/es/">
   <meta property="og:site_name" content="Diorame">
   <meta property="og:title" content="Diorame · Dibuja en 2D. Anima. Dale vida en 3D.">
-  <meta property="og:description" content="App de ilustración gratuita en el navegador: capas con profundidad automática, cámaras cinemáticas e impresión riso, fotocopia y stencil.">
+  <meta property="og:description" content="App de ilustración gratuita en el navegador: dibuja o importa tus imágenes y PSD como capas con profundidad automática, cámaras cinemáticas e impresión riso, fotocopia y stencil.">
   <meta property="og:image" content="https://diorame.com/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://diorame.com/assets/og-image.jpg">
@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=36">
+  <link rel="stylesheet" href="../assets/site.css?v=37">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,7 +39,7 @@
   ],
   "name": "Diorame",
   "url": "https://diorame.com/es/",
-  "description": "Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Sin instalación ni cuenta.",
+  "description": "Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas o importa tus imágenes y PSD, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Sin instalación ni cuenta.",
   "inLanguage": "es",
   "applicationCategory": "DesignApplication",
   "operatingSystem": "Any (web browser)",
@@ -134,7 +134,7 @@
       "name": "¿Algún consejo antes de empezar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Guarda a menudo. Diorame funciona en el navegador y, como cualquier app web, puede cerrarse por accidente; mantén tu archivo .dior a mano. Y para la mejor calidad de vídeo, además del exportador MP4 integrado, puedes usar la grabación de pantalla de tu dispositivo."
+        "text": "Guarda a menudo. Diorame funciona en el navegador y, como cualquier app web, puede cerrarse por accidente; mantén tu archivo .dior a mano. Y para vídeo, usa el exportador de Cine: renderiza cada fotograma a calidad completa, sin tirones. Si quieres una toma a tu ritmo con la cámara Libre, está «Grabar toma»."
       }
     },
     {
@@ -304,6 +304,30 @@
         "@type": "Answer",
         "text": "Soy ilustrador, diseñador y dibujante, no programador. Durante años creí que la app de dibujo que tenía en la cabeza sería inalcanzable. La IA cambió eso, no como sustituto de la creatividad ni del talento (rechazo esa idea por completo), sino como colaboradora que me permitió construir algo que no habría podido construir solo. El código es mío en el sentido que importa: cada decisión, cada función y cada restricción son intencionadas y vienen de años pensando cómo debería ser mi app de dibujo ideal. La IA escribió la sintaxis. Yo mantuve la visión. Diorame es gratuito y de código abierto (licencia CC BY-NC-SA 4.0, repositorio público en GitHub) porque una herramienta hecha para artistas debería pertenecer a los artistas."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo importar mis dibujos de otras apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Arrastra hasta 10 imágenes PNG, JPG o WebP, o abre un PSD, y cada imagen o capa visible entra como una capa de Diorame, ordenadas por el número del nombre. Si una imagen no tiene transparencia, «Quitar fondo» la recorta sin IA. La goma y «Pintar dentro» o «Pintar detrás» actúan sobre ellas, y en Cine la distorsión de lente las curva."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo grabar un vídeo moviendo yo la cámara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Con la cámara Libre de Cine, Exportar › Vídeo tiene «Grabar toma»: mueves la cámara a mano, ajustas el foco y los efectos, y al parar Diorame renderiza tu toma como vídeo, sin cursor ni interfaz y sin tirones. Dura hasta 60 segundos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el Barrido de la profundidad de campo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un rack focus automático. El foco recorre tus capas de ida y vuelta y frena en cada una para que se vea nítida un instante. Eliges cuánto tiempo pasa en cada capa, de 1,5 a 8 segundos, y se combina con cualquier cámara."
+      }
     }
   ]
 }
@@ -322,6 +346,7 @@
       </a>
       <nav class="nav-links" aria-label="Secciones">
         <a href="#dibuja">Dibuja</a>
+        <a href="#importa">Importa</a>
         <a href="#anima">Anima</a>
         <a href="#cine">Cine</a>
         <a href="#super-riso">Super Riso</a>
@@ -343,6 +368,7 @@
     <nav class="menu-panel" id="menu-panel" aria-label="Secciones" hidden>
       <ul>
         <li><a href="#dibuja">Dibuja</a></li>
+        <li><a href="#importa">Importa</a></li>
         <li><a href="#anima">Anima</a></li>
         <li><a href="#cine">Cine</a></li>
         <li><a href="#super-riso">Super Riso</a></li>
@@ -509,6 +535,37 @@
       </div>
     </section>
 
+    <!-- ═══ IMPORTA ═══ -->
+    <section class="sec import" id="importa">
+      <div class="wrap">
+        <div class="grid sec-head">
+          <h2 class="h-1 rv">Importa<small>Tus dibujos de otras apps, como capas.</small></h2>
+        </div>
+
+        <div class="grid imp-grid">
+          <div class="qs-copy imp-copy rv">
+            <p class="lead">Dibuja donde quieras. Arrastra tus imágenes o un PSD y cada una entra en Diorame como una capa, con su propia profundidad. Lo que sigue (cámara, foco, efectos, impresión) ya lo conoces.</p>
+            <ol class="steps">
+              <li><b>Suelta varias a la vez.</b> Arrástralas a la ventana o elígelas con Mayús en «Importar imagen». PNG, JPG o WebP, hasta 10 por dibujo, una por capa. Entran ordenadas por el número del nombre: la 1 abajo, la 2 encima, y así.</li>
+              <li><b>O abre un PSD.</b> Cada capa o grupo visible pasa a ser una capa de Diorame, en su sitio. Se respetan las capas ocultas, la opacidad y las máscaras. Los estilos de capa y las capas de ajuste se pierden, y te avisa. Si trae más de 10 capas, también te avisa y no importa nada.</li>
+              <li><b>Quita el fondo, sin IA.</b> Si la imagen no tiene transparencia, un panel te deja ajustar la tolerancia, los bordes y los huecos interiores, limpiar migas y recortar al dibujo. Ves el resultado antes de aplicarlo.</li>
+              <li><b>Sigue dibujando encima.</b> La goma, «Pintar dentro» y «Pintar detrás» actúan sobre las imágenes, y Blob y Brush también. En Cine la distorsión de lente las curva como al resto del dibujo.</li>
+            </ol>
+          </div>
+          <div class="imp-spec rv">
+            <h3 class="h-3">En corto</h3>
+            <dl class="specs">
+              <div><dt>Formatos</dt><dd>PNG, JPG, WebP y PSD</dd></div>
+              <div><dt>Límite</dt><dd>10 imágenes por dibujo, hasta 2048 px de lado</dd></div>
+              <div><dt>Orden</dt><dd>Por el número del nombre</dd></div>
+              <div><dt>Fondo</dt><dd>Quitar fondo, sin IA</dd></div>
+              <div><dt>Después</dt><dd>Cine, efectos y Super Riso, como cualquier capa</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ ANIMA ═══ -->
     <section class="sec anim" id="anima">
       <div class="wrap">
@@ -520,9 +577,10 @@
           <div class="anim-side">
             <p class="lead rv">Las mismas capas que dibujas se convierten en fotogramas. Un flipbook dentro del lienzo: sin línea de tiempo, sin rigging, cuadro a cuadro.</p>
             <dl class="specs rv">
-              <div><dt>Ritmo</dt><dd>4, 6 u 8 fotogramas por segundo</dd></div>
+              <div><dt>Ritmo</dt><dd>4, 6, 8 o 12 fotogramas por segundo</dd></div>
               <div><dt>Repetición</dt><dd>Bucle o ping-pong</dd></div>
               <div><dt>Referencia</dt><dd>Papel cebolla</dd></div>
+              <div><dt>Atajos</dt><dd>P reproduce, N fotograma nuevo, O papel cebolla</dd></div>
               <div><dt>En Cine</dt><dd>La cámara se mueve mientras se anima</dd></div>
               <div><dt>Exporta</dt><dd>MP4, WebM, GIF o secuencia PNG</dd></div>
             </dl>
@@ -540,6 +598,7 @@
                 <button type="button" data-fps="4">4 fps</button>
                 <button type="button" data-fps="6">6 fps</button>
                 <button type="button" data-fps="8" aria-pressed="true">8 fps</button>
+                <button type="button" data-fps="12">12 fps</button>
               </div>
               <div class="seg" role="group" aria-label="Repetición">
                 <button type="button" data-mode="loop" aria-pressed="true">Bucle</button>
@@ -580,6 +639,18 @@
               <li>Super Riso</li><li>Trama riso</li><li>Pixel art</li><li>Profundidad de campo</li><li>Grano de película</li><li>Aberración cromática</li><li>Niebla</li><li>Brillo</li><li>Viñeta</li><li>Distorsión de lente</li><li>Partículas</li><li>Grunge</li><li>Vibración de línea</li>
             </ul>
             <p class="muted">Todos combinables. Y cámara en mano opcional, en tres intensidades.</p>
+          </div>
+        </div>
+        <div class="grid cine-grid">
+          <div class="cine-col rv">
+            <h3 class="h-3">Un foco que recorre tus capas</h3>
+            <p>La profundidad de campo tiene tres modos: Libre, Fija y <span class="hand">Barrido</span>. El barrido es un rack focus automático: el foco va y vuelve por tus capas y frena en cada una, para que se vea nítida un instante. Tú eliges cuánto se queda en cada capa, de 1,5 a 8 segundos.</p>
+            <p class="muted">Va con cualquier cámara y se exporta igual en el vídeo.</p>
+          </div>
+          <div class="cine-col rv">
+            <h3 class="h-3">Vídeo de Cine, sin grabar la pantalla</h3>
+            <p>Se renderiza fotograma a fotograma, sin tirones y con Super Riso a calidad completa. Eliges duración, 30 o 60 fps, tamaño, calidad (Estándar o Máxima) y el Formato que hayas encuadrado.</p>
+            <p class="cine-star"><span class="hand">Grabar toma</span>, con la cámara Libre: mueves la cámara a mano, ajustas lo que quieras y, al parar, Diorame renderiza tu toma como vídeo. Sin cursor, sin interfaz y sin tirones. Hasta 60 segundos.</p>
           </div>
         </div>
         <p class="cine-more"><a class="link" href="/es/ilustracion-parallax/">Ilustración parallax sin After Effects</a></p>
@@ -791,7 +862,7 @@
             </details>
             <details class="qa">
               <summary><span>¿Algún consejo antes de empezar?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Guarda a menudo. Diorame funciona en el navegador y, como cualquier app web, puede cerrarse por accidente; mantén tu archivo .dior a mano. Y para la mejor calidad de vídeo, además del exportador MP4 integrado, puedes usar la grabación de pantalla de tu dispositivo.</p></div></div>
+              <div class="qa-a"><div><p>Guarda a menudo. Diorame funciona en el navegador y, como cualquier app web, puede cerrarse por accidente; mantén tu archivo .dior a mano. Y para vídeo, usa el exportador de Cine: renderiza cada fotograma a calidad completa, sin tirones. Si quieres una toma a tu ritmo con la cámara Libre, está «Grabar toma».</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-dibujar">
@@ -824,6 +895,10 @@
               <summary><span>¿Puedo exportar mis ilustraciones?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Sí: PNG, SVG, SVGZ y vídeo WebM o MP4 con la cámara en movimiento. La exportación en alta calidad redibuja cada trazo y cada efecto al doble de resolución, no es un escalado, así que el resultado es nítido de verdad.</p></div></div>
             </details>
+            <details class="qa">
+              <summary><span>¿Puedo importar mis dibujos de otras apps?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí. Arrastra hasta 10 imágenes PNG, JPG o WebP, o abre un PSD, y cada imagen o capa visible entra como una capa de Diorame, ordenadas por el número del nombre. Si una imagen no tiene transparencia, «Quitar fondo» la recorta sin IA. La goma y «Pintar dentro» o «Pintar detrás» actúan sobre ellas, y en Cine la distorsión de lente las curva.</p></div></div>
+            </details>
           </div>
           <div class="faq-group" id="faq-cine">
             <h3 class="faq-gname">Cine</h3>
@@ -850,6 +925,14 @@
             <details class="qa">
               <summary><span>¿Usar varios efectos afecta al rendimiento?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Puede. Combinar muchos efectos en un equipo modesto puede ralentizar la cámara en Cine. Si lo notas, reduce los efectos activos o su intensidad. Dibuja siempre va fluido, con los efectos que sea.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo grabar un vídeo moviendo yo la cámara?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí. Con la cámara Libre de Cine, Exportar › Vídeo tiene «Grabar toma»: mueves la cámara a mano, ajustas el foco y los efectos, y al parar Diorame renderiza tu toma como vídeo, sin cursor ni interfaz y sin tirones. Dura hasta 60 segundos.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Qué es el Barrido de la profundidad de campo?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Un rack focus automático. El foco recorre tus capas de ida y vuelta y frena en cada una para que se vea nítida un instante. Eliges cuánto tiempo pasa en cada capa, de 1,5 a 8 segundos, y se combina con cualquier cámara.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-riso">

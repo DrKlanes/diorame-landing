@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
 
   <title>Diorame · Free drawing app with 3D depth and cinematic camera effects</title>
-  <meta name="description" content="Diorame is a free, browser-based illustration app. Draw in 2D layers, animate frame by frame and bring it to life in 3D with parallax cameras, cinematic effects and riso, photocopy and stencil printing. No install, no account.">
+  <meta name="description" content="Diorame is a free, browser-based illustration app. Draw in 2D layers or import your images and PSDs, animate frame by frame and bring it to life in 3D with parallax cameras, cinematic effects and riso, photocopy and stencil printing. No install, no account.">
   <meta name="robots" content="index,follow">
   <meta name="author" content="Dumaker">
   <meta name="theme-color" content="#f4f0e8">
@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://diorame.com/en/">
   <meta property="og:site_name" content="Diorame">
   <meta property="og:title" content="Diorame · Draw in 2D. Animate. Bring it to life in 3D.">
-  <meta property="og:description" content="Free browser-based illustration app: layers with automatic depth, cinematic cameras and riso, photocopy and stencil printing.">
+  <meta property="og:description" content="Free browser-based illustration app: draw or import your images and PSDs as layers with automatic depth, cinematic cameras and riso, photocopy and stencil printing.">
   <meta property="og:image" content="https://diorame.com/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://diorame.com/assets/og-image.jpg">
@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=36">
+  <link rel="stylesheet" href="../assets/site.css?v=37">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,7 +39,7 @@
   ],
   "name": "Diorame",
   "url": "https://diorame.com/en/",
-  "description": "Diorame is a free, browser-based illustration app. Draw in 2D layers, animate frame by frame and bring it to life in 3D with parallax cameras, cinematic effects and riso, photocopy and stencil printing. No install, no account.",
+  "description": "Diorame is a free, browser-based illustration app. Draw in 2D layers or import your images and PSDs, animate frame by frame and bring it to life in 3D with parallax cameras, cinematic effects and riso, photocopy and stencil printing. No install, no account.",
   "inLanguage": "en",
   "applicationCategory": "DesignApplication",
   "operatingSystem": "Any (web browser)",
@@ -134,7 +134,7 @@
       "name": "Any tips before I start?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Save often. Diorame runs in the browser and, like any web app, it can close by accident; keep your .dior file at hand. And for the best video quality, besides the built-in MP4 exporter, you can use your device's own screen recording."
+        "text": "Save often. Diorame runs in the browser and, like any web app, it can close by accident; keep your .dior file at hand. And for video, use the Cinema exporter: it renders every frame at full quality, with no stutter. If you want a take at your own pace with the Free camera, there is “Record take”."
       }
     },
     {
@@ -304,6 +304,30 @@
         "@type": "Answer",
         "text": "I'm an illustrator, designer and drawer, not a programmer. For years I believed the drawing app in my head would stay out of reach. AI changed that, not as a substitute for creativity or talent (I reject that idea completely), but as a collaborator that let me build something I couldn't have built alone. The code is mine in the sense that matters: every decision, every feature and every constraint is intentional and comes from years of thinking about what my ideal drawing app should be. The AI wrote the syntax. I kept the vision. Diorame is free and open source (CC BY-NC-SA 4.0 licence, public repository on GitHub) because a tool made for artists should belong to artists."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I import my drawings from other apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Drag in up to 10 PNG, JPG or WebP images, or open a PSD, and each image or visible layer comes in as a Diorame layer, ordered by the number in the file name. If an image has no transparency, “Remove background” cuts it out with no AI. The eraser and “Paint inside” or “Paint behind” work on them, and in Cinema lens distortion bends them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I record a video while I move the camera myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. With the Free camera in Cinema, Export › Video has “Record take”: move the camera by hand, tweak focus and effects, and when you stop Diorame renders your take as a video, with no cursor or interface and no stutter. It lasts up to 60 seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Sweep in depth of field?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An automatic rack focus. The focus goes back and forth through your layers and slows down on each one so it looks sharp for a moment. You choose how long it spends on each layer, from 1.5 to 8 seconds, and it works with any camera."
+      }
     }
   ]
 }
@@ -322,6 +346,7 @@
       </a>
       <nav class="nav-links" aria-label="Sections">
         <a href="#draw">Draw</a>
+        <a href="#import">Import</a>
         <a href="#animate">Animate</a>
         <a href="#cinema">Cinema</a>
         <a href="#super-riso">Super Riso</a>
@@ -343,6 +368,7 @@
     <nav class="menu-panel" id="menu-panel" aria-label="Sections" hidden>
       <ul>
         <li><a href="#draw">Draw</a></li>
+        <li><a href="#import">Import</a></li>
         <li><a href="#animate">Animate</a></li>
         <li><a href="#cinema">Cinema</a></li>
         <li><a href="#super-riso">Super Riso</a></li>
@@ -509,6 +535,37 @@
       </div>
     </section>
 
+    <!-- ═══ IMPORT ═══ -->
+    <section class="sec import" id="import">
+      <div class="wrap">
+        <div class="grid sec-head">
+          <h2 class="h-1 rv">Import<small>Your drawings from other apps, as layers.</small></h2>
+        </div>
+
+        <div class="grid imp-grid">
+          <div class="qs-copy imp-copy rv">
+            <p class="lead">Draw wherever you like. Drag in your images or a PSD and each one comes into Diorame as a layer, with its own depth. What comes next (camera, focus, effects, printing) you already know.</p>
+            <ol class="steps">
+              <li><b>Drop several at once.</b> Drag them onto the window or pick them with Shift in “Import image”. PNG, JPG or WebP, up to 10 per drawing, one per layer. They arrive in the order of the number in the file name: 1 at the bottom, 2 on top of it, and so on.</li>
+              <li><b>Or open a PSD.</b> Every visible layer or group becomes a Diorame layer, in its place. Hidden layers, opacity and masks are respected. Layer styles and adjustment layers are lost, and it tells you so. If it has more than 10 layers, it tells you that too and imports nothing.</li>
+              <li><b>Remove the background, no AI.</b> If the image has no transparency, a panel lets you set the tolerance, the edges and the inner holes, clear specks and crop to the drawing. You see the result before you apply it.</li>
+              <li><b>Keep drawing on top.</b> The eraser, “Paint inside” and “Paint behind” work on images, and so do Blob and Brush. In Cinema, lens distortion bends them like the rest of the drawing.</li>
+            </ol>
+          </div>
+          <div class="imp-spec rv">
+            <h3 class="h-3">In short</h3>
+            <dl class="specs">
+              <div><dt>Formats</dt><dd>PNG, JPG, WebP and PSD</dd></div>
+              <div><dt>Limit</dt><dd>10 images per drawing, up to 2048 px a side</dd></div>
+              <div><dt>Order</dt><dd>By the number in the file name</dd></div>
+              <div><dt>Background</dt><dd>Remove background, no AI</dd></div>
+              <div><dt>Then</dt><dd>Cinema, effects and Super Riso, like any layer</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ ANIMA ═══ -->
     <section class="sec anim" id="animate">
       <div class="wrap">
@@ -520,9 +577,10 @@
           <div class="anim-side">
             <p class="lead rv">The same layers you draw become frames. A flipbook inside the canvas: no timeline, no rigging, frame by frame.</p>
             <dl class="specs rv">
-              <div><dt>Frame rate</dt><dd>4, 6 or 8 frames per second</dd></div>
+              <div><dt>Frame rate</dt><dd>4, 6, 8 or 12 frames per second</dd></div>
               <div><dt>Playback</dt><dd>Loop or ping-pong</dd></div>
               <div><dt>Reference</dt><dd>Onion skin</dd></div>
+              <div><dt>Shortcuts</dt><dd>P plays, N new frame, O onion skin</dd></div>
               <div><dt>In Cinema</dt><dd>The camera moves while it plays</dd></div>
               <div><dt>Export</dt><dd>MP4, WebM, GIF or PNG sequence</dd></div>
             </dl>
@@ -540,6 +598,7 @@
                 <button type="button" data-fps="4">4 fps</button>
                 <button type="button" data-fps="6">6 fps</button>
                 <button type="button" data-fps="8" aria-pressed="true">8 fps</button>
+                <button type="button" data-fps="12">12 fps</button>
               </div>
               <div class="seg" role="group" aria-label="Playback">
                 <button type="button" data-mode="loop" aria-pressed="true">Loop</button>
@@ -580,6 +639,18 @@
               <li>Super Riso</li><li>Riso halftone</li><li>Pixel art</li><li>Depth of field</li><li>Film grain</li><li>Chromatic aberration</li><li>Fog</li><li>Glow</li><li>Vignette</li><li>Lens distortion</li><li>Particles</li><li>Grunge</li><li>Line wiggle</li>
             </ul>
             <p class="muted">All combinable. Plus optional handheld camera, at three intensities.</p>
+          </div>
+        </div>
+        <div class="grid cine-grid">
+          <div class="cine-col rv">
+            <h3 class="h-3">A focus that sweeps your layers</h3>
+            <p>Depth of field has three modes: Free, Fixed and <span class="hand">Sweep</span>. Sweep is an automatic rack focus: the focus goes back and forth through your layers and slows down on each one, so it looks sharp for a moment. You choose how long it stays on each layer, from 1.5 to 8 seconds.</p>
+            <p class="muted">It works with any camera and exports the same in the video.</p>
+          </div>
+          <div class="cine-col rv">
+            <h3 class="h-3">Cinema video, no screen recording</h3>
+            <p>It renders frame by frame, with no stutter and Super Riso at full quality. You pick duration, 30 or 60 fps, size, quality (Standard or Maximum) and the Format you framed.</p>
+            <p class="cine-star"><span class="hand">Record take</span>, with the Free camera: move the camera by hand, tweak whatever you like and, when you stop, Diorame renders your take as a video. No cursor, no interface, no stutter. Up to 60 seconds.</p>
           </div>
         </div>
         <p class="cine-more"><a class="link" href="/en/parallax-illustration/">Parallax illustration without After Effects</a></p>
@@ -791,7 +862,7 @@
             </details>
             <details class="qa">
               <summary><span>Any tips before I start?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Save often. Diorame runs in the browser and, like any web app, it can close by accident; keep your .dior file at hand. And for the best video quality, besides the built-in MP4 exporter, you can use your device's own screen recording.</p></div></div>
+              <div class="qa-a"><div><p>Save often. Diorame runs in the browser and, like any web app, it can close by accident; keep your .dior file at hand. And for video, use the Cinema exporter: it renders every frame at full quality, with no stutter. If you want a take at your own pace with the Free camera, there is “Record take”.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-draw">
@@ -824,6 +895,10 @@
               <summary><span>Can I export my illustrations?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Yes: PNG, SVG, SVGZ and WebM or MP4 video with the camera in motion. High-quality export redraws every stroke and every effect at twice the resolution; it isn't an upscale, so the result is genuinely sharp.</p></div></div>
             </details>
+            <details class="qa">
+              <summary><span>Can I import my drawings from other apps?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes. Drag in up to 10 PNG, JPG or WebP images, or open a PSD, and each image or visible layer comes in as a Diorame layer, ordered by the number in the file name. If an image has no transparency, “Remove background” cuts it out with no AI. The eraser and “Paint inside” or “Paint behind” work on them, and in Cinema lens distortion bends them.</p></div></div>
+            </details>
           </div>
           <div class="faq-group" id="faq-cinema">
             <h3 class="faq-gname">Cinema</h3>
@@ -850,6 +925,14 @@
             <details class="qa">
               <summary><span>Does stacking effects affect performance?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>It can. Combining many effects on a modest machine may slow the camera down in Cinema. If you notice it, reduce the number of active effects or their intensity. Draw always runs smoothly, whatever effects you've set.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Can I record a video while I move the camera myself?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes. With the Free camera in Cinema, Export › Video has “Record take”: move the camera by hand, tweak focus and effects, and when you stop Diorame renders your take as a video, with no cursor or interface and no stutter. It lasts up to 60 seconds.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>What is Sweep in depth of field?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>An automatic rack focus. The focus goes back and forth through your layers and slows down on each one so it looks sharp for a moment. You choose how long it spends on each layer, from 1.5 to 8 seconds, and it works with any camera.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-riso">
