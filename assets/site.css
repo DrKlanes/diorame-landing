@@ -887,4 +887,5 @@ body { transition: background-color .5s ease; }
 .plate--import { aspect-ratio: 4 / 5; margin-bottom: 28px; }
 .plate--import video { transform: none; }
 /* the Colabora section is also called .chip (same class as the pill button): no grey band, the card is enough */
-.sec.chip { background: none; }
+.sec.chip { background: none; border-top: 0; }
+.sec.chip + .faq { border-top: 0; }
