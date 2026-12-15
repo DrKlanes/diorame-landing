@@ -4,6 +4,9 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
+  /* ── Pantalla táctil: misma detección que la app (isTouchDevice), no por user-agent ── */
+  if (navigator.maxTouchPoints > 0) document.documentElement.classList.add('touch');
+
   /* ── Idioma: recordar la elección ─────────────────────────────── */
   document.querySelectorAll('.lang a').forEach(function (a) {
     a.addEventListener('click', function () {
