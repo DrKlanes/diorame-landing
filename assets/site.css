@@ -242,6 +242,21 @@ button { font: inherit; color: inherit; background: none; border: 0; }
   .no-mobile { display: none !important; }
   .share-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
 }
+/* «Asómate a un diorama»: solo en pantallas táctiles (site.js pone .touch, la misma regla que la app: maxTouchPoints > 0).
+   Mismo gesto que la bienvenida de la app: pastilla con borde y título morados, dos líneas, pictograma del modo ver. */
+.viewer-row { display: none; }
+.touch .viewer-row { display: block; margin-top: 18px; }
+.viewer-cta {
+  display: inline-flex; align-items: center; gap: 12px; max-width: 100%;
+  padding: 10px 20px 10px 16px; border: 1.5px solid var(--purple); border-radius: 999px;
+  color: var(--purple); line-height: 1.25; transition: background-color .2s ease;
+}
+.viewer-cta svg { width: 22px; height: 22px; flex-shrink: 0; }
+.viewer-cta span { font-size: var(--t-14); color: var(--ink-2); }
+.viewer-cta b { display: block; font-weight: 700; font-size: var(--t-16); color: var(--purple); }
+.viewer-cta:active { background-color: rgba(154, 15, 248, .08); }
+@media (hover: hover) { .viewer-cta:hover { background-color: rgba(154, 15, 248, .08); } }
+
 .dev-note { display: flex; align-items: center; gap: 12px; margin: 0; max-width: 42ch; font-size: var(--t-14); line-height: 1.4; color: var(--ink-2); }
 .dev-note b { display: block; font-weight: 700; color: var(--ink); }
 .dev-ico { display: inline-flex; gap: 6px; flex-shrink: 0; color: var(--purple); }
