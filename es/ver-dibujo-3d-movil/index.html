@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+
+  <title>Ver un dibujo en 3D en el móvil, inclinándolo | Diorame</title>
+  <meta name="description" content="Pasa tu dibujo al móvil con un código QR y míralo en 3D inclinando el aparato: cada capa se mueve a su profundidad. Gratis, sin cuenta y sin que el dibujo pase por ningún servidor.">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="Dumaker">
+  <meta name="theme-color" content="#f4f0e8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://diorame.com/es/ver-dibujo-3d-movil/">
+  <meta property="og:site_name" content="Diorame">
+  <meta property="og:title" content="Ver un dibujo en 3D en el móvil, inclinándolo | Diorame">
+  <meta property="og:description" content="Pasa tu dibujo al móvil con un código QR y míralo en 3D inclinando el aparato: cada capa se mueve a su profundidad. Gratis, sin cuenta y sin que el dibujo pase por ningún servidor.">
+  <meta property="og:image" content="https://diorame.com/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ver un dibujo en 3D en el móvil, inclinándolo | Diorame">
+  <meta name="twitter:description" content="Pasa tu dibujo al móvil con un código QR y míralo en 3D inclinando el aparato: cada capa se mueve a su profundidad. Gratis, sin cuenta y sin que el dibujo pase por ningún servidor.">
+  <meta name="twitter:image" content="https://diorame.com/assets/og-image.jpg">
+
+  <link rel="canonical" href="https://diorame.com/es/ver-dibujo-3d-movil/">
+  <link rel="alternate" hreflang="en" href="https://diorame.com/en/view-drawing-in-3d-on-phone/">
+  <link rel="alternate" hreflang="es" href="https://diorame.com/es/ver-dibujo-3d-movil/">
+  <link rel="alternate" hreflang="x-default" href="https://diorame.com/en/view-drawing-in-3d-on-phone/">
+
+  <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+  <link rel="preload" href="../../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css?v=43">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Se puede ver un dibujo en 3D en el móvil sin instalar nada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Diorame funciona en el navegador. Abres el dibujo en un ordenador o una tablet, pulsas Diorama y «Enviar al móvil», y escaneas el código QR con el móvil. No hay que instalar ninguna app ni crear una cuenta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es realidad aumentada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Diorame no genera un modelo 3D ni superpone nada a la cámara. Cada capa de tu dibujo está a una profundidad distinta y el visor lee el movimiento del móvil o la tablet para desplazarlas según su distancia. Es parallax, el mismo efecto que ves por la ventana de un tren."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué dibujos se ven mejor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los que tienen varias capas separadas por profundidad: fondo, sujeto y primer plano ya se notan. Un dibujo en una sola capa se ve plano, porque la profundidad sale de las capas. También puedes importar imágenes y PSD de otras apps como capas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Mi dibujo se sube a algún servidor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No se guarda en ningún servidor de Diorame. El envío va cifrado y directo de un aparato al otro. Para que se encuentren se usan servidores públicos de terceros, pero el dibujo no pasa por ellos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Funciona en iPhone y en Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El aparato que recibe necesita iOS 17.4 o Chrome 119, y para enviar hace falta Chrome 119, Firefox 121 o Safari 17.4. El navegador puede pedir permiso para leer el movimiento del dispositivo. En Android, con Diorame instalado, también puedes compartir un archivo .dior con Compartir y Diorame para abrirlo en el visor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto cuesta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nada. Diorame es gratis para siempre, sin cuenta y de código abierto (CC BY-NC-SA 4.0)."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "es",
+  "name": "Cómo ver un dibujo en 3D en el móvil con Diorame",
+  "totalTime": "PT2M",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Diorame"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Dibuja en capas",
+      "text": "Dibuja el fondo, el sujeto y el primer plano en capas distintas, o importa imágenes y PSD como capas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pulsa Diorama",
+      "text": "Pulsa Diorama en la barra superior para abrir el dibujo en el visor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Envía al móvil",
+      "text": "Pulsa «Enviar al móvil» y escanea el código QR con la cámara del móvil, o abre el enlace."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Activa el movimiento e inclina",
+      "text": "En el móvil pulsa «Activar movimiento» e inclina el aparato para mirar dentro del dibujo."
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://diorame.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ver un dibujo en 3D en el móvil",
+      "item": "https://diorame.com/es/ver-dibujo-3d-movil/"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="nav-brand" href="/es/" aria-label="Diorame, inicio">
+        <img src="../../assets/img/logo-96.webp" width="96" height="61" alt="">
+        Diorame
+      </a>
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="/es/#dibuja">Dibuja</a>
+        <a href="/es/#anima">Anima</a>
+        <a href="/es/#cine">Cine</a>
+        <a href="/es/#diorama">Diorama</a>
+        <a href="/es/#super-riso">Super Riso</a>
+        <a href="/es/#imprime">Imprime</a>
+        <a href="/es/#faq">Preguntas</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-ig" data-lp="lp_instagram/nav" href="https://www.instagram.com/diorameapp/" target="_blank" rel="noopener" aria-label="Diorame en Instagram" title="Diorame en Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+        <div class="lang" aria-label="Idioma">
+          <a href="/es/ver-dibujo-3d-movil/" aria-current="true" lang="es">ES</a>
+          <a href="/en/view-drawing-in-3d-on-phone/" lang="en" data-lang="en">EN</a>
+        </div>
+        <a data-lp="lp_open_app/nav" class="btn btn--ink btn--sm no-mobile" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">Abrir Diorame</a>
+        <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu-panel" aria-label="Abrir menú" data-close="Cerrar menú">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="menu-panel" id="menu-panel" aria-label="Secciones" hidden>
+      <ul>
+        <li><a href="/es/#dibuja">Dibuja</a></li>
+        <li><a href="/es/#anima">Anima</a></li>
+        <li><a href="/es/#cine">Cine</a></li>
+        <li><a href="/es/#diorama">Diorama</a></li>
+        <li><a href="/es/#super-riso">Super Riso</a></li>
+        <li><a href="/es/#imprime">Imprime</a></li>
+        <li><a href="/es/#faq">Preguntas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <a class="to-top" id="to-top" href="#top" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+
+  <main id="main">
+
+    <section class="sub-hero" id="top">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Migas de pan">
+          <a href="/es/">Inicio</a> <span aria-hidden="true">/</span> <span aria-current="page">Ver un dibujo en 3D en el móvil</span>
+        </nav>
+        <div class="sub-copy sub-copy--wide">
+          <h1 class="h-1">Tu dibujo en 3D, en tu móvil. Solo tienes que inclinarlo.</h1>
+          <p class="lead">Dibuja en capas en Diorame, pulsa «Diorama» y mándalo al móvil con un código QR. Inclinas el aparato y cada capa se mueve según lo lejos que esté, como si miraras una maqueta por una ventana. Sin cuenta, sin instalar nada y sin saber de 3D.</p>
+          <div class="share-wrap">
+            <button class="btn btn--ink" type="button" id="share-btn" data-done="Enlace copiado">
+              Envíate el enlace
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>
+            </button>
+            <p class="dev-note"><span class="dev-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4"/></svg></span><span><b>Diorame se usa en tablet u ordenador</b>Envíate el enlace y ábrelo allí.</span></p>
+          </div>
+          <a data-lp="lp_open_app/hero" class="btn btn--ink no-mobile" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">
+            Abrir Diorame
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+            <div class="viewer-row"><a data-lp="lp_open_viewer/hero" class="viewer-cta" href="https://diorame.dumaker.com/?ver=1&amp;ref=landing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="13" rx="2"/><path d="M2.5 10.5h19M7 6.5v4M12 6.5v4M17 6.5v4"/></svg><span><b>Asómate a un diorama</b>Inclina tu móvil o tablet y mira dentro</span></a></div>
+        </div>
+        <figure class="sub-video sub-video--tall">
+          <video class="js-autoplay" muted loop playsinline preload="metadata" poster="../../assets/img/diorama-visor-poster.webp" width="720" height="934" aria-label="Prueba en un iPad: al inclinar y acercar la tablet, las capas del dibujo se separan en profundidad, con una cabra azul y un personaje de chaqueta roja que se mueven distinto que el fondo amarillo.">
+            <source src="../../assets/video/diorama-visor.webm" type="video/webm">
+            <source src="../../assets/video/diorama-visor.mp4" type="video/mp4">
+          </video>
+          <figcaption>Prueba real en un iPad. Un dibujo plano en capas, visto inclinando la tablet.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="que-es">
+      <div class="wrap">
+        <h2 class="h-2">Qué es el modo Diorama</h2>
+        <p>Diorama es la tercera vista de Diorame, junto a Dibujar y Cine. Abre tu dibujo en un visor en el que cada capa está a su propia profundidad. Al inclinar el móvil o la tablet, las capas cercanas se mueven más que las lejanas. Es el mismo efecto que ves desde la ventana de un tren: la valla pasa volando y las montañas casi ni se mueven.</p>
+        <p>No es realidad aumentada ni un modelo 3D generado a partir de una foto. Es tu dibujo de siempre, en capas, y un visor que lee el movimiento de tu aparato. En un ordenador se mira con el ratón, dentro de una ventana con forma de móvil o de tablet.</p>
+        <figure class="pill-shot pill-shot--page"><img src="../../assets/img/pill-modos-es.webp" width="900" height="114" alt="La barra superior de Diorame con sus tres modos: Dibujar, Cine y Diorama, que aparece marcado." loading="lazy" decoding="async"><figcaption>El modo Diorama, en la barra de arriba, junto a Dibujar y Cine.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="como">
+      <div class="wrap">
+        <h2 class="h-2">Cómo verlo en el móvil, en cuatro pasos</h2>
+        <ol class="steps">
+        <li><b>Dibuja en capas.</b> Fondo, sujeto y primer plano ya bastan para que se note la profundidad. Si lo tienes hecho en otra app, arrastra hasta 10 imágenes PNG, JPG o WebP, o abre un PSD: cada una entra como una capa.</li>
+        <li><b>Pulsa «Diorama».</b> Está en la barra de arriba. En el ordenador o la tablet, tu dibujo se abre en el visor tal como está en ese momento.</li>
+        <li><b>Pulsa «Enviar al móvil».</b> Sale un código QR y un enlace. Escanea el código con la cámara del móvil, o abre el enlace, y el dibujo llega con la misma lente y el mismo encuadre que tenías.</li>
+        <li><b>Pulsa «Activar movimiento» e inclina.</b> Las capas se separan al mover el aparato. Se abre con grunge, partículas y Stop Motion encendidos y una lente larga de 450 mm; los ajustas en «Efectos» y con el deslizador de distancia focal. Si giras el aparato, el encuadre se recoloca solo.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="privado">
+      <div class="wrap">
+        <h2 class="h-2">Qué pasa con tu dibujo</h2>
+        <p>El envío va cifrado y directo de un aparato al otro. El dibujo no se guarda en ningún servidor de Diorame y no hace falta cuenta. Los dos aparatos se encuentran mediante servidores públicos de terceros, pero el dibujo no pasa por ellos.</p>
+        <p>El código y el enlace valen mientras la ventana de envío siga abierta en tu ordenador, y mientras tanto puedes seguir dibujando. Hasta 50 MB por dibujo.</p>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="limites">
+      <div class="wrap">
+        <h2 class="h-2">Lo que no hace</h2>
+        <p>No convierte una foto en un modelo 3D ni usa realidad aumentada. Un dibujo en una sola capa se verá plano, porque no hay nada que separar: la profundidad sale de las capas. El enlace depende de que tu ordenador siga con la ventana abierta, y algunas redes de empresa o de invitados no dejan que los dos aparatos se conecten; en ese caso el móvil te dice en qué tramo falló, y siempre puedes guardar el .dior, pasarlo al móvil y abrirlo con «Abrir tu .dior». Para dibujar, sigue siendo mejor una tablet o un ordenador.</p>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="more">
+      <div class="wrap">
+        <h2 class="h-2">Sigue por aquí</h2>
+        <p><a class="link" href="/es/#diorama">El modo Diorama en la página principal</a><br><a class="link" href="/es/ilustracion-parallax/">Ilustración parallax sin After Effects</a></p>
+      </div>
+    </section>
+
+    <section class="sec faq" id="faq">
+      <div class="wrap grid">
+        <aside class="faq-aside">
+          <h2 class="h-1">Preguntas</h2>
+        </aside>
+        <div class="faq-body">
+          <div class="faq-group">
+            <details class="qa">
+              <summary><span>¿Se puede ver un dibujo en 3D en el móvil sin instalar nada?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí. Diorame funciona en el navegador. Abres el dibujo en un ordenador o una tablet, pulsas Diorama y «Enviar al móvil», y escaneas el código QR con el móvil. No hay que instalar ninguna app ni crear una cuenta.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Es realidad aumentada?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>No. Diorame no genera un modelo 3D ni superpone nada a la cámara. Cada capa de tu dibujo está a una profundidad distinta y el visor lee el movimiento del móvil o la tablet para desplazarlas según su distancia. Es parallax, el mismo efecto que ves por la ventana de un tren.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Qué dibujos se ven mejor?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Los que tienen varias capas separadas por profundidad: fondo, sujeto y primer plano ya se notan. Un dibujo en una sola capa se ve plano, porque la profundidad sale de las capas. También puedes importar imágenes y PSD de otras apps como capas.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Mi dibujo se sube a algún servidor?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>No se guarda en ningún servidor de Diorame. El envío va cifrado y directo de un aparato al otro. Para que se encuentren se usan servidores públicos de terceros, pero el dibujo no pasa por ellos.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Funciona en iPhone y en Android?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí. El aparato que recibe necesita iOS 17.4 o Chrome 119, y para enviar hace falta Chrome 119, Firefox 121 o Safari 17.4. El navegador puede pedir permiso para leer el movimiento del dispositivo. En Android, con Diorame instalado, también puedes compartir un archivo .dior con Compartir y Diorame para abrirlo en el visor.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Cuánto cuesta?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Nada. Diorame es gratis para siempre, sin cuenta y de código abierto (CC BY-NC-SA 4.0).</p></div></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap grid">
+      <div class="col-who">
+        <p class="col-cta-line hand">¿A qué esperas? Dibújate algo.</p>
+        <a data-lp="lp_open_app/footer_button" class="btn btn--ink btn--on-dark no-mobile" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">
+          Abrir Diorame
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <nav class="col-links" aria-label="Enlaces">
+        <a data-lp="lp_open_app/footer_link" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">Abrir Diorame</a>
+        <a href="https://super-riso.dumaker.com" target="_blank" rel="noopener">Super Riso Lab</a>
+        <a href="/es/app-risografia/">App de risografía</a>
+        <a href="/es/ilustracion-parallax/">Ilustración parallax</a>
+        <a href="/es/ver-dibujo-3d-movil/">Ver el dibujo en 3D en el móvil</a>
+        <a href="/es/instalar-app/">Instalar como app</a>
+        <a data-lp="lp_video_click/tour/footer_link" href="https://youtu.be/Xr5cw77hJls" target="_blank" rel="noopener noreferrer">Tour por la interfaz (2 min)</a>
+        <a href="https://github.com/DrKlanes/diorame" target="_blank" rel="noopener">Código en GitHub</a>
+        <a href="https://ko-fi.com/dumaker" target="_blank" rel="noopener">Apóyalo en Ko-fi</a>
+        <a href="https://www.instagram.com/diorameapp/" target="_blank" rel="noopener">Instagram de Diorame</a>
+        <a href="https://www.instagram.com/dumaker/" target="_blank" rel="noopener">Instagram de Dumaker</a>
+      </nav>
+      <div class="col-base">
+        <span>Diorame™ 2026 · Una idea de <a href="https://www.instagram.com/dumaker/" target="_blank" rel="noopener">@dumaker</a> · Hecho en Albacete, España</span>
+        <span>Inspirado en <a href="https://www.iorama.studio/graintouch" target="_blank" rel="noopener">Graintouch</a> · Licencia CC BY-NC-SA 4.0</span>
+        <span>Sin IA generativa, ni en la app ni en el Lab.</span>
+        <details class="privacy">
+          <summary>Privacidad</summary>
+          <p>Medimos las visitas y los clics de forma anónima con GoatCounter: sin cookies y sin guardar datos personales. La app usa la misma medición. En tu navegador solo se guardan preferencias, como el idioma; la web se aloja en GitHub Pages.</p>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/analytics.js?v=1" defer></script>
+  <script src="../../assets/site.js?v=22" defer></script>
+</body>
+</html>

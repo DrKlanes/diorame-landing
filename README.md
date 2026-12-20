@@ -10,6 +10,7 @@ Static site for [Diorame](https://diorame.com), a free, browser-based 2D illustr
 | Risograph app (SEO discovery page, live) | `/en/risograph-app/` | `/es/app-risografia/` |
 | Parallax illustration (SEO discovery page, live) | `/en/parallax-illustration/` | `/es/ilustracion-parallax/` |
 | Install as an app (PWA guide, live) | `/en/install-app/` | `/es/instalar-app/` |
+| View a drawing in 3D on your phone (Diorama mode, SEO discovery page, live) | `/en/view-drawing-in-3d-on-phone/` | `/es/ver-dibujo-3d-movil/` |
 
 Home sections, in order: Draw (`#dibuja` / `#draw`), Import (`#importa` / `#import`: images and PSD as layers, up to 10), Animate, Cinema (with DoF Sweep and video export / Record take), Diorama (`#diorama`: the viewer, send to phone by QR or link, fixed `?ver=` links; mode pill screenshot and iPad test video), Super Riso, Print, FAQ (the "Diorama mode" group, `#faq-diorama`). A new section goes in the nav, the phone menu and the JSON-LD FAQ in both languages. The home's JSON-LD also carries a `featureList` for the app: keep it in step with the sections.
 
