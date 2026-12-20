@@ -912,3 +912,10 @@ body { transition: background-color .5s ease; }
 .plate--diorama { aspect-ratio: 720 / 934; margin-bottom: 12px; }
 .plate--diorama video { transform: none; }
 .plate-cap { font-size: var(--t-14, 14px); margin: 0 0 28px; }
+
+/* Diorama page (ver-dibujo-3d-movil / view-drawing-in-3d-on-phone): portrait iPad test and the modes pill */
+.sub-video--tall { max-width: 420px; }
+.pill-shot--page { margin: 28px 0 0; max-width: 400px; }
+.pill-shot--page img { display: block; width: 100%; height: auto; border-radius: 999px; box-shadow: 0 10px 26px -14px rgba(26, 12, 48, .35); }
+.pill-shot--page figcaption { margin-top: 10px; font-size: var(--t-14); color: var(--ink-3); }
+.dmode-more { margin-top: clamp(28px, 3vw, 44px); }

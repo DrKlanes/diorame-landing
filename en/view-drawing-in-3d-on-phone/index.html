@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+
+  <title>View a drawing in 3D on your phone by tilting it | Diorame</title>
+  <meta name="description" content="Send your drawing to your phone with a QR code and see it in 3D by tilting the device: every layer moves at its own depth. Free, no account, and the drawing never goes through a server.">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="Dumaker">
+  <meta name="theme-color" content="#f4f0e8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://diorame.com/en/view-drawing-in-3d-on-phone/">
+  <meta property="og:site_name" content="Diorame">
+  <meta property="og:title" content="View a drawing in 3D on your phone by tilting it | Diorame">
+  <meta property="og:description" content="Send your drawing to your phone with a QR code and see it in 3D by tilting the device: every layer moves at its own depth. Free, no account, and the drawing never goes through a server.">
+  <meta property="og:image" content="https://diorame.com/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="View a drawing in 3D on your phone by tilting it | Diorame">
+  <meta name="twitter:description" content="Send your drawing to your phone with a QR code and see it in 3D by tilting the device: every layer moves at its own depth. Free, no account, and the drawing never goes through a server.">
+  <meta name="twitter:image" content="https://diorame.com/assets/og-image.jpg">
+
+  <link rel="canonical" href="https://diorame.com/en/view-drawing-in-3d-on-phone/">
+  <link rel="alternate" hreflang="en" href="https://diorame.com/en/view-drawing-in-3d-on-phone/">
+  <link rel="alternate" hreflang="es" href="https://diorame.com/es/ver-dibujo-3d-movil/">
+  <link rel="alternate" hreflang="x-default" href="https://diorame.com/en/view-drawing-in-3d-on-phone/">
+
+  <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+  <link rel="preload" href="../../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css?v=43">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I see a drawing in 3D on my phone without installing anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Diorame runs in the browser. You open the drawing on a computer or tablet, press Diorama and \"Send to phone\", and scan the QR code with your phone. There is no app to install and no account to create."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it augmented reality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Diorame does not build a 3D model or overlay anything on your camera. Every layer of your drawing sits at a different depth, and the viewer reads your phone or tablet's motion to shift them according to their distance. It is parallax, the same effect you see from a train window."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which drawings look best?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Those with several layers separated by depth: background, subject and foreground already show. A drawing on a single layer looks flat, because the depth comes from the layers. You can also import images and PSDs from other apps as layers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my drawing uploaded to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is stored on no Diorame server. The transfer is encrypted and goes straight from one device to the other. Public third-party servers are used only so the two devices can find each other, and the drawing does not go through them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on iPhone and Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The receiving device needs iOS 17.4 or Chrome 119, and sending needs Chrome 119, Firefox 121 or Safari 17.4. The browser may ask for permission to read the device's motion. On Android, with Diorame installed, you can also share a .dior file to Diorame with the Share menu to open it in the viewer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nothing. Diorame is free forever, with no account, and open source (CC BY-NC-SA 4.0)."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "name": "How to view a drawing in 3D on your phone with Diorame",
+  "totalTime": "PT2M",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Diorame"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Draw in layers",
+      "text": "Draw the background, subject and foreground on separate layers, or import images and PSDs as layers."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Press Diorama",
+      "text": "Press Diorama in the top bar to open the drawing in the viewer."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Send it to your phone",
+      "text": "Press \"Send to phone\" and scan the QR code with your phone's camera, or open the link."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Turn on motion and tilt",
+      "text": "On your phone press \"Turn on motion\" and tilt the device to look into the drawing."
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://diorame.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "View a drawing in 3D on your phone",
+      "item": "https://diorame.com/en/view-drawing-in-3d-on-phone/"
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="nav-brand" href="/en/" aria-label="Diorame, home">
+        <img src="../../assets/img/logo-96.webp" width="96" height="61" alt="">
+        Diorame
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="/en/#draw">Draw</a>
+        <a href="/en/#animate">Animate</a>
+        <a href="/en/#cinema">Cinema</a>
+        <a href="/en/#diorama">Diorama</a>
+        <a href="/en/#super-riso">Super Riso</a>
+        <a href="/en/#print">Print</a>
+        <a href="/en/#faq">Questions</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-ig" data-lp="lp_instagram/nav" href="https://www.instagram.com/diorameapp/" target="_blank" rel="noopener" aria-label="Diorame on Instagram" title="Diorame on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+        <div class="lang" aria-label="Language">
+          <a href="/es/ver-dibujo-3d-movil/" lang="es">ES</a>
+          <a href="/en/view-drawing-in-3d-on-phone/" aria-current="true" lang="en">EN</a>
+        </div>
+        <a data-lp="lp_open_app/nav" class="btn btn--ink btn--sm no-mobile" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">Open Diorame</a>
+        <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu-panel" aria-label="Open menu" data-close="Close menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="menu-panel" id="menu-panel" aria-label="Sections" hidden>
+      <ul>
+        <li><a href="/en/#draw">Draw</a></li>
+        <li><a href="/en/#animate">Animate</a></li>
+        <li><a href="/en/#cinema">Cinema</a></li>
+        <li><a href="/en/#diorama">Diorama</a></li>
+        <li><a href="/en/#super-riso">Super Riso</a></li>
+        <li><a href="/en/#print">Print</a></li>
+        <li><a href="/en/#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <a class="to-top" id="to-top" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+
+  <main id="main">
+
+    <section class="sub-hero" id="top">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/en/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">View a drawing in 3D on your phone</span>
+        </nav>
+        <div class="sub-copy sub-copy--wide">
+          <h1 class="h-1">Your drawing in 3D, on your phone. Just tilt it.</h1>
+          <p class="lead">Draw in layers in Diorame, press "Diorama" and send it to your phone with a QR code. Tilt the device and every layer moves according to how far away it is, like looking at a scale model through a window. No account, nothing to install and no 3D knowledge needed.</p>
+          <div class="share-wrap">
+            <button class="btn btn--ink" type="button" id="share-btn" data-done="Link copied">
+              Send yourself the link
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>
+            </button>
+            <p class="dev-note"><span class="dev-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4"/></svg></span><span><b>Diorame is made for tablet and desktop</b>Send yourself the link and open it there.</span></p>
+          </div>
+          <a data-lp="lp_open_app/hero" class="btn btn--ink no-mobile" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">
+            Open Diorame
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+            <div class="viewer-row"><a data-lp="lp_open_viewer/hero" class="viewer-cta" href="https://diorame.dumaker.com/?ver=1&amp;ref=landing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="13" rx="2"/><path d="M2.5 10.5h19M7 6.5v4M12 6.5v4M17 6.5v4"/></svg><span><b>Step inside a diorama</b>Tilt your phone or tablet to look around</span></a></div>
+        </div>
+        <figure class="sub-video sub-video--tall">
+          <video class="js-autoplay" muted loop playsinline preload="metadata" poster="../../assets/img/diorama-visor-poster.webp" width="720" height="934" aria-label="A test on an iPad: as the tablet is tilted and brought closer, the drawing&#x27;s layers separate in depth, with a blue goat and a character in a red jacket moving differently from the yellow background.">
+            <source src="../../assets/video/diorama-visor.webm" type="video/webm">
+            <source src="../../assets/video/diorama-visor.mp4" type="video/mp4">
+          </video>
+          <figcaption>A real test on an iPad. A flat, layered drawing, seen by tilting the tablet.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="what">
+      <div class="wrap">
+        <h2 class="h-2">What Diorama mode is</h2>
+        <p>Diorama is the third view in Diorame, next to Draw and Cinema. It opens your drawing in a viewer where every layer sits at its own depth. As you tilt your phone or tablet, the near layers move more than the far ones. It is the same effect you get from a train window: the fence flies by and the mountains barely move.</p>
+        <p>It is not augmented reality, and it is not a 3D model built from a photo. It is your usual drawing, in layers, and a viewer that reads your device's motion. On a computer you look with the mouse, inside a window shaped like a phone or a tablet.</p>
+        <figure class="pill-shot pill-shot--page"><img src="../../assets/img/pill-modos-en.webp" width="900" height="112" alt="Diorame's top bar with its three modes: Draw, Cinema and Diorama, which is highlighted." loading="lazy" decoding="async"><figcaption>Diorama mode, in the top bar next to Draw and Cinema.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="how">
+      <div class="wrap">
+        <h2 class="h-2">How to see it on your phone, in four steps</h2>
+        <ol class="steps">
+        <li><b>Draw in layers.</b> Background, subject and foreground are enough for the depth to show. If it is already made in another app, drag in up to 10 PNG, JPG or WebP images, or open a PSD: each one comes in as a layer.</li>
+        <li><b>Press "Diorama".</b> It is in the top bar. On the computer or tablet, your drawing opens in the viewer just as it is at that moment.</li>
+        <li><b>Press "Send to phone".</b> A QR code and a link appear. Scan the code with your phone's camera, or open the link, and the drawing arrives with the same lens and framing you had.</li>
+        <li><b>Press "Turn on motion" and tilt.</b> The layers separate as you move the device. It opens with grunge, particles and Stop Motion on and a long 450 mm lens; adjust them in "Effects" and with the focal length slider. If you rotate the device, the framing resets by itself.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="private">
+      <div class="wrap">
+        <h2 class="h-2">What happens to your drawing</h2>
+        <p>The transfer is encrypted and goes straight from one device to the other. The drawing is stored on no Diorame server and no account is needed. The two devices find each other through public third-party servers, but the drawing does not go through them.</p>
+        <p>The code and the link work while the sending window stays open on your computer, and you can keep drawing meanwhile. Up to 50 MB per drawing.</p>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="limits">
+      <div class="wrap">
+        <h2 class="h-2">What it does not do</h2>
+        <p>It does not turn a photo into a 3D model and it does not use augmented reality. A drawing on a single layer will look flat, because there is nothing to separate: the depth comes from the layers. The link depends on your computer keeping the window open, and some company or guest networks do not let the two devices connect; in that case the phone tells you at which step it failed, and you can always save the .dior, move it to your phone and open it with "Open your .dior". For drawing, a tablet or a computer is still better.</p>
+      </div>
+    </section>
+
+    <section class="sub-sec" id="more">
+      <div class="wrap">
+        <h2 class="h-2">Keep going</h2>
+        <p><a class="link" href="/en/#diorama">Diorama mode on the home page</a><br><a class="link" href="/en/parallax-illustration/">Parallax illustration without After Effects</a></p>
+      </div>
+    </section>
+
+    <section class="sec faq" id="faq">
+      <div class="wrap grid">
+        <aside class="faq-aside">
+          <h2 class="h-1">Questions</h2>
+        </aside>
+        <div class="faq-body">
+          <div class="faq-group">
+            <details class="qa">
+              <summary><span>Can I see a drawing in 3D on my phone without installing anything?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes. Diorame runs in the browser. You open the drawing on a computer or tablet, press Diorama and "Send to phone", and scan the QR code with your phone. There is no app to install and no account to create.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Is it augmented reality?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>No. Diorame does not build a 3D model or overlay anything on your camera. Every layer of your drawing sits at a different depth, and the viewer reads your phone or tablet's motion to shift them according to their distance. It is parallax, the same effect you see from a train window.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Which drawings look best?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Those with several layers separated by depth: background, subject and foreground already show. A drawing on a single layer looks flat, because the depth comes from the layers. You can also import images and PSDs from other apps as layers.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Is my drawing uploaded to a server?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>It is stored on no Diorame server. The transfer is encrypted and goes straight from one device to the other. Public third-party servers are used only so the two devices can find each other, and the drawing does not go through them.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Does it work on iPhone and Android?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes. The receiving device needs iOS 17.4 or Chrome 119, and sending needs Chrome 119, Firefox 121 or Safari 17.4. The browser may ask for permission to read the device's motion. On Android, with Diorame installed, you can also share a .dior file to Diorame with the Share menu to open it in the viewer.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>How much does it cost?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Nothing. Diorame is free forever, with no account, and open source (CC BY-NC-SA 4.0).</p></div></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap grid">
+      <div class="col-who">
+        <p class="col-cta-line hand">What are you waiting for? Draw something.</p>
+        <a data-lp="lp_open_app/footer_button" class="btn btn--ink btn--on-dark no-mobile" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">
+          Open Diorame
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <nav class="col-links" aria-label="Links">
+        <a data-lp="lp_open_app/footer_link" href="https://diorame.dumaker.com/?ref=landing" target="_blank" rel="noopener">Open Diorame</a>
+        <a href="https://super-riso.dumaker.com" target="_blank" rel="noopener">Super Riso Lab</a>
+        <a href="/en/risograph-app/">Risograph app</a>
+        <a href="/en/parallax-illustration/">Parallax illustration</a>
+        <a href="/en/view-drawing-in-3d-on-phone/">View a drawing in 3D on your phone</a>
+        <a href="/en/install-app/">Install as an app</a>
+        <a data-lp="lp_video_click/tour/footer_link" href="https://youtu.be/CDC0PQLCHCQ" target="_blank" rel="noopener noreferrer">Interface tour (2 min)</a>
+        <a href="https://github.com/DrKlanes/diorame" target="_blank" rel="noopener">Code on GitHub</a>
+        <a href="https://ko-fi.com/dumaker" target="_blank" rel="noopener">Support it on Ko-fi</a>
+        <a href="https://www.instagram.com/diorameapp/" target="_blank" rel="noopener">Diorame on Instagram</a>
+        <a href="https://www.instagram.com/dumaker/" target="_blank" rel="noopener">Dumaker on Instagram</a>
+      </nav>
+      <div class="col-base">
+        <span>Diorame™ 2026 · An idea by <a href="https://www.instagram.com/dumaker/" target="_blank" rel="noopener">@dumaker</a> · Made in Albacete, Spain</span>
+        <span>Inspired by <a href="https://www.iorama.studio/graintouch" target="_blank" rel="noopener">Graintouch</a> · CC BY-NC-SA 4.0 licence</span>
+        <span>No generative AI, in the app or in the Lab.</span>
+        <details class="privacy">
+          <summary>Privacy</summary>
+          <p>We measure visits and clicks anonymously with GoatCounter: no cookies, and no personal data stored. The app uses the same measurement. Your browser only keeps preferences, such as the language; the site is hosted on GitHub Pages.</p>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/analytics.js?v=1" defer></script>
+  <script src="../../assets/site.js?v=22" defer></script>
+</body>
+</html>
