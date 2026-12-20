@@ -919,3 +919,6 @@ body { transition: background-color .5s ease; }
 .pill-shot--page img { display: block; width: 100%; height: auto; border-radius: 999px; box-shadow: 0 10px 26px -14px rgba(26, 12, 48, .35); }
 .pill-shot--page figcaption { margin-top: 10px; font-size: var(--t-14); color: var(--ink-3); }
 .dmode-more { margin-top: clamp(28px, 3vw, 44px); }
+.sub-videos { display: grid; grid-template-columns: 300px 420px; gap: clamp(24px, 3vw, 48px); align-items: start; margin-top: clamp(32px, 4vw, 56px); }
+.sub-videos .sub-video { margin-top: 0; }
+@media (max-width: 800px) { .sub-videos { grid-template-columns: 1fr; } .sub-video--phone { max-width: 300px; } }

@@ -29,7 +29,7 @@ landing/
 │   ├── fonts/          # self-hosted Manrope, Sora and Chewy
 │   ├── paper/          # paper textures
 │   ├── diorama/        # hero layers
-│   ├── img/, video/    # optimised images (webp) and clips (`pill-modos-*` is the Draw / Cinema / Diorama pill, `diorama-visor.*` the iPad test, trimmed, no audio)
+│   ├── img/, video/    # optimised images (webp) and clips (`pill-modos-*` is the Draw / Cinema / Diorama pill, `diorama-visor.*` the iPad test, trimmed, no audio, `diorama-movil.*` the viewer in a phone-sized window with simulated tilt: the real viewer, `?ver=diorama-3d`, driven frame by frame with Chromium's device-orientation override and a virtual clock; say "simulated" in the caption)
 ├── sitemap.xml, robots.txt
 └── .github/workflows/deploy.yml
 ```
