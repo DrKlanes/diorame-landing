@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
 
   <title>Diorame · App de dibujo gratuita con profundidad 3D y efectos de cámara cinemáticos</title>
-  <meta name="description" content="Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas o importa tus imágenes y PSD, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Sin instalación ni cuenta.">
+  <meta name="description" content="Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas o importa tus imágenes y PSD, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Enséñalo en el móvil como un diorama que se asoma al inclinarlo. Sin instalación ni cuenta.">
   <meta name="robots" content="index,follow">
   <meta name="author" content="Dumaker">
   <meta name="theme-color" content="#f4f0e8">
@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=40">
+  <link rel="stylesheet" href="../assets/site.css?v=42">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,11 +39,20 @@
   ],
   "name": "Diorame",
   "url": "https://diorame.com/es/",
-  "description": "Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas o importa tus imágenes y PSD, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Sin instalación ni cuenta.",
+  "description": "Diorame es una app de ilustración gratuita que funciona en el navegador. Dibuja en 2D por capas o importa tus imágenes y PSD, anima cuadro a cuadro y dale vida en 3D con cámaras parallax, efectos cinemáticos e impresión riso, fotocopia y stencil. Enséñalo en el móvil como un diorama que se asoma al inclinarlo. Sin instalación ni cuenta.",
   "inLanguage": "es",
   "applicationCategory": "DesignApplication",
   "operatingSystem": "Any (web browser)",
   "isAccessibleForFree": true,
+  "featureList": [
+    "Dibujo 2D por capas con profundidad 3D automática",
+    "Importación de imágenes y PSD como capas",
+    "Animación cuadro a cuadro",
+    "Cámaras cinemáticas y efectos de cine, con exportación a vídeo",
+    "Modo Diorama: ver el dibujo inclinando el móvil o la tablet",
+    "Envío del dibujo al móvil por código QR o enlace, cifrado y directo",
+    "Impresión riso, fotocopia y stencil en tiempo real"
+  ],
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -86,7 +95,7 @@
       "name": "¿En qué dispositivos y navegadores funciona?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En cualquier navegador moderno de escritorio o tablet: Chrome, Firefox, Safari y Edge. Los móviles no están soportados, por diseño: en una pantalla tan pequeña no hay sitio para sacarle partido. Super Riso Lab sí funciona en móvil, aunque está pensado para escritorio."
+        "text": "En cualquier navegador moderno de escritorio o tablet: Chrome, Firefox, Safari y Edge. Para dibujar, los móviles no sirven, por diseño: en una pantalla tan pequeña no hay sitio para sacarle partido. Para ver tus dibujos como diorama inclinando el aparato, sí: ahí el móvil es el mejor sitio. Super Riso Lab también funciona en móvil, aunque está pensado para escritorio."
       }
     },
     {
@@ -336,6 +345,70 @@
         "@type": "Answer",
         "text": "Un rack focus automático. El foco recorre tus capas de ida y vuelta y frena en cada una para que se vea nítida un instante. Eliges cuánto tiempo pasa en cada capa, de 1,5 a 8 segundos, y se combina con cualquier cámara."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el modo Diorama de Diorame?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es la tercera vista de la barra superior, junto a Dibujar y Cine. Abre tu dibujo en un visor donde las capas se separan según su profundidad: inclinas el móvil o la tablet, o mueves el ratón en un ordenador, y miras dentro del dibujo como por la ventana de una maqueta. No hace falta saber de 3D."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué diferencia hay entre Cine y Diorama?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Cine la cámara se mueve sola con un preset y puedes exportar el resultado como vídeo. En Diorama la cámara eres tú: la mueves con el movimiento de tu móvil o tu tablet, o con el ratón, y no se graba nada. Cine sirve para producir una toma; Diorama, para enseñar el dibujo en la mano."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo paso mi dibujo al móvil para verlo como diorama?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Abre el dibujo en Diorame desde un ordenador o una tablet, pulsa Diorama y después «Enviar al móvil». Aparece un código QR y un enlace: escanea el código con la cámara del móvil o abre el enlace, y el dibujo llega con la misma lente y el mismo encuadre que tenías. Si no conecta, guarda el .dior, pásalo al móvil y ábrelo allí con «Abrir tu .dior»."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El dibujo se sube a algún servidor? ¿Es privado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No se guarda en ningún servidor de Diorame. El envío va cifrado y directo de un aparato al otro, y no hace falta cuenta. Para que los dos se encuentren se usan servidores públicos de terceros, pero el dibujo no pasa por ellos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto tiempo vale el código QR o el enlace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mientras la ventana de envío siga abierta en tu ordenador. Si la cierras o apagas el equipo, deja de funcionar, porque el dibujo no se guarda en ningún sitio. Mientras tanto puedes seguir dibujando en el editor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Funciona en iPhone y en Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, para ver dibujos como diorama. El aparato que recibe necesita iOS 17.4 o Chrome 119, y para enviar hace falta Chrome 119, Firefox 121 o Safari 17.4. El navegador puede pedir permiso para leer el movimiento del dispositivo. En Android, con Diorame instalado, también puedes compartir un archivo .dior con Compartir y Diorame para abrirlo directo en el visor; en iOS esa opción no existe. Para dibujar, sigue siendo mejor una tablet o un ordenador."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué no me llega el dibujo al móvil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prueba con los dos aparatos en la misma wifi, o con el móvil en datos. Algunas redes de empresa o de invitados no dejan conectar, y el móvil te dice en qué tramo ha fallado. En iOS no salgas de la pantalla ni cambies de app hasta que llegue: si el visor pasa a segundo plano a medias, el envío se corta. El límite es de 50 MB por dibujo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo ver un diorama de ejemplo sin dibujar nada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Dos dioramas tienen enlace propio y se abren directo en el visor: diorame.dumaker.com/?ver=nazgul y diorame.dumaker.com/?ver=diorama-3d. Abre cualquiera de ellos en tu móvil o tu tablet e inclina el aparato."
+      }
     }
   ]
 }
@@ -357,6 +430,7 @@
         <a href="#importa">Importa</a>
         <a href="#anima">Anima</a>
         <a href="#cine">Cine</a>
+        <a href="#diorama">Diorama</a>
         <a href="#super-riso">Super Riso</a>
         <a href="#imprime">Imprime</a>
         <a href="#faq">Preguntas</a>
@@ -379,6 +453,7 @@
         <li><a href="#importa">Importa</a></li>
         <li><a href="#anima">Anima</a></li>
         <li><a href="#cine">Cine</a></li>
+        <li><a href="#diorama">Diorama</a></li>
         <li><a href="#super-riso">Super Riso</a></li>
         <li><a href="#imprime">Imprime</a></li>
         <li><a href="#faq">Preguntas</a></li>
@@ -445,8 +520,8 @@
     <!-- ═══ MARQUESINA ═══ -->
     <div class="marquee" aria-label="Puntos fuertes">
       <div class="marquee-track">
-        <ul><li>Gratis para siempre</li><li>Sin cuenta</li><li>Sin instalación</li><li>En el navegador</li><li>Escritorio y tablet</li><li>Apple Pencil y stylus</li><li>Exporta PNG, SVG, MP4 y GIF</li><li>Proyectos .dior</li><li>Código abierto</li><li>Hecho por un ilustrador</li></ul>
-        <ul aria-hidden="true"><li>Gratis para siempre</li><li>Sin cuenta</li><li>Sin instalación</li><li>En el navegador</li><li>Escritorio y tablet</li><li>Apple Pencil y stylus</li><li>Exporta PNG, SVG, MP4 y GIF</li><li>Proyectos .dior</li><li>Código abierto</li><li>Hecho por un ilustrador</li></ul>
+        <ul><li>Gratis para siempre</li><li>Sin cuenta</li><li>Sin instalación</li><li>En el navegador</li><li>Escritorio y tablet</li><li>Míralo en el móvil</li><li>Apple Pencil y stylus</li><li>Exporta PNG, SVG, MP4 y GIF</li><li>Proyectos .dior</li><li>Código abierto</li><li>Hecho por un ilustrador</li></ul>
+        <ul aria-hidden="true"><li>Gratis para siempre</li><li>Sin cuenta</li><li>Sin instalación</li><li>En el navegador</li><li>Escritorio y tablet</li><li>Míralo en el móvil</li><li>Apple Pencil y stylus</li><li>Exporta PNG, SVG, MP4 y GIF</li><li>Proyectos .dior</li><li>Código abierto</li><li>Hecho por un ilustrador</li></ul>
       </div>
     </div>
 
@@ -673,6 +748,49 @@
       </div>
     </section>
 
+    <!-- ═══ DIORAMA ═══ -->
+    <section class="sec dmode" id="diorama">
+      <div class="wrap">
+        <div class="grid sec-head">
+          <h2 class="h-1 rv">Diorama<small>Inclina el móvil y asómate a tu dibujo.</small></h2>
+        </div>
+
+        <div class="grid imp-grid">
+          <div class="qs-copy imp-copy rv">
+            <p class="lead">Dibujar es mirar en plano; Diorama es asomarte. El visor saca tu dibujo del editor y lo pone en tu mano: inclinas el móvil o la tablet y cada capa se mueve según lo lejos que esté, como cuando miras una maqueta por una ventana.</p>
+            <figure class="pill-shot">
+              <img src="../assets/img/pill-modos-es.webp" width="900" height="114" alt="La barra superior de Diorame con sus tres modos: Dibujar, Cine y Diorama." loading="lazy" decoding="async">
+              <figcaption>El modo Diorama, en la barra de arriba, junto a Dibujar y Cine.</figcaption>
+            </figure>
+            <ol class="steps">
+              <li><b>Pulsa «Diorama».</b> Tu dibujo se abre en el visor tal como está en ese momento. En un ordenador lo miras con el ratón, dentro de una ventana con forma de móvil o de tablet, y arrastras para encuadrar.</li>
+              <li><b>Envíalo al móvil.</b> «Enviar al móvil» te da un código QR y un enlace. Escanea el código con la cámara y el dibujo llega con la misma lente y el mismo encuadre. Va cifrado, directo de un aparato al otro y sin pasar por servidores de Diorame. El enlace vale mientras esa ventana siga abierta, y mientras tanto puedes seguir dibujando.</li>
+              <li><b>Inclina y mira dentro.</b> En el móvil o la tablet pulsa «Activar movimiento» y las capas se separan al mover el aparato. Se abre con grunge, partículas y Stop Motion encendidos y una lente larga de 450 mm; los ajustas en «Efectos» y con el deslizador de distancia focal. Si giras el aparato, el encuadre se recoloca solo.</li>
+              <li><b>Dos dioramas ya abiertos.</b> Para verlos sin dibujar nada: <a class="link" data-lp="lp_open_viewer/diorama_nazgul" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">Nazgul</a> y <a class="link" data-lp="lp_open_viewer/diorama_3d" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">Diorama 3D</a>, cada uno con su enlace fijo.</li>
+            </ol>
+          </div>
+          <div class="imp-spec rv">
+            <div class="plate plate--video plate--diorama">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/diorama-visor-poster.webp" width="720" height="934" aria-label="Prueba en un iPad: al inclinar y acercar la tablet, las capas del dibujo se separan en profundidad, con una cabra azul y un personaje de chaqueta roja que se mueven distinto que el fondo amarillo.">
+                <source src="../assets/video/diorama-visor.webm" type="video/webm">
+                <source src="../assets/video/diorama-visor.mp4" type="video/mp4">
+              </video>
+            </div>
+            <p class="muted plate-cap">Prueba real en un iPad, sin editar el efecto.</p>
+            <h3 class="h-3">En corto</h3>
+            <dl class="specs">
+              <div><dt>Dónde</dt><dd>«Diorama», en la barra de arriba</dd></div>
+              <div><dt>Ordenador</dt><dd>Con el ratón, en una ventana con forma de móvil o tablet</dd></div>
+              <div><dt>Móvil y tablet</dt><dd>Inclinando el aparato, o arrastrando</dd></div>
+              <div><dt>Enviar</dt><dd>Código QR o enlace, cifrado y directo, hasta 50 MB</dd></div>
+              <div><dt>Android</dt><dd>Compartir y Diorame, con la app instalada</dd></div>
+              <div><dt>Cuenta</dt><dd>Ninguna. El dibujo no se guarda en ningún servidor</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ SUPER RISO ═══ -->
     <section class="sec sr" id="super-riso">
       <div class="wrap">
@@ -839,7 +957,7 @@
       <div class="wrap grid">
         <aside class="faq-aside">
           <h2 class="h-1">Preguntas</h2>
-          <ul class="faq-nav"><li><a href="#faq-empezar">Empezar</a></li><li><a href="#faq-dibujar">Dibujar y animar</a></li><li><a href="#faq-cine">Cine</a></li><li><a href="#faq-riso">Super Riso e impresión</a></li><li><a href="#faq-proyecto">Sobre el proyecto</a></li></ul>
+          <ul class="faq-nav"><li><a href="#faq-empezar">Empezar</a></li><li><a href="#faq-dibujar">Dibujar y animar</a></li><li><a href="#faq-cine">Cine</a></li><li><a href="#faq-diorama">Modo Diorama</a></li><li><a href="#faq-riso">Super Riso e impresión</a></li><li><a href="#faq-proyecto">Sobre el proyecto</a></li></ul>
         </aside>
         <div class="faq-body">
           <div class="faq-group" id="faq-empezar">
@@ -854,7 +972,7 @@
             </details>
             <details class="qa">
               <summary><span>¿En qué dispositivos y navegadores funciona?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>En cualquier navegador moderno de escritorio o tablet: Chrome, Firefox, Safari y Edge. Los móviles no están soportados, por diseño: en una pantalla tan pequeña no hay sitio para sacarle partido. Super Riso Lab sí funciona en móvil, aunque está pensado para escritorio.</p></div></div>
+              <div class="qa-a"><div><p>En cualquier navegador moderno de escritorio o tablet: Chrome, Firefox, Safari y Edge. Para dibujar, los móviles no sirven, por diseño: en una pantalla tan pequeña no hay sitio para sacarle partido. Para ver tus dibujos como diorama inclinando el aparato, sí: ahí el móvil es el mejor sitio. Super Riso Lab también funciona en móvil, aunque está pensado para escritorio.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>¿Puedo instalar Diorame como app?</span><i aria-hidden="true"></i></summary>
@@ -949,6 +1067,41 @@
             <details class="qa">
               <summary><span>¿Qué es el Barrido de la profundidad de campo?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Un rack focus automático. El foco recorre tus capas de ida y vuelta y frena en cada una para que se vea nítida un instante. Eliges cuánto tiempo pasa en cada capa, de 1,5 a 8 segundos, y se combina con cualquier cámara.</p></div></div>
+            </details>
+          </div>
+          <div class="faq-group" id="faq-diorama">
+            <h3 class="faq-gname">Modo Diorama</h3>
+            <details class="qa">
+              <summary><span>¿Qué es el modo Diorama de Diorame?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Es la tercera vista de la barra superior, junto a Dibujar y Cine. Abre tu dibujo en un visor donde las capas se separan según su profundidad: inclinas el móvil o la tablet, o mueves el ratón en un ordenador, y miras dentro del dibujo como por la ventana de una maqueta. No hace falta saber de 3D.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Qué diferencia hay entre Cine y Diorama?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>En Cine la cámara se mueve sola con un preset y puedes exportar el resultado como vídeo. En Diorama la cámara eres tú: la mueves con el movimiento de tu móvil o tu tablet, o con el ratón, y no se graba nada. Cine sirve para producir una toma; Diorama, para enseñar el dibujo en la mano.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Cómo paso mi dibujo al móvil para verlo como diorama?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Abre el dibujo en Diorame desde un ordenador o una tablet, pulsa Diorama y después «Enviar al móvil». Aparece un código QR y un enlace: escanea el código con la cámara del móvil o abre el enlace, y el dibujo llega con la misma lente y el mismo encuadre que tenías. Si no conecta, guarda el .dior, pásalo al móvil y ábrelo allí con «Abrir tu .dior».</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿El dibujo se sube a algún servidor? ¿Es privado?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>No se guarda en ningún servidor de Diorame. El envío va cifrado y directo de un aparato al otro, y no hace falta cuenta. Para que los dos se encuentren se usan servidores públicos de terceros, pero el dibujo no pasa por ellos.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Cuánto tiempo vale el código QR o el enlace?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Mientras la ventana de envío siga abierta en tu ordenador. Si la cierras o apagas el equipo, deja de funcionar, porque el dibujo no se guarda en ningún sitio. Mientras tanto puedes seguir dibujando en el editor.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Funciona en iPhone y en Android?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí, para ver dibujos como diorama. El aparato que recibe necesita iOS 17.4 o Chrome 119, y para enviar hace falta Chrome 119, Firefox 121 o Safari 17.4. El navegador puede pedir permiso para leer el movimiento del dispositivo. En Android, con Diorame instalado, también puedes compartir un archivo .dior con Compartir y Diorame para abrirlo directo en el visor; en iOS esa opción no existe. Para dibujar, sigue siendo mejor una tablet o un ordenador.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Por qué no me llega el dibujo al móvil?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Prueba con los dos aparatos en la misma wifi, o con el móvil en datos. Algunas redes de empresa o de invitados no dejan conectar, y el móvil te dice en qué tramo ha fallado. En iOS no salgas de la pantalla ni cambies de app hasta que llegue: si el visor pasa a segundo plano a medias, el envío se corta. El límite es de 50 MB por dibujo.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo ver un diorama de ejemplo sin dibujar nada?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí. Dos dioramas tienen enlace propio y se abren directo en el visor: <a class="link" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">diorame.dumaker.com/?ver=nazgul</a> y <a class="link" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">diorame.dumaker.com/?ver=diorama-3d</a>. Abre cualquiera de ellos en tu móvil o tu tablet e inclina el aparato.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-riso">

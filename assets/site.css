@@ -904,3 +904,11 @@ body { transition: background-color .5s ease; }
 /* the Colabora section is also called .chip (same class as the pill button): no grey band, the card is enough */
 .sec.chip { background: none; border-top: 0; }
 .sec.chip + .faq { border-top: 0; }
+
+/* Diorama mode section (home): the pill of modes and the iPad test video */
+.dmode .pill-shot { margin: 0 0 32px; max-width: 400px; }
+.dmode .pill-shot img { display: block; width: 100%; height: auto; border-radius: 999px; box-shadow: 0 10px 26px -14px rgba(26, 12, 48, .35); }
+.dmode .pill-shot figcaption { margin-top: 10px; font-size: var(--t-14, 14px); color: var(--ink-3); }
+.plate--diorama { aspect-ratio: 720 / 934; margin-bottom: 12px; }
+.plate--diorama video { transform: none; }
+.plate-cap { font-size: var(--t-14, 14px); margin: 0 0 28px; }
