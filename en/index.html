@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=44">
+  <link rel="stylesheet" href="../assets/site.css?v=45">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,12 +46,12 @@
   "isAccessibleForFree": true,
   "featureList": [
     "2D layered drawing with automatic 3D depth",
-    "Import images and PSDs as layers",
-    "Frame-by-frame animation",
     "Cinematic cameras and film effects, with video export",
+    "Real-time riso, photocopy and stencil printing",
+    "Import images and PSDs as layers",
     "Diorama mode: look into your drawing by tilting your phone or tablet",
     "Send a drawing to your phone by QR code or link, encrypted and direct",
-    "Real-time riso, photocopy and stencil printing"
+    "Frame-by-frame animation"
   ],
   "offers": {
     "@type": "Offer",
@@ -427,12 +427,10 @@
       </a>
       <nav class="nav-links" aria-label="Sections">
         <a href="#draw">Draw</a>
-        <a href="#import">Import</a>
-        <a href="#animate">Animate</a>
         <a href="#cinema">Cinema</a>
-        <a href="#diorama">Diorama</a>
         <a href="#super-riso">Super Riso</a>
         <a href="#print">Print</a>
+        <a href="#more">And more</a>
         <a href="#faq">Questions</a>
       </nav>
       <div class="nav-right">
@@ -450,12 +448,10 @@
     <nav class="menu-panel" id="menu-panel" aria-label="Sections" hidden>
       <ul>
         <li><a href="#draw">Draw</a></li>
-        <li><a href="#import">Import</a></li>
-        <li><a href="#animate">Animate</a></li>
         <li><a href="#cinema">Cinema</a></li>
-        <li><a href="#diorama">Diorama</a></li>
         <li><a href="#super-riso">Super Riso</a></li>
         <li><a href="#print">Print</a></li>
+        <li><a href="#more">And more</a></li>
         <li><a href="#faq">Questions</a></li>
       </ul>
     </nav>
@@ -576,127 +572,7 @@
               <span class="tech-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.52 13.25C7.52 15.25 3.52 18.25 4.02 19.25C5.52 21.25 9.02 16.75 11.02 14.75M16.02 13.25L10.89 8.38L9.44 9.84C8.65 10.62 8.65 11.88 9.44 12.66L11.61 14.84C12.39 15.62 13.65 15.62 14.44 14.84L16.02 13.25ZM16.02 13.25L20.02 9.25L15.02 4.25L10.52 8.75M14.52 8.25L16.52 6.25"/></svg> Brush</span>
               <span class="tech-desc"><span>Flowing, uniform or ink strokes, with a thickness you can change later. It brings the grass, the texture and the detail.</span></span>
             </button>
-            <p class="sr-about">Plus: eraser, text with 5 custom fonts, layer moving and fixed colour palettes. The constraints are part of the design, not a limit. Export to PNG, SVG or video, or save your project as a .dior file.</p>
-          </div>
-        </div>
-
-        <div class="grid qs-grid qs" id="perfect-shapes">
-          <figure class="qs-demo rv" role="img" aria-label="Animation: a hand-drawn line, rectangle and oval are held still and become the clean shape; with Shift they turn into a 15° line, a square and a circle.">
-            <div class="qs-cards"><div class="qs-card"><p class="qs-name">Line</p>
-<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
-<path class="qs-hand" pathLength="1" d="M30 112 C58 111 78 103 102 100 C128 96 150 90 170 84 C186 80 196 78 206 74"/>
-<circle class="qs-ring" pathLength="1" cx="206" cy="74" r="9"/>
-<line class="qs-snap" x1="30" y1="112" x2="206" y2="74"/>
-<line class="qs-perf" x1="30" y1="112" x2="204" y2="65.4"/>
-<text class="qs-tag" x="236" y="14" text-anchor="end">15°</text>
-</svg></div><div class="qs-card"><p class="qs-name">Rectangle</p>
-<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
-<path class="qs-hand" pathLength="1" d="M40 40 C90 36 140 41 192 37 C197 70 190 100 194 124 C140 129 90 120 38 126 C43 90 36 66 41 41"/>
-<circle class="qs-ring" pathLength="1" cx="40" cy="40" r="9"/>
-<rect class="qs-snap" x="40" y="38" width="152" height="86" rx="2"/>
-<rect class="qs-perf" x="56.5" y="21.5" width="119" height="119" rx="2"/>
-<text class="qs-tag" x="236" y="14" text-anchor="end">square</text>
-</svg></div><div class="qs-card"><p class="qs-name">Oval</p>
-<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
-<path class="qs-hand" pathLength="1" d="M205 80 C206 52 165 30 120 30 C72 30 36 52 36 82 C36 110 74 130 122 130 C170 130 204 108 207 76"/>
-<circle class="qs-ring" pathLength="1" cx="206" cy="78" r="9"/>
-<ellipse class="qs-snap" cx="120" cy="80" rx="85" ry="50"/>
-<circle class="qs-perf" cx="120" cy="80" r="67.5"/>
-<text class="qs-tag" x="236" y="14" text-anchor="end">circle</text>
-</svg></div></div>
-            <figcaption class="qs-cap" aria-hidden="true"><span class="c1">Draw and hold the end still…</span><span class="c2">…and the shape cleans itself up.</span><span class="c3">With <span class="qs-key">Shift</span>, perfect.</span></figcaption>
-          </figure>
-          <div class="qs-copy rv">
-            <h3 class="h-2">Perfect shapes</h3>
-            <p class="lead">With Blob or Brush, draw a line, a box or an oval by hand and hold the end of the stroke still. Diorame turns it into clean geometry.</p>
-            <ol class="steps">
-              <li><b>Draw and hold.</b> Keep the pointer still for half a second. The stroke becomes a straight line, a rectangle or an ellipse. Blob only gives closed shapes: a rectangle (three sides are enough) or an ellipse.</li>
-              <li><b>Adjust without letting go.</b> While you keep holding, move the pointer: a line changes length and angle, and closed shapes grow and turn without distorting.</li>
-              <li><b>Make it perfect.</b> Hold <b>Shift</b> and you get a square, a circle or a line in 15° steps. On a tablet, tap with one finger right after releasing. Not what you meant? <b>Esc</b> gives your hand stroke back.</li>
-            </ol>
-            <p class="qs-note">It comes switched on. Turn it off with the «Hold to shape» switch, or keep perfection on with «Perfect shape», in the drawing bar.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ IMPORT ═══ -->
-    <section class="sec import" id="import">
-      <div class="wrap">
-        <div class="grid sec-head">
-          <h2 class="h-1 rv">Import<small>Your drawings from other apps, as layers.</small></h2>
-        </div>
-
-        <div class="grid imp-grid">
-          <div class="qs-copy imp-copy rv">
-            <p class="lead">Draw wherever you like. Drag in your images or a PSD and each one comes into Diorame as a layer, with its own depth. What comes next (camera, focus, effects, printing) you already know.</p>
-            <ol class="steps">
-              <li><b>Drop several at once.</b> Drag them onto the window or pick them with Shift in “Import image”. PNG, JPG or WebP, up to 10 per drawing, one per layer. They arrive in the order of the number in the file name: 1 at the bottom, 2 on top of it, and so on.</li>
-              <li><b>Or open a PSD.</b> Every visible layer or group becomes a Diorame layer, in its place. Hidden layers, opacity and masks are respected. Layer styles and adjustment layers are lost, and it tells you so. If it has more than 10 layers, it tells you that too and imports nothing.</li>
-              <li><b>Remove the background, no AI.</b> If the image has no transparency, a panel lets you set the tolerance, the edges and the inner holes, clear specks and crop to the drawing. You see the result before you apply it.</li>
-              <li><b>Keep drawing on top.</b> The eraser, “Paint inside” and “Paint behind” work on images, and so do Blob and Brush. In Cinema, lens distortion bends them like the rest of the drawing.</li>
-            </ol>
-          </div>
-          <div class="imp-spec rv">
-            <div class="plate plate--video plate--import">
-              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/importa-paisaje-poster.webp" width="720" height="900" aria-label="A landscape imported as layers: Diorame's camera travels along a red cliff with a small figure in the distance and a huge face in the sky.">
-                <source src="../assets/video/importa-paisaje.webm" type="video/webm">
-                <source src="../assets/video/importa-paisaje.mp4" type="video/mp4">
-              </video>
-            </div>
-            <h3 class="h-3">In short</h3>
-            <dl class="specs">
-              <div><dt>Formats</dt><dd>PNG, JPG, WebP and PSD</dd></div>
-              <div><dt>Limit</dt><dd>10 images per drawing, up to 2048 px a side</dd></div>
-              <div><dt>Order</dt><dd>By the number in the file name</dd></div>
-              <div><dt>Background</dt><dd>Remove background, no AI</dd></div>
-              <div><dt>Then</dt><dd>Cinema, effects and Super Riso, like any layer</dd></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ ANIMA ═══ -->
-    <section class="sec anim" id="animate">
-      <div class="wrap">
-        <div class="grid sec-head">
-          <h2 class="h-1 rv">Animate<small>Every layer, a frame.</small></h2>
-        </div>
-
-        <div class="grid anim-grid">
-          <div class="anim-side">
-            <p class="lead rv">The same layers you draw become frames. A flipbook inside the canvas: no timeline, no rigging, frame by frame.</p>
-            <dl class="specs rv">
-              <div><dt>Frame rate</dt><dd>4, 6, 8 or 12 frames per second</dd></div>
-              <div><dt>Playback</dt><dd>Loop or ping-pong</dd></div>
-              <div><dt>Reference</dt><dd>Onion skin</dd></div>
-              <div><dt>Shortcuts</dt><dd>P plays, N new frame, O onion skin</dd></div>
-              <div><dt>In Cinema</dt><dd>The camera moves while it plays</dd></div>
-              <div><dt>Export</dt><dd>MP4, WebM, GIF or PNG sequence</dd></div>
-            </dl>
-          </div>
-
-          <div class="flip rv" id="flip">
-            <div class="flip-stage" aria-label="Frame-by-frame animation demo: a bee flies with onion skinning" role="img">
-              <img class="flip-ghost g2" src="../assets/img/abeja.webp" alt="" width="300" height="319">
-              <img class="flip-ghost g1" src="../assets/img/abeja.webp" alt="" width="300" height="319">
-              <img class="flip-bee" src="../assets/img/abeja.webp" alt="" width="300" height="319">
-              <span class="flip-count num" id="flip-count">1 / 8</span>
-            </div>
-            <div class="flip-ui">
-              <div class="seg" role="group" aria-label="Frames per second">
-                <button type="button" data-fps="4">4 fps</button>
-                <button type="button" data-fps="6">6 fps</button>
-                <button type="button" data-fps="8" aria-pressed="true">8 fps</button>
-                <button type="button" data-fps="12">12 fps</button>
-              </div>
-              <div class="seg" role="group" aria-label="Playback">
-                <button type="button" data-mode="loop" aria-pressed="true">Loop</button>
-                <button type="button" data-mode="pingpong">Ping-pong</button>
-              </div>
-              <button type="button" class="chip" id="flip-onion" aria-pressed="true">Onion skin</button>
-            </div>
+            <p class="sr-about">Plus: eraser, text with 5 custom fonts, layer moving and fixed colour palettes. Need a clean circle? Hold the end of the stroke still and you get a <a href="#perfect-shapes">perfect shape</a>. The constraints are part of the design, not a limit. Export to PNG, SVG or video, or save your project as a .dior file.</p>
           </div>
         </div>
       </div>
@@ -707,6 +583,7 @@
       <div class="wrap">
         <div class="grid sec-head">
           <h2 class="h-1 rv">Cinema<small>This is where it comes alive.</small></h2>
+          <p class="rv">Every layer you draw already sits at its own distance. Switch to Cinema and the camera moves in among them: what's in front rushes by, the background barely moves, and your flat drawing has depth.</p>
         </div>
 
         <div class="cine-screen rv">
@@ -745,50 +622,6 @@
           </div>
         </div>
         <p class="cine-more"><a class="link" href="/en/parallax-illustration/">Parallax illustration without After Effects</a></p>
-      </div>
-    </section>
-
-    <!-- ═══ DIORAMA ═══ -->
-    <section class="sec dmode" id="diorama">
-      <div class="wrap">
-        <div class="grid sec-head">
-          <h2 class="h-1 rv">Diorama<small>Tilt your phone and look into your drawing.</small></h2>
-        </div>
-
-        <div class="grid imp-grid">
-          <div class="qs-copy imp-copy rv">
-            <p class="lead">Drawing is looking at it flat; Diorama is leaning in. The viewer takes your drawing out of the editor and puts it in your hand: tilt your phone or tablet and every layer moves according to how far away it is, like looking at a scale model through a window.</p>
-            <figure class="pill-shot">
-              <img src="../assets/img/pill-modos-en.webp" width="900" height="112" alt="Diorame's top bar with its three modes: Draw, Cinema and Diorama." loading="lazy" decoding="async">
-              <figcaption>Diorama mode, in the top bar next to Draw and Cinema.</figcaption>
-            </figure>
-            <ol class="steps">
-              <li><b>Press "Diorama".</b> Your drawing opens in the viewer just as it is at that moment. On a computer you look with the mouse, inside a window shaped like a phone or a tablet, and drag to frame it.</li>
-              <li><b>Send it to your phone.</b> "Send to phone" gives you a QR code and a link. Scan the code with your camera and the drawing arrives with the same lens and framing. It is encrypted, goes straight from one device to the other and never passes through a Diorame server. The link works while that window stays open, and you can keep drawing meanwhile.</li>
-              <li><b>Tilt and look inside.</b> On your phone or tablet press "Turn on motion" and the layers separate as you move the device. It opens with grunge, particles and Stop Motion on and a long 450 mm lens; adjust them in "Effects" and with the focal length slider. If you rotate the device, the framing resets by itself.</li>
-              <li><b>Two dioramas already open.</b> To see them without drawing anything: <a class="link" data-lp="lp_open_viewer/diorama_nazgul" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">Nazgul</a> and <a class="link" data-lp="lp_open_viewer/diorama_3d" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">Diorama 3D</a>, each with its own fixed link.</li>
-            </ol>
-          </div>
-          <div class="imp-spec rv">
-            <div class="plate plate--video plate--diorama">
-              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/diorama-visor-poster.webp" width="720" height="934" aria-label="A test on an iPad: as the tablet is tilted and brought closer, the drawing's layers separate in depth, with a blue goat and a character in a red jacket moving differently from the yellow background.">
-                <source src="../assets/video/diorama-visor.webm" type="video/webm">
-                <source src="../assets/video/diorama-visor.mp4" type="video/mp4">
-              </video>
-            </div>
-            <p class="muted plate-cap">A real test on an iPad, with no edits to the effect.</p>
-            <h3 class="h-3">At a glance</h3>
-            <dl class="specs">
-              <div><dt>Where</dt><dd>"Diorama", in the top bar</dd></div>
-              <div><dt>Computer</dt><dd>With the mouse, in a window shaped like a phone or tablet</dd></div>
-              <div><dt>Phone and tablet</dt><dd>Tilting the device, or dragging</dd></div>
-              <div><dt>Send</dt><dd>QR code or link, encrypted and direct, up to 50 MB</dd></div>
-              <div><dt>Android</dt><dd>Share to Diorame, with the app installed</dd></div>
-              <div><dt>Account</dt><dd>None. The drawing is stored on no server</dd></div>
-            </dl>
-          </div>
-        </div>
-        <p class="cine-more dmode-more"><a class="link" href="/en/view-drawing-in-3d-on-phone/">View a drawing in 3D on your phone, step by step</a></p>
       </div>
     </section>
 
@@ -912,6 +745,155 @@
       </div>
     </section>
 
+    <!-- ═══ AND MORE ═══ -->
+    <section class="sec more" id="more">
+      <div class="wrap">
+        <div class="grid sec-head">
+          <h2 class="h-1 rv">And you can do much more<small>It's there for when you need it.</small></h2>
+        </div>
+
+        <div class="xgrid">
+          <article class="xcard import rv" id="import">
+            <div class="plate plate--video xplate xplate--import">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/importa-paisaje-poster.webp" width="720" height="900" aria-label="A landscape imported as layers: Diorame's camera travels along a red cliff with a small figure in the distance and a huge face in the sky.">
+                <source src="../assets/video/importa-paisaje.webm" type="video/webm">
+                <source src="../assets/video/importa-paisaje.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">PSD and PNG</span>
+            </div>
+            <h3 class="h-2">Import<small>Your drawings from other apps, as layers.</small></h3>
+            <p>Draw wherever you like. Drag in your images or a PSD and each one comes into Diorame as a layer, with its own depth. What comes next (camera, focus, effects, printing) you already know.</p>
+            <details class="qa">
+              <summary><span>How to import</span><i aria-hidden="true"></i></summary>
+              <ol class="steps">
+                <li><b>Drop several at once.</b> Drag them onto the window or pick them with Shift in “Import image”. PNG, JPG or WebP, up to 10 per drawing, one per layer. They arrive in the order of the number in the file name: 1 at the bottom, 2 on top of it, and so on.</li>
+                <li><b>Or open a PSD.</b> Every visible layer or group becomes a Diorame layer, in its place. Hidden layers, opacity and masks are respected. Layer styles and adjustment layers are lost, and it tells you so. If it has more than 10 layers, it tells you that too and imports nothing.</li>
+                <li><b>Remove the background, no AI.</b> If the image has no transparency, a panel lets you set the tolerance, the edges and the inner holes, clear specks and crop to the drawing. You see the result before you apply it.</li>
+                <li><b>Keep drawing on top.</b> The eraser, “Paint inside” and “Paint behind” work on images, and so do Blob and Brush. In Cinema, lens distortion bends them like the rest of the drawing.</li>
+              </ol>
+              <dl class="specs">
+                <div><dt>Formats</dt><dd>PNG, JPG, WebP and PSD</dd></div>
+                <div><dt>Limit</dt><dd>10 images per drawing, up to 2048 px a side</dd></div>
+                <div><dt>Order</dt><dd>By the number in the file name</dd></div>
+                <div><dt>Background</dt><dd>Remove background, no AI</dd></div>
+                <div><dt>Then</dt><dd>Cinema, effects and Super Riso, like any layer</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="xcard dmode rv" id="diorama">
+            <div class="plate plate--video xplate xplate--diorama">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/diorama-visor-poster.webp" width="720" height="934" aria-label="A test on an iPad: as the tablet is tilted and brought closer, the drawing's layers separate in depth, with a blue goat and a character in a red jacket moving differently from the yellow background.">
+                <source src="../assets/video/diorama-visor.webm" type="video/webm">
+                <source src="../assets/video/diorama-visor.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">Real test on an iPad</span>
+            </div>
+            <h3 class="h-2">Diorama<small>Tilt your phone and look into your drawing.</small></h3>
+            <p>Drawing is looking at it flat; Diorama is leaning in. The viewer takes your drawing out of the editor and puts it in your hand: tilt your phone or tablet and every layer moves according to how far away it is, like looking at a scale model through a window.</p>
+            <p class="xlink"><a class="link" href="/en/view-drawing-in-3d-on-phone/">View a drawing in 3D on your phone, step by step</a></p>
+            <details class="qa">
+              <summary><span>How to use it and send it</span><i aria-hidden="true"></i></summary>
+              <figure class="pill-shot">
+                <img src="../assets/img/pill-modos-en.webp" width="900" height="112" alt="Diorame's top bar with its three modes: Draw, Cinema and Diorama." loading="lazy" decoding="async">
+                <figcaption>Diorama mode, in the top bar next to Draw and Cinema.</figcaption>
+              </figure>
+              <ol class="steps">
+                <li><b>Press "Diorama".</b> Your drawing opens in the viewer just as it is at that moment. On a computer you look with the mouse, inside a window shaped like a phone or a tablet, and drag to frame it.</li>
+                <li><b>Send it to your phone.</b> "Send to phone" gives you a QR code and a link. Scan the code with your camera and the drawing arrives with the same lens and framing. It is encrypted, goes straight from one device to the other and never passes through a Diorame server. The link works while that window stays open, and you can keep drawing meanwhile.</li>
+                <li><b>Tilt and look inside.</b> On your phone or tablet press "Turn on motion" and the layers separate as you move the device. It opens with grunge, particles and Stop Motion on and a long 450 mm lens; adjust them in "Effects" and with the focal length slider. If you rotate the device, the framing resets by itself.</li>
+                <li><b>Two dioramas already open.</b> To see them without drawing anything: <a class="link" data-lp="lp_open_viewer/diorama_nazgul" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">Nazgul</a> and <a class="link" data-lp="lp_open_viewer/diorama_3d" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">Diorama 3D</a>, each with its own fixed link.</li>
+              </ol>
+              <dl class="specs">
+                <div><dt>Where</dt><dd>"Diorama", in the top bar</dd></div>
+                <div><dt>Computer</dt><dd>With the mouse, in a window shaped like a phone or tablet</dd></div>
+                <div><dt>Phone and tablet</dt><dd>Tilting the device, or dragging</dd></div>
+                <div><dt>Send</dt><dd>QR code or link, encrypted and direct, up to 50 MB</dd></div>
+                <div><dt>Android</dt><dd>Share to Diorame, with the app installed</dd></div>
+                <div><dt>Account</dt><dd>None. The drawing is stored on no server</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="xcard anim rv" id="animate">
+            <div class="flip" id="flip">
+              <div class="flip-stage" aria-label="Frame-by-frame animation demo: a bee flies with onion skinning" role="img">
+                <img class="flip-ghost g2" src="../assets/img/abeja.webp" alt="" width="300" height="319">
+                <img class="flip-ghost g1" src="../assets/img/abeja.webp" alt="" width="300" height="319">
+                <img class="flip-bee" src="../assets/img/abeja.webp" alt="" width="300" height="319">
+                <span class="flip-count num" id="flip-count">1 / 8</span>
+              </div>
+              <div class="flip-ui">
+                <div class="seg" role="group" aria-label="Frames per second">
+                  <button type="button" data-fps="4">4 fps</button>
+                  <button type="button" data-fps="6">6 fps</button>
+                  <button type="button" data-fps="8" aria-pressed="true">8 fps</button>
+                  <button type="button" data-fps="12">12 fps</button>
+                </div>
+                <div class="seg" role="group" aria-label="Playback">
+                  <button type="button" data-mode="loop" aria-pressed="true">Loop</button>
+                  <button type="button" data-mode="pingpong">Ping-pong</button>
+                </div>
+                <button type="button" class="chip" id="flip-onion" aria-pressed="true">Onion skin</button>
+              </div>
+            </div>
+            <h3 class="h-2">Animate<small>Every layer, a frame.</small></h3>
+            <p>The same layers you draw become frames. A flipbook inside the canvas: no timeline, no rigging, frame by frame.</p>
+            <details class="qa">
+              <summary><span>Frame rate, shortcuts and formats</span><i aria-hidden="true"></i></summary>
+              <dl class="specs">
+                <div><dt>Frame rate</dt><dd>4, 6, 8 or 12 frames per second</dd></div>
+                <div><dt>Playback</dt><dd>Loop or ping-pong</dd></div>
+                <div><dt>Reference</dt><dd>Onion skin</dd></div>
+                <div><dt>Shortcuts</dt><dd>P plays, N new frame, O onion skin</dd></div>
+                <div><dt>In Cinema</dt><dd>The camera moves while it plays</dd></div>
+                <div><dt>Export</dt><dd>MP4, WebM, GIF or PNG sequence</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="xcard shapes rv" id="perfect-shapes">
+            <figure class="qs-demo" role="img" aria-label="Animation: a hand-drawn line, rectangle and oval are held still and become the clean shape; with Shift they turn into a 15° line, a square and a circle.">
+              <div class="qs-cards"><div class="qs-card"><p class="qs-name">Line</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M30 112 C58 111 78 103 102 100 C128 96 150 90 170 84 C186 80 196 78 206 74"/>
+<circle class="qs-ring" pathLength="1" cx="206" cy="74" r="9"/>
+<line class="qs-snap" x1="30" y1="112" x2="206" y2="74"/>
+<line class="qs-perf" x1="30" y1="112" x2="204" y2="65.4"/>
+<text class="qs-tag" x="236" y="14" text-anchor="end">15°</text>
+</svg></div><div class="qs-card"><p class="qs-name">Rectangle</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M40 40 C90 36 140 41 192 37 C197 70 190 100 194 124 C140 129 90 120 38 126 C43 90 36 66 41 41"/>
+<circle class="qs-ring" pathLength="1" cx="40" cy="40" r="9"/>
+<rect class="qs-snap" x="40" y="38" width="152" height="86" rx="2"/>
+<rect class="qs-perf" x="56.5" y="21.5" width="119" height="119" rx="2"/>
+<text class="qs-tag" x="236" y="14" text-anchor="end">square</text>
+</svg></div><div class="qs-card"><p class="qs-name">Oval</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M205 80 C206 52 165 30 120 30 C72 30 36 52 36 82 C36 110 74 130 122 130 C170 130 204 108 207 76"/>
+<circle class="qs-ring" pathLength="1" cx="206" cy="78" r="9"/>
+<ellipse class="qs-snap" cx="120" cy="80" rx="85" ry="50"/>
+<circle class="qs-perf" cx="120" cy="80" r="67.5"/>
+<text class="qs-tag" x="236" y="14" text-anchor="end">circle</text>
+</svg></div></div>
+              <figcaption class="qs-cap" aria-hidden="true"><span class="c1">Draw and hold the end still…</span><span class="c2">…and the shape cleans itself up.</span><span class="c3">With <span class="qs-key">Shift</span>, perfect.</span></figcaption>
+            </figure>
+            <h3 class="h-2">Perfect shapes<small>You draw freehand, it comes out clean.</small></h3>
+            <p>With Blob or Brush, draw a line, a box or an oval by hand and hold the end of the stroke still. Diorame turns it into clean geometry.</p>
+            <details class="qa">
+              <summary><span>How to do it</span><i aria-hidden="true"></i></summary>
+              <ol class="steps">
+                <li><b>Draw and hold.</b> Keep the pointer still for half a second. The stroke becomes a straight line, a rectangle or an ellipse. Blob only gives closed shapes: a rectangle (three sides are enough) or an ellipse.</li>
+                <li><b>Adjust without letting go.</b> While you keep holding, move the pointer: a line changes length and angle, and closed shapes grow and turn without distorting.</li>
+                <li><b>Make it perfect.</b> Hold <b>Shift</b> and you get a square, a circle or a line in 15° steps. On a tablet, tap with one finger right after releasing. Not what you meant? <b>Esc</b> gives your hand stroke back.</li>
+              </ol>
+              <p class="qs-note">It comes switched on. Turn it off with the «Hold to shape» switch, or keep perfection on with «Perfect shape», in the drawing bar.</p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ AUTOR ═══ -->
     <section class="sec maker" id="autor">
       <div class="wrap">
@@ -958,7 +940,7 @@
       <div class="wrap grid">
         <aside class="faq-aside">
           <h2 class="h-1">Questions</h2>
-          <ul class="faq-nav"><li><a href="#faq-start">Getting started</a></li><li><a href="#faq-draw">Drawing and animation</a></li><li><a href="#faq-cinema">Cinema</a></li><li><a href="#faq-diorama">Diorama mode</a></li><li><a href="#faq-riso">Super Riso and printing</a></li><li><a href="#faq-project">About the project</a></li></ul>
+          <ul class="faq-nav"><li><a href="#faq-start">Getting started</a></li><li><a href="#faq-draw">Drawing and animation</a></li><li><a href="#faq-cinema">Cinema</a></li><li><a href="#faq-riso">Super Riso and printing</a></li><li><a href="#faq-diorama">Diorama mode</a></li><li><a href="#faq-project">About the project</a></li></ul>
         </aside>
         <div class="faq-body">
           <div class="faq-group" id="faq-start">
@@ -1070,6 +1052,33 @@
               <div class="qa-a"><div><p>An automatic rack focus. The focus goes back and forth through your layers and slows down on each one so it looks sharp for a moment. You choose how long it spends on each layer, from 1.5 to 8 seconds, and it works with any camera.</p></div></div>
             </details>
           </div>
+          <div class="faq-group" id="faq-riso">
+            <h3 class="faq-gname">Super Riso and printing</h3>
+            <details class="qa">
+              <summary><span>What is Super Riso?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>A Cinema effect that makes your scene look hand-printed, in real time, with three techniques: Riso, Photocopy and Stencil. It's applied to every frame, whether the camera is moving or holding still in Flat, so it works with your animations too. They share one-click styles, print settings, animated reprinting from 4 to 12 fps and full-quality export. On iPad it lightens itself automatically.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Can I make risograph-style illustration?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes. Diorame was born from the riso look: fixed palettes, procedural halftone and registration effects. For a richer finish, Super Riso turns your scene into a scanned risograph, with up to 8 inks, grain or dot screens, misregistration and its own paper textures.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Can I make photocopy or copy art effects?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes, with Super Riso's Photocopy technique, punk and zine style: toner darkness, copy-of-a-copy generations, real grime (specks, hairs, scratches, drum streaks), line or photo mode, fluorescent papers and hand colouring over the copy with marker or watercolour.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Can I make stencil and spray paint art?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes, with the Stencil technique: 1 to 4 stencils by tone or by your drawing's colours, cut bridges, spray speckle, lifted stencil, drips, splatters and a background cloud, on wall, dark wall, cardboard, canvas, wood or paper. Drips and splatters appear when the camera is still, by design.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>What is Super Riso Lab?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Diorame's print studio: free, in your browser and with no account. Open any image or a .dior project, apply Riso, Photocopy or Stencil, choose from seven papers and export. With a .dior you frame your drawing with zoom and pan, and everything is redrawn as vectors. From Draw you get there with Export › Super Riso, and come back with ‹ Diorame.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Can I really print my drawings?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes. Super Riso Lab exports sheets from A6 to A2 at up to 600 dpi, print runs of variations, a video loop and one plate per ink, ready for a real riso. If you just want your drawing as it is, “No effect” exports it in high resolution.</p></div></div>
+            </details>
+          </div>
           <div class="faq-group" id="faq-diorama">
             <h3 class="faq-gname">Diorama mode</h3>
             <details class="qa">
@@ -1103,33 +1112,6 @@
             <details class="qa">
               <summary><span>Can I see an example diorama without drawing anything?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Yes. Two dioramas have their own link and open straight in the viewer: <a class="link" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">diorame.dumaker.com/?ver=nazgul</a> and <a class="link" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">diorame.dumaker.com/?ver=diorama-3d</a>. Open either on your phone or tablet and tilt the device.</p></div></div>
-            </details>
-          </div>
-          <div class="faq-group" id="faq-riso">
-            <h3 class="faq-gname">Super Riso and printing</h3>
-            <details class="qa">
-              <summary><span>What is Super Riso?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>A Cinema effect that makes your scene look hand-printed, in real time, with three techniques: Riso, Photocopy and Stencil. It's applied to every frame, whether the camera is moving or holding still in Flat, so it works with your animations too. They share one-click styles, print settings, animated reprinting from 4 to 12 fps and full-quality export. On iPad it lightens itself automatically.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>Can I make risograph-style illustration?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Yes. Diorame was born from the riso look: fixed palettes, procedural halftone and registration effects. For a richer finish, Super Riso turns your scene into a scanned risograph, with up to 8 inks, grain or dot screens, misregistration and its own paper textures.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>Can I make photocopy or copy art effects?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Yes, with Super Riso's Photocopy technique, punk and zine style: toner darkness, copy-of-a-copy generations, real grime (specks, hairs, scratches, drum streaks), line or photo mode, fluorescent papers and hand colouring over the copy with marker or watercolour.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>Can I make stencil and spray paint art?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Yes, with the Stencil technique: 1 to 4 stencils by tone or by your drawing's colours, cut bridges, spray speckle, lifted stencil, drips, splatters and a background cloud, on wall, dark wall, cardboard, canvas, wood or paper. Drips and splatters appear when the camera is still, by design.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>What is Super Riso Lab?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Diorame's print studio: free, in your browser and with no account. Open any image or a .dior project, apply Riso, Photocopy or Stencil, choose from seven papers and export. With a .dior you frame your drawing with zoom and pan, and everything is redrawn as vectors. From Draw you get there with Export › Super Riso, and come back with ‹ Diorame.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>Can I really print my drawings?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Yes. Super Riso Lab exports sheets from A6 to A2 at up to 600 dpi, print runs of variations, a video loop and one plate per ink, ready for a real riso. If you just want your drawing as it is, “No effect” exports it in high resolution.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-project">

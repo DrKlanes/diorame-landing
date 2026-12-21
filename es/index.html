@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=44">
+  <link rel="stylesheet" href="../assets/site.css?v=45">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,12 +46,12 @@
   "isAccessibleForFree": true,
   "featureList": [
     "Dibujo 2D por capas con profundidad 3D automática",
-    "Importación de imágenes y PSD como capas",
-    "Animación cuadro a cuadro",
     "Cámaras cinemáticas y efectos de cine, con exportación a vídeo",
+    "Impresión riso, fotocopia y stencil en tiempo real",
+    "Importación de imágenes y PSD como capas",
     "Modo Diorama: ver el dibujo inclinando el móvil o la tablet",
     "Envío del dibujo al móvil por código QR o enlace, cifrado y directo",
-    "Impresión riso, fotocopia y stencil en tiempo real"
+    "Animación cuadro a cuadro"
   ],
   "offers": {
     "@type": "Offer",
@@ -427,12 +427,10 @@
       </a>
       <nav class="nav-links" aria-label="Secciones">
         <a href="#dibuja">Dibuja</a>
-        <a href="#importa">Importa</a>
-        <a href="#anima">Anima</a>
         <a href="#cine">Cine</a>
-        <a href="#diorama">Diorama</a>
         <a href="#super-riso">Super Riso</a>
         <a href="#imprime">Imprime</a>
+        <a href="#mas">Y más</a>
         <a href="#faq">Preguntas</a>
       </nav>
       <div class="nav-right">
@@ -450,12 +448,10 @@
     <nav class="menu-panel" id="menu-panel" aria-label="Secciones" hidden>
       <ul>
         <li><a href="#dibuja">Dibuja</a></li>
-        <li><a href="#importa">Importa</a></li>
-        <li><a href="#anima">Anima</a></li>
         <li><a href="#cine">Cine</a></li>
-        <li><a href="#diorama">Diorama</a></li>
         <li><a href="#super-riso">Super Riso</a></li>
         <li><a href="#imprime">Imprime</a></li>
+        <li><a href="#mas">Y más</a></li>
         <li><a href="#faq">Preguntas</a></li>
       </ul>
     </nav>
@@ -576,127 +572,7 @@
               <span class="tech-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.52 13.25C7.52 15.25 3.52 18.25 4.02 19.25C5.52 21.25 9.02 16.75 11.02 14.75M16.02 13.25L10.89 8.38L9.44 9.84C8.65 10.62 8.65 11.88 9.44 12.66L11.61 14.84C12.39 15.62 13.65 15.62 14.44 14.84L16.02 13.25ZM16.02 13.25L20.02 9.25L15.02 4.25L10.52 8.75M14.52 8.25L16.52 6.25"/></svg> Brush</span>
               <span class="tech-desc"><span>Trazos fluidos, uniformes o de tinta, con un grosor que puedes cambiar después. Es lo que da la hierba, las texturas y el detalle.</span></span>
             </button>
-            <p class="sr-about">Y además: borrador, texto con 5 fuentes propias, mover capas y paletas de color fijas. Las restricciones son parte del diseño, no un límite. Exporta a PNG, SVG o vídeo, o guarda tu proyecto en un archivo .dior.</p>
-          </div>
-        </div>
-
-        <div class="grid qs-grid qs" id="formas-perfectas">
-          <figure class="qs-demo rv" role="img" aria-label="Animación: un trazo hecho a mano de una línea, un rectángulo y un óvalo se mantiene quieto y se convierte en la forma limpia; con Mayús pasa a línea a 15°, cuadrado y círculo.">
-            <div class="qs-cards"><div class="qs-card"><p class="qs-name">Línea</p>
-<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
-<path class="qs-hand" pathLength="1" d="M30 112 C58 111 78 103 102 100 C128 96 150 90 170 84 C186 80 196 78 206 74"/>
-<circle class="qs-ring" pathLength="1" cx="206" cy="74" r="9"/>
-<line class="qs-snap" x1="30" y1="112" x2="206" y2="74"/>
-<line class="qs-perf" x1="30" y1="112" x2="204" y2="65.4"/>
-<text class="qs-tag" x="236" y="14" text-anchor="end">15°</text>
-</svg></div><div class="qs-card"><p class="qs-name">Rectángulo</p>
-<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
-<path class="qs-hand" pathLength="1" d="M40 40 C90 36 140 41 192 37 C197 70 190 100 194 124 C140 129 90 120 38 126 C43 90 36 66 41 41"/>
-<circle class="qs-ring" pathLength="1" cx="40" cy="40" r="9"/>
-<rect class="qs-snap" x="40" y="38" width="152" height="86" rx="2"/>
-<rect class="qs-perf" x="56.5" y="21.5" width="119" height="119" rx="2"/>
-<text class="qs-tag" x="236" y="14" text-anchor="end">cuadrado</text>
-</svg></div><div class="qs-card"><p class="qs-name">Óvalo</p>
-<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
-<path class="qs-hand" pathLength="1" d="M205 80 C206 52 165 30 120 30 C72 30 36 52 36 82 C36 110 74 130 122 130 C170 130 204 108 207 76"/>
-<circle class="qs-ring" pathLength="1" cx="206" cy="78" r="9"/>
-<ellipse class="qs-snap" cx="120" cy="80" rx="85" ry="50"/>
-<circle class="qs-perf" cx="120" cy="80" r="67.5"/>
-<text class="qs-tag" x="236" y="14" text-anchor="end">círculo</text>
-</svg></div></div>
-            <figcaption class="qs-cap" aria-hidden="true"><span class="c1">Dibuja y deja quieto el final…</span><span class="c2">…y la forma se limpia sola.</span><span class="c3">Con <span class="qs-key">Mayús</span>, perfecta.</span></figcaption>
-          </figure>
-          <div class="qs-copy rv">
-            <h3 class="h-2">Formas perfectas</h3>
-            <p class="lead">Con Blob o Brush, dibuja a mano una línea, una caja o un óvalo y deja quieto el final del trazo. Diorame lo convierte en geometría limpia.</p>
-            <ol class="steps">
-              <li><b>Dibuja y mantén.</b> Deja el puntero quieto medio segundo. El trazo pasa a ser una línea recta, un rectángulo o una elipse. Blob solo da formas cerradas: un rectángulo (bastan tres lados) o una elipse.</li>
-              <li><b>Ajusta sin soltar.</b> Mientras sigues sujetando, mueve el puntero: la línea cambia de largo y de ángulo, y las formas cerradas se agrandan y giran sin deformarse.</li>
-              <li><b>Hazla perfecta.</b> Mantén <b>Mayús</b> y sale un cuadrado, un círculo o una línea en pasos de 15°. En tablet, toca con un dedo justo al soltar. ¿No era eso? <b>Esc</b> te devuelve el trazo a mano.</li>
-            </ol>
-            <p class="qs-note">Viene activado. Puedes apagarlo con el interruptor «Formas al mantener», o dejar fija la perfección con «Forma perfecta», en la barra de dibujo.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ IMPORTA ═══ -->
-    <section class="sec import" id="importa">
-      <div class="wrap">
-        <div class="grid sec-head">
-          <h2 class="h-1 rv">Importa<small>Tus dibujos de otras apps, como capas.</small></h2>
-        </div>
-
-        <div class="grid imp-grid">
-          <div class="qs-copy imp-copy rv">
-            <p class="lead">Dibuja donde quieras. Arrastra tus imágenes o un PSD y cada una entra en Diorame como una capa, con su propia profundidad. Lo que sigue (cámara, foco, efectos, impresión) ya lo conoces.</p>
-            <ol class="steps">
-              <li><b>Suelta varias a la vez.</b> Arrástralas a la ventana o elígelas con Mayús en «Importar imagen». PNG, JPG o WebP, hasta 10 por dibujo, una por capa. Entran ordenadas por el número del nombre: la 1 abajo, la 2 encima, y así.</li>
-              <li><b>O abre un PSD.</b> Cada capa o grupo visible pasa a ser una capa de Diorame, en su sitio. Se respetan las capas ocultas, la opacidad y las máscaras. Los estilos de capa y las capas de ajuste se pierden, y te avisa. Si trae más de 10 capas, también te avisa y no importa nada.</li>
-              <li><b>Quita el fondo, sin IA.</b> Si la imagen no tiene transparencia, un panel te deja ajustar la tolerancia, los bordes y los huecos interiores, limpiar migas y recortar al dibujo. Ves el resultado antes de aplicarlo.</li>
-              <li><b>Sigue dibujando encima.</b> La goma, «Pintar dentro» y «Pintar detrás» actúan sobre las imágenes, y Blob y Brush también. En Cine la distorsión de lente las curva como al resto del dibujo.</li>
-            </ol>
-          </div>
-          <div class="imp-spec rv">
-            <div class="plate plate--video plate--import">
-              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/importa-paisaje-poster.webp" width="720" height="900" aria-label="Una escena de paisaje importada como capas: la cámara de Diorame recorre una pared roja con una figura al fondo y un rostro enorme en el cielo.">
-                <source src="../assets/video/importa-paisaje.webm" type="video/webm">
-                <source src="../assets/video/importa-paisaje.mp4" type="video/mp4">
-              </video>
-            </div>
-            <h3 class="h-3">En corto</h3>
-            <dl class="specs">
-              <div><dt>Formatos</dt><dd>PNG, JPG, WebP y PSD</dd></div>
-              <div><dt>Límite</dt><dd>10 imágenes por dibujo, hasta 2048 px de lado</dd></div>
-              <div><dt>Orden</dt><dd>Por el número del nombre</dd></div>
-              <div><dt>Fondo</dt><dd>Quitar fondo, sin IA</dd></div>
-              <div><dt>Después</dt><dd>Cine, efectos y Super Riso, como cualquier capa</dd></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ ANIMA ═══ -->
-    <section class="sec anim" id="anima">
-      <div class="wrap">
-        <div class="grid sec-head">
-          <h2 class="h-1 rv">Anima<small>Cada capa, un fotograma.</small></h2>
-        </div>
-
-        <div class="grid anim-grid">
-          <div class="anim-side">
-            <p class="lead rv">Las mismas capas que dibujas se convierten en fotogramas. Un flipbook dentro del lienzo: sin línea de tiempo, sin rigging, cuadro a cuadro.</p>
-            <dl class="specs rv">
-              <div><dt>Ritmo</dt><dd>4, 6, 8 o 12 fotogramas por segundo</dd></div>
-              <div><dt>Repetición</dt><dd>Bucle o ping-pong</dd></div>
-              <div><dt>Referencia</dt><dd>Papel cebolla</dd></div>
-              <div><dt>Atajos</dt><dd>P reproduce, N fotograma nuevo, O papel cebolla</dd></div>
-              <div><dt>En Cine</dt><dd>La cámara se mueve mientras se anima</dd></div>
-              <div><dt>Exporta</dt><dd>MP4, WebM, GIF o secuencia PNG</dd></div>
-            </dl>
-          </div>
-
-          <div class="flip rv" id="flip">
-            <div class="flip-stage" aria-label="Demostración de animación cuadro a cuadro: una abeja vuela con papel cebolla" role="img">
-              <img class="flip-ghost g2" src="../assets/img/abeja.webp" alt="" width="300" height="319">
-              <img class="flip-ghost g1" src="../assets/img/abeja.webp" alt="" width="300" height="319">
-              <img class="flip-bee" src="../assets/img/abeja.webp" alt="" width="300" height="319">
-              <span class="flip-count num" id="flip-count">1 / 8</span>
-            </div>
-            <div class="flip-ui">
-              <div class="seg" role="group" aria-label="Fotogramas por segundo">
-                <button type="button" data-fps="4">4 fps</button>
-                <button type="button" data-fps="6">6 fps</button>
-                <button type="button" data-fps="8" aria-pressed="true">8 fps</button>
-                <button type="button" data-fps="12">12 fps</button>
-              </div>
-              <div class="seg" role="group" aria-label="Repetición">
-                <button type="button" data-mode="loop" aria-pressed="true">Bucle</button>
-                <button type="button" data-mode="pingpong">Ping-pong</button>
-              </div>
-              <button type="button" class="chip" id="flip-onion" aria-pressed="true">Papel cebolla</button>
-            </div>
+            <p class="sr-about">Y además: borrador, texto con 5 fuentes propias, mover capas y paletas de color fijas. ¿Un círculo limpio? Deja quieto el final del trazo y sale una <a href="#formas-perfectas">forma perfecta</a>. Las restricciones son parte del diseño, no un límite. Exporta a PNG, SVG o vídeo, o guarda tu proyecto en un archivo .dior.</p>
           </div>
         </div>
       </div>
@@ -707,6 +583,7 @@
       <div class="wrap">
         <div class="grid sec-head">
           <h2 class="h-1 rv">Cine<small>Aquí es donde todo cobra vida.</small></h2>
+          <p class="rv">Cada capa que dibujas ya está a su distancia. Pasas a Cine y la cámara se mete entre ellas: lo de delante corre, lo del fondo apenas se mueve, y tu dibujo plano tiene profundidad.</p>
         </div>
 
         <div class="cine-screen rv">
@@ -745,50 +622,6 @@
           </div>
         </div>
         <p class="cine-more"><a class="link" href="/es/ilustracion-parallax/">Ilustración parallax sin After Effects</a></p>
-      </div>
-    </section>
-
-    <!-- ═══ DIORAMA ═══ -->
-    <section class="sec dmode" id="diorama">
-      <div class="wrap">
-        <div class="grid sec-head">
-          <h2 class="h-1 rv">Diorama<small>Inclina el móvil y asómate a tu dibujo.</small></h2>
-        </div>
-
-        <div class="grid imp-grid">
-          <div class="qs-copy imp-copy rv">
-            <p class="lead">Dibujar es mirar en plano; Diorama es asomarte. El visor saca tu dibujo del editor y lo pone en tu mano: inclinas el móvil o la tablet y cada capa se mueve según lo lejos que esté, como cuando miras una maqueta por una ventana.</p>
-            <figure class="pill-shot">
-              <img src="../assets/img/pill-modos-es.webp" width="900" height="114" alt="La barra superior de Diorame con sus tres modos: Dibujar, Cine y Diorama." loading="lazy" decoding="async">
-              <figcaption>El modo Diorama, en la barra de arriba, junto a Dibujar y Cine.</figcaption>
-            </figure>
-            <ol class="steps">
-              <li><b>Pulsa «Diorama».</b> Tu dibujo se abre en el visor tal como está en ese momento. En un ordenador lo miras con el ratón, dentro de una ventana con forma de móvil o de tablet, y arrastras para encuadrar.</li>
-              <li><b>Envíalo al móvil.</b> «Enviar al móvil» te da un código QR y un enlace. Escanea el código con la cámara y el dibujo llega con la misma lente y el mismo encuadre. Va cifrado, directo de un aparato al otro y sin pasar por servidores de Diorame. El enlace vale mientras esa ventana siga abierta, y mientras tanto puedes seguir dibujando.</li>
-              <li><b>Inclina y mira dentro.</b> En el móvil o la tablet pulsa «Activar movimiento» y las capas se separan al mover el aparato. Se abre con grunge, partículas y Stop Motion encendidos y una lente larga de 450 mm; los ajustas en «Efectos» y con el deslizador de distancia focal. Si giras el aparato, el encuadre se recoloca solo.</li>
-              <li><b>Dos dioramas ya abiertos.</b> Para verlos sin dibujar nada: <a class="link" data-lp="lp_open_viewer/diorama_nazgul" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">Nazgul</a> y <a class="link" data-lp="lp_open_viewer/diorama_3d" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">Diorama 3D</a>, cada uno con su enlace fijo.</li>
-            </ol>
-          </div>
-          <div class="imp-spec rv">
-            <div class="plate plate--video plate--diorama">
-              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/diorama-visor-poster.webp" width="720" height="934" aria-label="Prueba en un iPad: al inclinar y acercar la tablet, las capas del dibujo se separan en profundidad, con una cabra azul y un personaje de chaqueta roja que se mueven distinto que el fondo amarillo.">
-                <source src="../assets/video/diorama-visor.webm" type="video/webm">
-                <source src="../assets/video/diorama-visor.mp4" type="video/mp4">
-              </video>
-            </div>
-            <p class="muted plate-cap">Prueba real en un iPad, sin editar el efecto.</p>
-            <h3 class="h-3">En corto</h3>
-            <dl class="specs">
-              <div><dt>Dónde</dt><dd>«Diorama», en la barra de arriba</dd></div>
-              <div><dt>Ordenador</dt><dd>Con el ratón, en una ventana con forma de móvil o tablet</dd></div>
-              <div><dt>Móvil y tablet</dt><dd>Inclinando el aparato, o arrastrando</dd></div>
-              <div><dt>Enviar</dt><dd>Código QR o enlace, cifrado y directo, hasta 50 MB</dd></div>
-              <div><dt>Android</dt><dd>Compartir y Diorame, con la app instalada</dd></div>
-              <div><dt>Cuenta</dt><dd>Ninguna. El dibujo no se guarda en ningún servidor</dd></div>
-            </dl>
-          </div>
-        </div>
-        <p class="cine-more dmode-more"><a class="link" href="/es/ver-dibujo-3d-movil/">Ver un dibujo en 3D en el móvil, paso a paso</a></p>
       </div>
     </section>
 
@@ -912,6 +745,155 @@
       </div>
     </section>
 
+    <!-- ═══ Y MUCHO MÁS ═══ -->
+    <section class="sec more" id="mas">
+      <div class="wrap">
+        <div class="grid sec-head">
+          <h2 class="h-1 rv">Y puedes hacer mucho más<small>Está ahí para cuando lo necesites.</small></h2>
+        </div>
+
+        <div class="xgrid">
+          <article class="xcard import rv" id="importa">
+            <div class="plate plate--video xplate xplate--import">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/importa-paisaje-poster.webp" width="720" height="900" aria-label="Una escena de paisaje importada como capas: la cámara de Diorame recorre una pared roja con una figura al fondo y un rostro enorme en el cielo.">
+                <source src="../assets/video/importa-paisaje.webm" type="video/webm">
+                <source src="../assets/video/importa-paisaje.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">PSD y PNG</span>
+            </div>
+            <h3 class="h-2">Importa<small>Tus dibujos de otras apps, como capas.</small></h3>
+            <p>Dibuja donde quieras. Arrastra tus imágenes o un PSD y cada una entra en Diorame como una capa, con su propia profundidad. Lo que sigue (cámara, foco, efectos, impresión) ya lo conoces.</p>
+            <details class="qa">
+              <summary><span>Cómo se importa</span><i aria-hidden="true"></i></summary>
+              <ol class="steps">
+                <li><b>Suelta varias a la vez.</b> Arrástralas a la ventana o elígelas con Mayús en «Importar imagen». PNG, JPG o WebP, hasta 10 por dibujo, una por capa. Entran ordenadas por el número del nombre: la 1 abajo, la 2 encima, y así.</li>
+                <li><b>O abre un PSD.</b> Cada capa o grupo visible pasa a ser una capa de Diorame, en su sitio. Se respetan las capas ocultas, la opacidad y las máscaras. Los estilos de capa y las capas de ajuste se pierden, y te avisa. Si trae más de 10 capas, también te avisa y no importa nada.</li>
+                <li><b>Quita el fondo, sin IA.</b> Si la imagen no tiene transparencia, un panel te deja ajustar la tolerancia, los bordes y los huecos interiores, limpiar migas y recortar al dibujo. Ves el resultado antes de aplicarlo.</li>
+                <li><b>Sigue dibujando encima.</b> La goma, «Pintar dentro» y «Pintar detrás» actúan sobre las imágenes, y Blob y Brush también. En Cine la distorsión de lente las curva como al resto del dibujo.</li>
+              </ol>
+              <dl class="specs">
+                <div><dt>Formatos</dt><dd>PNG, JPG, WebP y PSD</dd></div>
+                <div><dt>Límite</dt><dd>10 imágenes por dibujo, hasta 2048 px de lado</dd></div>
+                <div><dt>Orden</dt><dd>Por el número del nombre</dd></div>
+                <div><dt>Fondo</dt><dd>Quitar fondo, sin IA</dd></div>
+                <div><dt>Después</dt><dd>Cine, efectos y Super Riso, como cualquier capa</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="xcard dmode rv" id="diorama">
+            <div class="plate plate--video xplate xplate--diorama">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/diorama-visor-poster.webp" width="720" height="934" aria-label="Prueba en un iPad: al inclinar y acercar la tablet, las capas del dibujo se separan en profundidad, con una cabra azul y un personaje de chaqueta roja que se mueven distinto que el fondo amarillo.">
+                <source src="../assets/video/diorama-visor.webm" type="video/webm">
+                <source src="../assets/video/diorama-visor.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">Prueba real en un iPad</span>
+            </div>
+            <h3 class="h-2">Diorama<small>Inclina el móvil y asómate a tu dibujo.</small></h3>
+            <p>Dibujar es mirar en plano; Diorama es asomarte. El visor saca tu dibujo del editor y lo pone en tu mano: inclinas el móvil o la tablet y cada capa se mueve según lo lejos que esté, como cuando miras una maqueta por una ventana.</p>
+            <p class="xlink"><a class="link" href="/es/ver-dibujo-3d-movil/">Ver un dibujo en 3D en el móvil, paso a paso</a></p>
+            <details class="qa">
+              <summary><span>Cómo se usa y cómo se envía</span><i aria-hidden="true"></i></summary>
+              <figure class="pill-shot">
+                <img src="../assets/img/pill-modos-es.webp" width="900" height="114" alt="La barra superior de Diorame con sus tres modos: Dibujar, Cine y Diorama." loading="lazy" decoding="async">
+                <figcaption>El modo Diorama, en la barra de arriba, junto a Dibujar y Cine.</figcaption>
+              </figure>
+              <ol class="steps">
+                <li><b>Pulsa «Diorama».</b> Tu dibujo se abre en el visor tal como está en ese momento. En un ordenador lo miras con el ratón, dentro de una ventana con forma de móvil o de tablet, y arrastras para encuadrar.</li>
+                <li><b>Envíalo al móvil.</b> «Enviar al móvil» te da un código QR y un enlace. Escanea el código con la cámara y el dibujo llega con la misma lente y el mismo encuadre. Va cifrado, directo de un aparato al otro y sin pasar por servidores de Diorame. El enlace vale mientras esa ventana siga abierta, y mientras tanto puedes seguir dibujando.</li>
+                <li><b>Inclina y mira dentro.</b> En el móvil o la tablet pulsa «Activar movimiento» y las capas se separan al mover el aparato. Se abre con grunge, partículas y Stop Motion encendidos y una lente larga de 450 mm; los ajustas en «Efectos» y con el deslizador de distancia focal. Si giras el aparato, el encuadre se recoloca solo.</li>
+                <li><b>Dos dioramas ya abiertos.</b> Para verlos sin dibujar nada: <a class="link" data-lp="lp_open_viewer/diorama_nazgul" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">Nazgul</a> y <a class="link" data-lp="lp_open_viewer/diorama_3d" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">Diorama 3D</a>, cada uno con su enlace fijo.</li>
+              </ol>
+              <dl class="specs">
+                <div><dt>Dónde</dt><dd>«Diorama», en la barra de arriba</dd></div>
+                <div><dt>Ordenador</dt><dd>Con el ratón, en una ventana con forma de móvil o tablet</dd></div>
+                <div><dt>Móvil y tablet</dt><dd>Inclinando el aparato, o arrastrando</dd></div>
+                <div><dt>Enviar</dt><dd>Código QR o enlace, cifrado y directo, hasta 50 MB</dd></div>
+                <div><dt>Android</dt><dd>Compartir y Diorame, con la app instalada</dd></div>
+                <div><dt>Cuenta</dt><dd>Ninguna. El dibujo no se guarda en ningún servidor</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="xcard anim rv" id="anima">
+            <div class="flip" id="flip">
+              <div class="flip-stage" aria-label="Demostración de animación cuadro a cuadro: una abeja vuela con papel cebolla" role="img">
+                <img class="flip-ghost g2" src="../assets/img/abeja.webp" alt="" width="300" height="319">
+                <img class="flip-ghost g1" src="../assets/img/abeja.webp" alt="" width="300" height="319">
+                <img class="flip-bee" src="../assets/img/abeja.webp" alt="" width="300" height="319">
+                <span class="flip-count num" id="flip-count">1 / 8</span>
+              </div>
+              <div class="flip-ui">
+                <div class="seg" role="group" aria-label="Fotogramas por segundo">
+                  <button type="button" data-fps="4">4 fps</button>
+                  <button type="button" data-fps="6">6 fps</button>
+                  <button type="button" data-fps="8" aria-pressed="true">8 fps</button>
+                  <button type="button" data-fps="12">12 fps</button>
+                </div>
+                <div class="seg" role="group" aria-label="Repetición">
+                  <button type="button" data-mode="loop" aria-pressed="true">Bucle</button>
+                  <button type="button" data-mode="pingpong">Ping-pong</button>
+                </div>
+                <button type="button" class="chip" id="flip-onion" aria-pressed="true">Papel cebolla</button>
+              </div>
+            </div>
+            <h3 class="h-2">Anima<small>Cada capa, un fotograma.</small></h3>
+            <p>Las mismas capas que dibujas se convierten en fotogramas. Un flipbook dentro del lienzo: sin línea de tiempo, sin rigging, cuadro a cuadro.</p>
+            <details class="qa">
+              <summary><span>Ritmo, atajos y formatos</span><i aria-hidden="true"></i></summary>
+              <dl class="specs">
+                <div><dt>Ritmo</dt><dd>4, 6, 8 o 12 fotogramas por segundo</dd></div>
+                <div><dt>Repetición</dt><dd>Bucle o ping-pong</dd></div>
+                <div><dt>Referencia</dt><dd>Papel cebolla</dd></div>
+                <div><dt>Atajos</dt><dd>P reproduce, N fotograma nuevo, O papel cebolla</dd></div>
+                <div><dt>En Cine</dt><dd>La cámara se mueve mientras se anima</dd></div>
+                <div><dt>Exporta</dt><dd>MP4, WebM, GIF o secuencia PNG</dd></div>
+              </dl>
+            </details>
+          </article>
+
+          <article class="xcard shapes rv" id="formas-perfectas">
+            <figure class="qs-demo" role="img" aria-label="Animación: un trazo hecho a mano de una línea, un rectángulo y un óvalo se mantiene quieto y se convierte en la forma limpia; con Mayús pasa a línea a 15°, cuadrado y círculo.">
+              <div class="qs-cards"><div class="qs-card"><p class="qs-name">Línea</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M30 112 C58 111 78 103 102 100 C128 96 150 90 170 84 C186 80 196 78 206 74"/>
+<circle class="qs-ring" pathLength="1" cx="206" cy="74" r="9"/>
+<line class="qs-snap" x1="30" y1="112" x2="206" y2="74"/>
+<line class="qs-perf" x1="30" y1="112" x2="204" y2="65.4"/>
+<text class="qs-tag" x="236" y="14" text-anchor="end">15°</text>
+</svg></div><div class="qs-card"><p class="qs-name">Rectángulo</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M40 40 C90 36 140 41 192 37 C197 70 190 100 194 124 C140 129 90 120 38 126 C43 90 36 66 41 41"/>
+<circle class="qs-ring" pathLength="1" cx="40" cy="40" r="9"/>
+<rect class="qs-snap" x="40" y="38" width="152" height="86" rx="2"/>
+<rect class="qs-perf" x="56.5" y="21.5" width="119" height="119" rx="2"/>
+<text class="qs-tag" x="236" y="14" text-anchor="end">cuadrado</text>
+</svg></div><div class="qs-card"><p class="qs-name">Óvalo</p>
+<svg viewBox="0 0 240 160" aria-hidden="true" focusable="false">
+<path class="qs-hand" pathLength="1" d="M205 80 C206 52 165 30 120 30 C72 30 36 52 36 82 C36 110 74 130 122 130 C170 130 204 108 207 76"/>
+<circle class="qs-ring" pathLength="1" cx="206" cy="78" r="9"/>
+<ellipse class="qs-snap" cx="120" cy="80" rx="85" ry="50"/>
+<circle class="qs-perf" cx="120" cy="80" r="67.5"/>
+<text class="qs-tag" x="236" y="14" text-anchor="end">círculo</text>
+</svg></div></div>
+              <figcaption class="qs-cap" aria-hidden="true"><span class="c1">Dibuja y deja quieto el final…</span><span class="c2">…y la forma se limpia sola.</span><span class="c3">Con <span class="qs-key">Mayús</span>, perfecta.</span></figcaption>
+            </figure>
+            <h3 class="h-2">Formas perfectas<small>Dibujas a pulso, sale limpio.</small></h3>
+            <p>Con Blob o Brush, dibuja a mano una línea, una caja o un óvalo y deja quieto el final del trazo. Diorame lo convierte en geometría limpia.</p>
+            <details class="qa">
+              <summary><span>Cómo se hace</span><i aria-hidden="true"></i></summary>
+              <ol class="steps">
+                <li><b>Dibuja y mantén.</b> Deja el puntero quieto medio segundo. El trazo pasa a ser una línea recta, un rectángulo o una elipse. Blob solo da formas cerradas: un rectángulo (bastan tres lados) o una elipse.</li>
+                <li><b>Ajusta sin soltar.</b> Mientras sigues sujetando, mueve el puntero: la línea cambia de largo y de ángulo, y las formas cerradas se agrandan y giran sin deformarse.</li>
+                <li><b>Hazla perfecta.</b> Mantén <b>Mayús</b> y sale un cuadrado, un círculo o una línea en pasos de 15°. En tablet, toca con un dedo justo al soltar. ¿No era eso? <b>Esc</b> te devuelve el trazo a mano.</li>
+              </ol>
+              <p class="qs-note">Viene activado. Puedes apagarlo con el interruptor «Formas al mantener», o dejar fija la perfección con «Forma perfecta», en la barra de dibujo.</p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ AUTOR ═══ -->
     <section class="sec maker" id="autor">
       <div class="wrap">
@@ -958,7 +940,7 @@
       <div class="wrap grid">
         <aside class="faq-aside">
           <h2 class="h-1">Preguntas</h2>
-          <ul class="faq-nav"><li><a href="#faq-empezar">Empezar</a></li><li><a href="#faq-dibujar">Dibujar y animar</a></li><li><a href="#faq-cine">Cine</a></li><li><a href="#faq-diorama">Modo Diorama</a></li><li><a href="#faq-riso">Super Riso e impresión</a></li><li><a href="#faq-proyecto">Sobre el proyecto</a></li></ul>
+          <ul class="faq-nav"><li><a href="#faq-empezar">Empezar</a></li><li><a href="#faq-dibujar">Dibujar y animar</a></li><li><a href="#faq-cine">Cine</a></li><li><a href="#faq-riso">Super Riso e impresión</a></li><li><a href="#faq-diorama">Modo Diorama</a></li><li><a href="#faq-proyecto">Sobre el proyecto</a></li></ul>
         </aside>
         <div class="faq-body">
           <div class="faq-group" id="faq-empezar">
@@ -1070,6 +1052,33 @@
               <div class="qa-a"><div><p>Un rack focus automático. El foco recorre tus capas de ida y vuelta y frena en cada una para que se vea nítida un instante. Eliges cuánto tiempo pasa en cada capa, de 1,5 a 8 segundos, y se combina con cualquier cámara.</p></div></div>
             </details>
           </div>
+          <div class="faq-group" id="faq-riso">
+            <h3 class="faq-gname">Super Riso e impresión</h3>
+            <details class="qa">
+              <summary><span>¿Qué es Super Riso?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Un efecto del modo Cine que da a tu escena el aspecto de una impresión hecha a mano, en tiempo real y con tres técnicas: Riso, Fotocopia y Stencil. Se aplica a cada fotograma, con la cámara en movimiento o quieta en Plana, así que también funciona con tus animaciones. Comparten estilos de un clic, ajustes de impresión, reimpresión animada de 4 a 12 fps y exportación a calidad completa. En iPad se aligera solo.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo hacer ilustración estilo risografía?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí. Diorame nace de la estética riso: paletas fijas, trama procedural y efectos de registro. Para un acabado más rico, Super Riso convierte tu escena en una risografía escaneada, con hasta 8 tintas, trama de grano o de puntos, desregistro y texturas de papel propias.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo hacer efectos de fotocopia o copy art?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí, con la técnica Fotocopia de Super Riso, de estética punk y fanzine: oscuridad del tóner, generaciones de copia de copia, suciedad real (motas, pelos, arañazos, rayas del tambor), modo línea o foto, papeles flúor y color a mano sobre la copia con rotulador o acuarela.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo hacer arte con plantilla y spray (stencil)?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí, con la técnica Stencil: de 1 a 4 plantillas por tonos o por los colores de tu dibujo, puentes de corte, punteado de spray, plantilla levantada, goteras, salpicaduras y nube de fondo, sobre pared, muro oscuro, cartón, lienzo, madera o papel. Las goteras y salpicaduras aparecen con la cámara quieta, por diseño.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Qué es Super Riso Lab?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>El estudio de impresión de Diorame: gratis, en el navegador y sin cuenta. Abre cualquier imagen o un proyecto .dior, aplica Riso, Fotocopia o Stencil, elige entre siete papeles y exporta. Con un .dior encuadras tu dibujo con zoom y mano, y todo se redibuja en vectorial. Desde Dibuja llegas con Exportar › Super Riso, y vuelves con ‹ Diorame.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo imprimir mis dibujos de verdad?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí. Super Riso Lab exporta hojas de A6 a A2 hasta 600 ppp, tiradas de variaciones, bucle de vídeo y una plancha por tinta lista para una riso real. Si solo quieres tu dibujo tal cual, «Sin efecto» lo exporta en alta resolución.</p></div></div>
+            </details>
+          </div>
           <div class="faq-group" id="faq-diorama">
             <h3 class="faq-gname">Modo Diorama</h3>
             <details class="qa">
@@ -1103,33 +1112,6 @@
             <details class="qa">
               <summary><span>¿Puedo ver un diorama de ejemplo sin dibujar nada?</span><i aria-hidden="true"></i></summary>
               <div class="qa-a"><div><p>Sí. Dos dioramas tienen enlace propio y se abren directo en el visor: <a class="link" href="https://diorame.dumaker.com/?ver=nazgul&amp;ref=landing" target="_blank" rel="noopener">diorame.dumaker.com/?ver=nazgul</a> y <a class="link" href="https://diorame.dumaker.com/?ver=diorama-3d&amp;ref=landing" target="_blank" rel="noopener">diorame.dumaker.com/?ver=diorama-3d</a>. Abre cualquiera de ellos en tu móvil o tu tablet e inclina el aparato.</p></div></div>
-            </details>
-          </div>
-          <div class="faq-group" id="faq-riso">
-            <h3 class="faq-gname">Super Riso e impresión</h3>
-            <details class="qa">
-              <summary><span>¿Qué es Super Riso?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Un efecto del modo Cine que da a tu escena el aspecto de una impresión hecha a mano, en tiempo real y con tres técnicas: Riso, Fotocopia y Stencil. Se aplica a cada fotograma, con la cámara en movimiento o quieta en Plana, así que también funciona con tus animaciones. Comparten estilos de un clic, ajustes de impresión, reimpresión animada de 4 a 12 fps y exportación a calidad completa. En iPad se aligera solo.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>¿Puedo hacer ilustración estilo risografía?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Sí. Diorame nace de la estética riso: paletas fijas, trama procedural y efectos de registro. Para un acabado más rico, Super Riso convierte tu escena en una risografía escaneada, con hasta 8 tintas, trama de grano o de puntos, desregistro y texturas de papel propias.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>¿Puedo hacer efectos de fotocopia o copy art?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Sí, con la técnica Fotocopia de Super Riso, de estética punk y fanzine: oscuridad del tóner, generaciones de copia de copia, suciedad real (motas, pelos, arañazos, rayas del tambor), modo línea o foto, papeles flúor y color a mano sobre la copia con rotulador o acuarela.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>¿Puedo hacer arte con plantilla y spray (stencil)?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Sí, con la técnica Stencil: de 1 a 4 plantillas por tonos o por los colores de tu dibujo, puentes de corte, punteado de spray, plantilla levantada, goteras, salpicaduras y nube de fondo, sobre pared, muro oscuro, cartón, lienzo, madera o papel. Las goteras y salpicaduras aparecen con la cámara quieta, por diseño.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>¿Qué es Super Riso Lab?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>El estudio de impresión de Diorame: gratis, en el navegador y sin cuenta. Abre cualquier imagen o un proyecto .dior, aplica Riso, Fotocopia o Stencil, elige entre siete papeles y exporta. Con un .dior encuadras tu dibujo con zoom y mano, y todo se redibuja en vectorial. Desde Dibuja llegas con Exportar › Super Riso, y vuelves con ‹ Diorame.</p></div></div>
-            </details>
-            <details class="qa">
-              <summary><span>¿Puedo imprimir mis dibujos de verdad?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Sí. Super Riso Lab exporta hojas de A6 a A2 hasta 600 ppp, tiradas de variaciones, bucle de vídeo y una plancha por tinta lista para una riso real. Si solo quieres tu dibujo tal cual, «Sin efecto» lo exporta en alta resolución.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-proyecto">
