@@ -457,6 +457,7 @@ button { font: inherit; color: inherit; background: none; border: 0; }
 .tech[aria-pressed="true"] .tech-desc { grid-template-rows: 1fr; }
 @media (hover: hover) { .tech[aria-pressed="false"]:hover { background: rgba(26, 13, 61, .04); } }
 .sr-side .link { margin: 18px 0 0 22px; }
+.sr-about a { color: var(--purple-d); text-decoration: underline; text-underline-offset: 3px; }
 
 .sr-foot { margin-top: clamp(40px, 4vw, 56px); grid-column: 1 / span 8; display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: var(--t-14); color: var(--ink-2); }
 .sr-foot li { list-style: none; }
@@ -568,9 +569,6 @@ button { font: inherit; color: inherit; background: none; border: 0; }
 /* ==========================================================================
    ANIMA
    ========================================================================== */
-.anim-grid { align-items: center; row-gap: 40px; }
-.anim-side { grid-column: 1 / span 5; display: flex; flex-direction: column; gap: 32px; }
-.flip { grid-column: 7 / span 6; }
 .flip-stage {
   position: relative; aspect-ratio: 16 / 10; overflow: hidden;
   border: 1.5px solid var(--ink); border-radius: var(--r-md); box-shadow: 4px 4px 0 var(--ink);
@@ -587,7 +585,6 @@ button { font: inherit; color: inherit; background: none; border: 0; }
 .flip.no-onion .flip-ghost { display: none; }
 .flip-count { position: absolute; right: 14px; top: 12px; font-size: 12px; font-weight: 600; color: var(--ink-3); }
 .flip-ui { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-@media (max-width: 960px) { .anim-side, .flip { grid-column: 1 / -1; } }
 
 /* ==========================================================================
    CINE (oscuro)
@@ -597,7 +594,7 @@ button { font: inherit; color: inherit; background: none; border: 0; }
   background-blend-mode: multiply;
   color: #fff;
 }
-.cine .h-1 small, .cine .muted { color: rgba(255, 255, 255, .7); }
+.cine .h-1 small, .cine .sec-head p, .cine .muted { color: rgba(255, 255, 255, .7); }
 .cine-screen { border-radius: var(--r-md); overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .7); background: #000; }
 .cine-screen video { width: 100%; height: auto; display: block; }
 .cine-grid { margin-top: clamp(40px, 5vw, 72px); row-gap: 48px; }
@@ -788,31 +785,26 @@ body { transition: background-color .5s ease; }
 .cine-more .link { font-size: var(--t-14); font-weight: 600; color: var(--purple-l); }
 .cine-more .link:hover, .cine-more .link:focus-visible { color: #fff; }
 
-/* ---------- Formas perfectas (Dibuja): demo en bucle ---------- */
-.qs { margin-top: clamp(56px, 7vw, 104px); }
-.qs-grid { align-items: start; row-gap: 32px; }
-.qs-demo { grid-column: 7 / span 6; order: 2; margin: 0; display: flex; flex-direction: column; }
-.qs-copy { grid-column: 1 / span 6; order: 1; padding-right: clamp(0px, 3vw, 48px); }
-.qs-copy .h-2 { margin-bottom: 14px; }
-.qs-copy .lead { font-size: var(--t-18); margin-bottom: 22px; }
-.qs-copy .steps { gap: 14px; font-size: var(--t-16); }
-.qs-copy .steps li { padding-left: 48px; }
-.qs-copy .steps li::before { width: 32px; height: 32px; top: -3px; }
+/* ---------- Formas perfectas: demo en bucle ---------- */
+.qs-demo { margin: 0; }
 .qs-note { margin-top: 20px; font-size: var(--t-14); color: var(--ink-3); max-width: 46ch; }
-.qs-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); }
-.qs-card {
-  position: relative; background: rgba(255, 255, 255, .55); border: 1.5px solid var(--ink); border-radius: var(--r-md);
-  box-shadow: var(--shadow-print); padding: 10px 10px 6px;
+.qs-cards {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1.4vw, 20px); align-items: center;
+  aspect-ratio: 16 / 10; padding: 0 clamp(14px, 2vw, 28px);
+  border: 1.5px solid var(--ink); border-radius: var(--r-md); box-shadow: 4px 4px 0 var(--ink);
+  background: linear-gradient(rgba(26,13,61,.05) 1px, transparent 1px) 0 0 / 32px 32px,
+              linear-gradient(90deg, rgba(26,13,61,.05) 1px, transparent 1px) 0 0 / 32px 32px, #fbf9f4;
 }
-.qs-card svg { width: auto; height: clamp(120px, 12vw, 170px); margin: 0 auto; overflow: visible; }
-.qs-name { font-family: var(--f-num); font-size: var(--t-12); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.qs-card { display: flex; flex-direction: column-reverse; gap: 10px; }
+.qs-card svg { width: 100%; height: auto; overflow: visible; }
+.qs-name { font-size: var(--t-14); font-weight: 600; text-align: center; color: var(--ink-2); }
 .qs-hand, .qs-snap, .qs-perf { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .qs-hand { stroke: var(--ink-2); stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 1; }
 .qs-ring { fill: none; stroke: var(--purple); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transform-box: fill-box; transform-origin: center; transform: rotate(-90deg); }
 .qs-snap { stroke: var(--purple); stroke-width: 3.5; opacity: 0; }
 .qs-perf { stroke: var(--purple-d); stroke-width: 3.5; opacity: 0; }
-.qs-tag { font-family: var(--f-num); font-size: 14px; font-weight: 600; fill: var(--purple-d); opacity: 0; }
-.qs-cap { display: grid; order: -1; margin: 0 0 22px; font-family: var(--f-hand); font-size: var(--t-28); line-height: 1.1; color: var(--ink); text-align: center; min-height: 1.2em; }
+.qs-tag { font-family: var(--f-num); font-size: 24px; font-weight: 600; fill: var(--purple-d); opacity: 0; transform: translateY(-9px); }
+.qs-cap { display: grid; align-items: center; margin-top: 18px; min-height: 38px; font-family: var(--f-hand); font-size: var(--t-22); line-height: 1.1; color: var(--ink); text-align: center; }
 .qs-cap > span { grid-area: 1 / 1; opacity: 0; }
 .qs-key {
   display: inline-block; font-family: var(--f-num); font-size: .6em; font-weight: 600; padding: .1em .55em; border: 1.5px solid var(--ink);
@@ -839,11 +831,6 @@ body { transition: background-color .5s ease; }
 @keyframes qsC1 { 0%, 40% { opacity: 1; } 41%, 100% { opacity: 0; } }
 @keyframes qsC2 { 0%, 40% { opacity: 0; } 41%, 65% { opacity: 1; } 66%, 100% { opacity: 0; } }
 @keyframes qsC3 { 0%, 65% { opacity: 0; } 66%, 95% { opacity: 1; } 96%, 100% { opacity: 0; } }
-@media (max-width: 960px) {
-  .qs-demo, .qs-copy { grid-column: 1 / -1; }
-  .qs-cap { font-size: var(--t-22); }
-}
-
 /* ---------- Guía de instalación (/es/instalar-app/, /en/install-app/) ---------- */
 .inst-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .inst-nav a { font-size: var(--t-14); font-weight: 600; padding: 9px 16px; border-radius: 999px; border: 1.5px solid var(--ink); background: rgba(255, 255, 255, .55); box-shadow: 2px 2px 0 var(--ink); transition: transform .15s var(--ease), box-shadow .15s var(--ease); }
@@ -892,33 +879,43 @@ body { transition: background-color .5s ease; }
 .nav-ig svg { width: 20px; height: 20px; }
 @media (hover: hover) { .nav-ig:hover { color: var(--purple); } }
 
-/* Import section (home) */
-.imp-grid { align-items: start; row-gap: 40px; }
-.imp-copy { grid-column: 1 / span 7; order: 0; padding-right: 0; }
-.imp-spec { grid-column: 9 / span 4; }
-.imp-spec .h-3 { margin-bottom: 14px; }
-@media (max-width: 960px) { .imp-copy, .imp-spec { grid-column: 1 / -1; } }
-/* demo video of the Import section: 4:5, no extra crop */
-.plate--import { aspect-ratio: 4 / 5; margin-bottom: 28px; }
-.plate--import video { transform: none; }
+/* «Y puedes hacer mucho más» (home): Importa, Diorama, Anima y Formas perfectas en fichas.
+   Lo esencial a la vista; los pasos y los datos, en un desplegable que sigue en el HTML. */
+.more .sec-head .h-1 { grid-column: 1 / -1; }
+.xgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(56px, 6vw, 96px) clamp(28px, 4vw, 64px); }
+.xgrid:has(details[open]) { align-items: start; }
+.xcard { display: flex; flex-direction: column; }
+.xcard .h-2 { margin: clamp(22px, 2.2vw, 30px) 0 12px; }
+.xcard .h-2 small { display: block; margin-top: .3em; font-size: .55em; line-height: 1.2; letter-spacing: -.015em; font-weight: 600; color: var(--ink-2); }
+.xcard > p { color: var(--ink-2); max-width: 60ch; }
+.xcard > .xlink { margin-top: 14px; }
+.xlink .link { font-size: var(--t-14); }
+.xcard .qa { margin-top: auto; border-bottom: 1px solid var(--rule); }
+.xcard .qa summary { margin-top: 20px; border-top: 1px solid var(--rule); padding: 16px 0; font-size: var(--t-16); }
+.xcard .steps { gap: 14px; margin: 8px 0 28px; font-size: var(--t-16); }
+.xcard .steps li { padding-left: 48px; }
+.xcard .steps li::before { width: 32px; height: 32px; top: -3px; }
+.xcard .steps + .qs-note { margin: 0 0 24px; }
+.xcard .specs { margin-bottom: 20px; }
+.xcard .specs > div:last-child { border-bottom: 0; }
+.xplate { aspect-ratio: 4 / 3; }
+.xplate video { transform: none; }
+@media (min-width: 701px) and (max-width: 1100px) { .xcard .qs-cap { min-height: 85px; } } /* iguala los dos renglones de botones de Anima */
+@media (max-width: 700px) { .xgrid { grid-template-columns: minmax(0, 1fr); } }
 /* the Colabora section is also called .chip (same class as the pill button): no grey band, the card is enough */
 .sec.chip { background: none; border-top: 0; }
 .sec.chip + .faq { border-top: 0; }
 
-/* Diorama mode section (home): the pill of modes and the iPad test video */
-.dmode .pill-shot { margin: 0 0 32px; max-width: 400px; }
+/* Diorama en la home: la barra con los tres modos, dentro del desplegable */
+.dmode .pill-shot { margin: 12px 0 28px; max-width: 400px; }
 .dmode .pill-shot img { display: block; width: 100%; height: auto; border-radius: 999px; box-shadow: 0 10px 26px -14px rgba(26, 12, 48, .35); }
 .dmode .pill-shot figcaption { margin-top: 10px; font-size: var(--t-14, 14px); color: var(--ink-3); }
-.plate--diorama { aspect-ratio: 720 / 934; margin-bottom: 12px; }
-.plate--diorama video { transform: none; }
-.plate-cap { font-size: var(--t-14, 14px); margin: 0 0 28px; }
 
 /* Diorama page (ver-dibujo-3d-movil / view-drawing-in-3d-on-phone): portrait iPad test and the modes pill */
 .sub-video--tall { max-width: 420px; }
 .pill-shot--page { margin: 28px 0 0; max-width: 400px; }
 .pill-shot--page img { display: block; width: 100%; height: auto; border-radius: 999px; box-shadow: 0 10px 26px -14px rgba(26, 12, 48, .35); }
 .pill-shot--page figcaption { margin-top: 10px; font-size: var(--t-14); color: var(--ink-3); }
-.dmode-more { margin-top: clamp(28px, 3vw, 44px); }
 .sub-videos { display: grid; grid-template-columns: 300px 420px; gap: clamp(24px, 3vw, 48px); align-items: start; margin-top: clamp(32px, 4vw, 56px); }
 .sub-videos .sub-video { margin-top: 0; }
 @media (max-width: 800px) { .sub-videos { grid-template-columns: 1fr; } .sub-video--phone { max-width: 300px; } }

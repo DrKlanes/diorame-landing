@@ -12,7 +12,11 @@ Static site for [Diorame](https://diorame.com), a free, browser-based 2D illustr
 | Install as an app (PWA guide, live) | `/en/install-app/` | `/es/instalar-app/` |
 | View a drawing in 3D on your phone (Diorama mode, SEO discovery page, live) | `/en/view-drawing-in-3d-on-phone/` | `/es/ver-dibujo-3d-movil/` |
 
-Home sections, in order: Draw (`#dibuja` / `#draw`), Import (`#importa` / `#import`: images and PSD as layers, up to 10), Animate, Cinema (with DoF Sweep and video export / Record take), Diorama (`#diorama`: the viewer, send to phone by QR or link, fixed `?ver=` links; mode pill screenshot and iPad test video), Super Riso, Print, FAQ (the "Diorama mode" group, `#faq-diorama`). A new section goes in the nav, the phone menu and the JSON-LD FAQ in both languages. The home's JSON-LD also carries a `featureList` for the app: keep it in step with the sections.
+Home sections, in order: Draw (`#dibuja` / `#draw`), Cinema (`#cine` / `#cinema`, with DoF Sweep and video export / Record take), Super Riso (`#super-riso`), Print (`#imprime` / `#print`, the Lab), «Y puedes hacer mucho más» / "And you can do much more" (`#mas` / `#more`), author, Chip in, FAQ (the "Diorama mode" group, `#faq-diorama`, goes after the Super Riso one).
+
+The order is the product's hierarchy and is a decision, not an accident: drawing easily first, then Cinema and its depth, then Super Riso and the Lab. Everything else is a card in the `#mas` / `#more` block (`.xgrid` / `.xcard`): Import (`#importa` / `#import`), Diorama (`#diorama`), Animate (`#anima` / `#animate`) and Perfect shapes (`#formas-perfectas` / `#perfect-shapes`). A card shows its picture, heading and lead; its steps and facts live in a `<details>` below, always in the HTML so search engines and AI crawlers read them. A new feature goes in as a card there unless it changes the hierarchy. Those ids are linked from outside the home: never rename them.
+
+The nav and the phone menu carry only the main sections plus the block and the FAQ, the same list in every page. The JSON-LD FAQ is kept in both languages, and the home's JSON-LD also carries a `featureList` for the app, in the same order as the sections.
 
 Every page has its twin in the other language, linked with `hreflang` and listed in `sitemap.xml`. When you add or rename a page, update both languages, the footer links, the language switcher, `sitemap.xml` and this table in the same commit.
 
