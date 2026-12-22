@@ -12,7 +12,7 @@ Static site for [Diorame](https://diorame.com), a free, browser-based 2D illustr
 | Install as an app (PWA guide, live) | `/en/install-app/` | `/es/instalar-app/` |
 | View a drawing in 3D on your phone (Diorama mode, SEO discovery page, live) | `/en/view-drawing-in-3d-on-phone/` | `/es/ver-dibujo-3d-movil/` |
 
-`/mesa/` is not part of the site: a hidden test page (22 Dec 2026, Spanish only, `noindex`, linked from nowhere, out of `sitemap.xml`) that puts a drawing on a real table in AR and lets one walk into it with a VR headset. It is the compiled output of a prototype built from the app's code, not hand-edited; it reads the example scenes from `diorame.dumaker.com` and uploads nothing. Delete the folder when the test is over.
+`/mesa/` is not part of the site: a hidden test page (22 Dec 2026, Spanish only, `noindex`, linked from nowhere, out of `sitemap.xml`) that puts a drawing on a real table in AR and lets one walk into it with a VR headset. It is the compiled output of a prototype built from the app's code, not hand-edited; it reads the example scenes and the grunge texture from `diorame.dumaker.com` and uploads nothing. `lamina.usdz` is a one-off test sheet for iPad fades. Delete the folder when the test is over.
 
 Home sections, in order: Draw (`#dibuja` / `#draw`), Cinema (`#cine` / `#cinema`, with DoF Sweep and video export / Record take), Super Riso (`#super-riso`), Print (`#imprime` / `#print`, the Lab), «Y puedes hacer mucho más» / "And you can do much more" (`#mas` / `#more`), author, Chip in, FAQ (the "Diorama mode" group, `#faq-diorama`, goes after the Super Riso one).
 

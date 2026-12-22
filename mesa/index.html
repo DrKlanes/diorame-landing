@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Tu dibujo sobre la mesa · prototipo de Diorame</title>
-  <script type="module" crossorigin src="./assets/index-mBa1Gqs7.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BOepWFYO.css">
+  <script type="module" crossorigin src="./assets/index-gu3Ru8XY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BPACTAti.css">
 </head>
 <body>
 <canvas id="vista" aria-label="Vista previa del diorama. Arrastra para rodearlo."></canvas>
@@ -24,13 +24,25 @@
 		<label>Tamaño <output id="lado-v"></output><input id="lado" type="range" min="15" max="150" value="45" step="5"></label>
 		<label>Profundidad <output id="fondo-v"></output><input id="fondo" type="range" min="10" max="150" value="50" step="5"></label>
 	</div>
+	<div class="efectos" role="group" aria-label="Efectos">
+		<button data-fx="grunge">Grunge</button>
+		<button data-fx="wiggle">Wiggle</button>
+		<button data-fx="particles">Partículas</button>
+		<button id="mandos-mesa" aria-pressed="true" hidden>Botones de separación</button>
+	</div>
 	<div class="salidas">
 		<button id="ar" class="grande" hidden>Ponerlo en la mesa</button>
 		<button id="vr" class="grande" hidden>Entrar con las gafas</button>
 	</div>
-	<button id="duro" class="enlace" hidden>¿Se ven las capas mezcladas o el color raro? Abre la versión recortada</button>
+	<div id="safari" class="salidas" hidden>
+		<a id="ir-safari" class="grande">Abrir en Safari</a>
+		<button id="copiar" class="grande claro">Copiar la dirección</button>
+	</div>
+	<button id="guardar" class="enlace" hidden>O guarda el archivo y ábrelo desde Archivos</button>
 	<p id="nota"></p>
+	<p id="lamina" hidden><a rel="ar" href="./lamina.usdz"><img src="./lamina.png" alt="Abrir en la mesa la lámina con seis fundidos numerados"></a><span>Prueba de fundidos. ¿En qué números se va el verde poco a poco, sin puntos y con el hueco limpio?</span></p>
 </main>
-<div id="capa" hidden><p id="pista"></p><button id="salir">Salir</button></div>
+<div id="capa" hidden><p id="pista"></p>
+	<div id="mandos"><label>Tamaño<input id="ar-lado" type="range" min="15" max="200" step="1"></label><label>Separación<input id="ar-fondo" type="range" min="0" max="200" step="1"></label></div><button id="salir">Salir</button></div>
 </body>
 </html>
