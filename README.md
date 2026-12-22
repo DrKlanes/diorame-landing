@@ -12,6 +12,8 @@ Static site for [Diorame](https://diorame.com), a free, browser-based 2D illustr
 | Install as an app (PWA guide, live) | `/en/install-app/` | `/es/instalar-app/` |
 | View a drawing in 3D on your phone (Diorama mode, SEO discovery page, live) | `/en/view-drawing-in-3d-on-phone/` | `/es/ver-dibujo-3d-movil/` |
 
+`/mesa/` is not part of the site: a hidden test page (22 Dec 2026, Spanish only, `noindex`, linked from nowhere, out of `sitemap.xml`) that puts a drawing on a real table in AR and lets one walk into it with a VR headset. It is the compiled output of a prototype built from the app's code, not hand-edited; it reads the example scenes from `diorame.dumaker.com` and uploads nothing. Delete the folder when the test is over.
+
 Home sections, in order: Draw (`#dibuja` / `#draw`), Cinema (`#cine` / `#cinema`, with DoF Sweep and video export / Record take), Super Riso (`#super-riso`), Print (`#imprime` / `#print`, the Lab), «Y puedes hacer mucho más» / "And you can do much more" (`#mas` / `#more`), author, Chip in, FAQ (the "Diorama mode" group, `#faq-diorama`, goes after the Super Riso one).
 
 The order is the product's hierarchy and is a decision, not an accident: drawing easily first, then Cinema and its depth, then Super Riso and the Lab. Everything else is a card in the `#mas` / `#more` block (`.xgrid` / `.xcard`): Import (`#importa` / `#import`), Diorama (`#diorama`), Animate (`#anima` / `#animate`) and Perfect shapes (`#formas-perfectas` / `#perfect-shapes`). A card shows its picture, heading and lead; its steps and facts live in a `<details>` below, always in the HTML so search engines and AI crawlers read them. A new feature goes in as a card there unless it changes the hierarchy. Those ids are linked from outside the home: never rename them.
@@ -34,6 +36,7 @@ landing/
 │   ├── paper/          # paper textures
 │   ├── diorama/        # hero layers
 │   ├── img/, video/    # optimised images (webp) and clips (`pill-modos-*` is the Draw / Cinema / Diorama pill, `diorama-visor.*` the iPad test, trimmed, no audio, `diorama-movil.*` the viewer in a phone-sized window with simulated tilt: the real viewer, `?ver=diorama-3d`, driven frame by frame with Chromium's device-orientation override and a virtual clock; say "simulated" in the caption)
+├── mesa/               # hidden AR / VR test page, compiled (see Pages); temporary
 ├── sitemap.xml, robots.txt
 └── .github/workflows/deploy.yml
 ```
