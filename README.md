@@ -12,7 +12,7 @@ Static site for [Diorame](https://diorame.com), a free, browser-based 2D illustr
 | Install as an app (PWA guide, live) | `/en/install-app/` | `/es/instalar-app/` |
 | View a drawing in 3D on your phone (Diorama mode, SEO discovery page, live) | `/en/view-drawing-in-3d-on-phone/` | `/es/ver-dibujo-3d-movil/` |
 
-`/mesa/` is not part of the site: a hidden test page (22 Dec 2026, Spanish or English by the browser's language, `noindex`, linked from nowhere, out of `sitemap.xml`) that puts a drawing on a real table in AR and lets one walk into it with a VR headset. It is the compiled output of a prototype built from the app's code, not hand-edited; it reads the example scenes and the grunge texture from `diorame.dumaker.com` and uploads nothing. Delete the folder when the test is over.
+`/mesa/` is not a page: it was the augmented reality test (22 Dec 2026), now part of the app ("Put it on your table", Diorama mode), and only forwards to the diorama viewer for whoever kept the link. `noindex`, out of `sitemap.xml`.
 
 Home sections, in order: Draw (`#dibuja` / `#draw`), Cinema (`#cine` / `#cinema`, with DoF Sweep and video export / Record take), Super Riso (`#super-riso`), Print (`#imprime` / `#print`, the Lab), «Y puedes hacer mucho más» / "And you can do much more" (`#mas` / `#more`), author, Chip in, FAQ (the "Diorama mode" group, `#faq-diorama`, goes after the Super Riso one).
 
@@ -36,7 +36,7 @@ landing/
 │   ├── paper/          # paper textures
 │   ├── diorama/        # hero layers
 │   ├── img/, video/    # optimised images (webp) and clips (`pill-modos-*` is the Draw / Cinema / Diorama pill, `diorama-visor.*` the iPad test, trimmed, no audio, `diorama-movil.*` the viewer in a phone-sized window with simulated tilt: the real viewer, `?ver=diorama-3d`, driven frame by frame with Chromium's device-orientation override and a virtual clock; say "simulated" in the caption)
-├── mesa/               # hidden AR / VR test page, compiled (see Pages); temporary
+├── mesa/               # redirect to the diorama viewer (see Pages)
 ├── sitemap.xml, robots.txt
 └── .github/workflows/deploy.yml
 ```
@@ -50,6 +50,7 @@ Pushing to `main` runs `deploy.yml`, which publishes the repository root to the 
 - Spanish of Spain; no long dash; Diorame is free forever (say "úsalo", never "pruébalo"); no version numbers.
 - Accent `#9a0ff8`, pill buttons, paper and ink look, hand-made feel. Tokens are in the first lines of `assets/site.css`.
 - Phones cannot draw (say so), but they can view: the Diorama section and its FAQ say that a phone is the place to look at a drawing as a diorama. Privacy wording for the transfer ("Send to phone"): encrypted, direct from device to device, no Diorame server holds the drawing; the two devices find each other through public third-party servers. Copy it from the app's `viewer.send.*` strings, never stronger.
+- Augmented reality ("Ponerlo en la mesa" / "Put it on your table") is part of Diorama: a sentence and a step in its card, a FAQ, and the phone page. Never a section of its own. Where it works (iPhone and iPad in Safari or Chrome; Android in Chrome with ARCore) and what it says about the camera come from the app's `viewer.table.*` strings.
 - Every visible text exists in both languages. Descriptions of app behaviour are checked against the app's code before they are written.
 - Animations respect `prefers-reduced-motion`.
 - Phones (viewport < 768px, the same cut as the app's mobile lock screen) never get "open the app". Every hero (home and sub-pages) swaps it for the `.share-wrap` block in `site.css`: a "send yourself the link" button (`#share-btn`, handled in `site.js`) with the tablet and desktop icons and a two-line note glued right under it, so the reason is visible. The nav, maker and footer open buttons are hidden on phones (`.no-mobile`). A new page with an open-app hero button must copy that block.
