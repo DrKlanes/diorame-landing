@@ -900,6 +900,10 @@ body { transition: background-color .5s ease; }
 .xcard .specs > div:last-child { border-bottom: 0; }
 .xplate { aspect-ratio: 4 / 3; }
 .xplate video { transform: none; }
+/* Diorama: el visor en la mano y la mesa (AR), a medias en el mismo hueco 4:3 de las demás fichas */
+.duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; aspect-ratio: 4 / 3; }
+.duo .xplate { aspect-ratio: auto; height: 100%; }
+@media (max-width: 480px) { .duo .plate-tag { top: 10px; right: 10px; } }
 @media (min-width: 701px) and (max-width: 1100px) { .xcard .qs-cap { min-height: 85px; } } /* iguala los dos renglones de botones de Anima */
 @media (max-width: 700px) { .xgrid { grid-template-columns: minmax(0, 1fr); } }
 /* the Colabora section is also called .chip (same class as the pill button): no grey band, the card is enough */
@@ -913,6 +917,7 @@ body { transition: background-color .5s ease; }
 
 /* Diorama page (ver-dibujo-3d-movil / view-drawing-in-3d-on-phone): portrait iPad test and the modes pill */
 .sub-video--tall { max-width: 420px; }
+.sub-video--mesa { max-width: 340px; }
 .pill-shot--page { margin: 28px 0 0; max-width: 400px; }
 .pill-shot--page img { display: block; width: 100%; height: auto; border-radius: 999px; box-shadow: 0 10px 26px -14px rgba(26, 12, 48, .35); }
 .pill-shot--page figcaption { margin-top: 10px; font-size: var(--t-14); color: var(--ink-3); }
