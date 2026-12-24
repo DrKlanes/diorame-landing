@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=46">
+  <link rel="stylesheet" href="../assets/site.css?v=47">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,6 +47,8 @@
   "featureList": [
     "2D layered drawing with automatic 3D depth",
     "Cinematic cameras and film effects, with video export",
+    "Space: each layer at the depth you choose",
+    "Living ink: ink strokes that animate themselves, no frames needed",
     "Real-time riso, photocopy and stencil printing",
     "Import images and PSDs as layers",
     "Diorama mode: look into your drawing by tilting your phone or tablet",
@@ -208,7 +210,7 @@
       "name": "What are the camera moves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "There are 12 presets. The first, Flat, is static: your scene head-on, as in Draw. There are 10 automatic moves: Forward, Spiral, Yoyo, Pulse, Twist, Arc, Crane, Truck, Zoom and Storytelling. And there's Free, a camera you move by hand. All but Flat use the real depth of your layers and take a handheld feel at three intensities; on the automatic ones you can also adjust the speed."
+        "text": "There are 12 presets. The first, Flat, is static: your scene head-on, as in Draw. There are 10 automatic moves: Forward, Spiral, Yoyo, Pulse, Twist, Arc, Crane, Truck, Zoom and Storytelling. And there's Free, a camera you move by hand. All but Flat use the real depth of your layers and take a handheld feel at three intensities; on the automatic ones you can also adjust the speed and, except in Storytelling, drag the scene to frame it. The focal length goes from 24 to 600 mm."
       }
     },
     {
@@ -224,7 +226,23 @@
       "name": "Which effects are included?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Thirteen: Super Riso, riso halftone, pixel art, depth of field, film grain, chromatic aberration, fog, glow, vignette, lens distortion, particles, grunge and line wiggle. All adjustable and combinable."
+        "text": "Fourteen: Super Riso, riso halftone, pixel art, depth of field, film grain, chromatic aberration, fog, glow, vignette, lens distortion, particles, grunge, line wiggle and living ink. All adjustable and combinable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Living ink?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Cinema effect for strokes made with the Brush in Ink mode. The thick and thin parts travel along the line, as if the ink were still running inside it, and the line itself stays put. You set the strength, the mark size and the rhythm: continuous, or 12 or 4 poses per second. It doesn't change your drawing: turn it off and the usual stroke is back. It comes out in everything you export from Cinema, and in videos the ink closes in a loop."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I choose how far away each layer is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with Space. It is a window that shows your layers standing up, one behind another: drag each one away or towards you and the scene changes as you do it. If you touch nothing, the layers spread out by themselves. You notice it in Cinema, in Diorama, on your table and in what you export from Cinema; in Draw the canvas stays the same. \"Spread out\" puts them all back in place."
       }
     },
     {
@@ -611,11 +629,37 @@
             <p class="cine-star"><span class="hand">Storytelling</span> reads your layers and composes its own dolly shot from back to front, pausing on each one. Focus travels with the camera. One click.</p>
           </div>
           <div class="cine-col rv">
-            <h3 class="h-3">13 effects</h3>
+            <h3 class="h-3">14 effects</h3>
             <ul class="fx">
-              <li>Super Riso</li><li>Riso halftone</li><li>Pixel art</li><li>Depth of field</li><li>Film grain</li><li>Chromatic aberration</li><li>Fog</li><li>Glow</li><li>Vignette</li><li>Lens distortion</li><li>Particles</li><li>Grunge</li><li>Line wiggle</li>
+              <li>Super Riso</li><li>Riso halftone</li><li>Pixel art</li><li>Depth of field</li><li>Film grain</li><li>Chromatic aberration</li><li>Fog</li><li>Glow</li><li>Vignette</li><li>Lens distortion</li><li>Particles</li><li>Grunge</li><li>Line wiggle</li><li>Living ink</li>
             </ul>
             <p class="muted">All combinable. Plus optional handheld camera, at three intensities.</p>
+          </div>
+        </div>
+        <div class="grid cine-grid">
+          <div class="cine-col rv">
+            <div class="plate plate--video cine-shot">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/tinta-viva-poster.webp" width="960" height="720" aria-label="Portrait of an old man with a white beard and a blue face, drawn in ink strokes: the thick and thin parts of each line travel along it while the drawing stays put. First the face, then the eyes, the beard and the hand.">
+                <source src="../assets/video/tinta-viva.webm" type="video/webm">
+                <source src="../assets/video/tinta-viva.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">Living ink</span>
+            </div>
+            <h3 class="h-3">The drawing stays still, the ink doesn't</h3>
+            <p>With <span class="hand">Living ink</span>, the thick and thin parts of your ink strokes travel along the line, as if the ink were still running inside. Nothing shakes and nothing leaves its place. You don't animate a single frame.</p>
+            <p class="muted">For Brush strokes in Ink mode. You choose strength, mark size and rhythm, and the video comes out the same.</p>
+          </div>
+          <div class="cine-col rv">
+            <div class="plate plate--video cine-shot">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/espacio-en-poster.webp" width="960" height="720" aria-label="The Space window in Diorame: the seven layers of a landscape, standing one behind another. As they are dragged forward, the wizard on the path comes closer and the hills stay behind.">
+                <source src="../assets/video/espacio-en.webm" type="video/webm">
+                <source src="../assets/video/espacio-en.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">Space</span>
+            </div>
+            <h3 class="h-3">Each layer, wherever you say</h3>
+            <p>Your layers spread out in depth by themselves. Want more air between two of them? Open <span class="hand">Space</span>: you see them standing up, one behind another, and drag them away or towards you. The scene changes as you do it.</p>
+            <p class="muted">It counts in Cinema, in Diorama and on your table. With the frames of an animation too, in Cinema.</p>
           </div>
         </div>
         <div class="grid cine-grid">
@@ -1039,7 +1083,7 @@
             <h3 class="faq-gname">Cinema</h3>
             <details class="qa">
               <summary><span>What are the camera moves?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>There are 12 presets. The first, Flat, is static: your scene head-on, as in Draw. There are 10 automatic moves: Forward, Spiral, Yoyo, Pulse, Twist, Arc, Crane, Truck, Zoom and Storytelling. And there's Free, a camera you move by hand. All but Flat use the real depth of your layers and take a handheld feel at three intensities; on the automatic ones you can also adjust the speed.</p></div></div>
+              <div class="qa-a"><div><p>There are 12 presets. The first, Flat, is static: your scene head-on, as in Draw. There are 10 automatic moves: Forward, Spiral, Yoyo, Pulse, Twist, Arc, Crane, Truck, Zoom and Storytelling. And there's Free, a camera you move by hand. All but Flat use the real depth of your layers and take a handheld feel at three intensities; on the automatic ones you can also adjust the speed and, except in Storytelling, drag the scene to frame it. The focal length goes from 24 to 600 mm.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>What is the Storytelling camera?</span><i aria-hidden="true"></i></summary>
@@ -1047,7 +1091,15 @@
             </details>
             <details class="qa">
               <summary><span>Which effects are included?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Thirteen: Super Riso, riso halftone, pixel art, depth of field, film grain, chromatic aberration, fog, glow, vignette, lens distortion, particles, grunge and line wiggle. All adjustable and combinable.</p></div></div>
+              <div class="qa-a"><div><p>Fourteen: Super Riso, riso halftone, pixel art, depth of field, film grain, chromatic aberration, fog, glow, vignette, lens distortion, particles, grunge, line wiggle and living ink. All adjustable and combinable.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>What is Living ink?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>A Cinema effect for strokes made with the Brush in Ink mode. The thick and thin parts travel along the line, as if the ink were still running inside it, and the line itself stays put. You set the strength, the mark size and the rhythm: continuous, or 12 or 4 poses per second. It doesn't change your drawing: turn it off and the usual stroke is back. It comes out in everything you export from Cinema, and in videos the ink closes in a loop.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>Can I choose how far away each layer is?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Yes, with Space. It is a window that shows your layers standing up, one behind another: drag each one away or towards you and the scene changes as you do it. If you touch nothing, the layers spread out by themselves. You notice it in Cinema, in Diorama, on your table and in what you export from Cinema; in Draw the canvas stays the same. "Spread out" puts them all back in place.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>Can I use the effects without the 3D motion?</span><i aria-hidden="true"></i></summary>
