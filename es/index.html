@@ -29,7 +29,7 @@
   <link rel="preload" href="../assets/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/chewy-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/diorama/capa-0.webp" as="image">
-  <link rel="stylesheet" href="../assets/site.css?v=46">
+  <link rel="stylesheet" href="../assets/site.css?v=47">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,6 +47,8 @@
   "featureList": [
     "Dibujo 2D por capas con profundidad 3D automática",
     "Cámaras cinemáticas y efectos de cine, con exportación a vídeo",
+    "Espacio: cada capa, a la profundidad que elijas",
+    "Tinta viva: los trazos de tinta se animan solos, sin fotogramas",
     "Impresión riso, fotocopia y stencil en tiempo real",
     "Importación de imágenes y PSD como capas",
     "Modo Diorama: ver el dibujo inclinando el móvil o la tablet",
@@ -208,7 +210,7 @@
       "name": "¿Cuáles son los movimientos de cámara?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay 12 presets. El primero, Plana, es estático: tu escena de frente, como en Dibujo. Hay 10 movimientos automáticos: Adelante, Espiral, Yoyó, Pulso, Giro, Arco, Grúa, Travelling, Zoom y Narrativa. Y está Libre, una cámara que mueves a mano. Todos menos Plana usan la profundidad real de tus capas y admiten cámara en mano en tres intensidades; en los automáticos ajustas además la velocidad."
+        "text": "Hay 12 presets. El primero, Plana, es estático: tu escena de frente, como en Dibujo. Hay 10 movimientos automáticos: Adelante, Espiral, Yoyó, Pulso, Giro, Arco, Grúa, Travelling, Zoom y Narrativa. Y está Libre, una cámara que mueves a mano. Todos menos Plana usan la profundidad real de tus capas y admiten cámara en mano en tres intensidades; en los automáticos ajustas además la velocidad y, menos en Narrativa, arrastras la escena para encuadrarla. La distancia focal va de 24 a 600 mm."
       }
     },
     {
@@ -224,7 +226,23 @@
       "name": "¿Qué efectos incluye?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trece: Super Riso, trama riso, pixel art, profundidad de campo, grano de película, aberración cromática, niebla, brillo, viñeta, distorsión de lente, partículas, grunge y vibración de línea. Todos ajustables y combinables."
+        "text": "Catorce: Super Riso, trama riso, pixel art, profundidad de campo, grano de película, aberración cromática, niebla, brillo, viñeta, distorsión de lente, partículas, grunge, vibración de línea y tinta viva. Todos ajustables y combinables."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es Tinta viva?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un efecto de Cine para los trazos hechos con Brush en modo Tinta. Los gordos y finos avanzan por la línea, como si la tinta siguiera corriendo por dentro, y la línea no se mueve de su sitio. Ajustas la fuerza, el tamaño de la mancha y el ritmo: continua, a 12 o a 4 poses por segundo. No cambia tu dibujo: al apagarlo vuelve el trazo de siempre. Sale en todo lo que exportas desde Cine, y en los vídeos la tinta cierra en bucle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo elegir a qué distancia está cada capa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, con Espacio. Es una ventana que enseña tus capas de pie, una detrás de otra: arrastras cada una hacia el fondo o hacia ti y la escena cambia mientras lo haces. Si no tocas nada, las capas se reparten solas. Se nota en Cine, en Diorama, en la mesa y en lo que exportas desde Cine; en Dibujar el lienzo sigue igual. Con «Repartir» vuelven todas a su sitio."
       }
     },
     {
@@ -611,11 +629,37 @@
             <p class="cine-star"><span class="hand">Narrativa</span> lee tus capas y compone sola un travelling de fondo a frente, deteniéndose en cada una. El foco viaja con la cámara. Un clic.</p>
           </div>
           <div class="cine-col rv">
-            <h3 class="h-3">13 efectos</h3>
+            <h3 class="h-3">14 efectos</h3>
             <ul class="fx">
-              <li>Super Riso</li><li>Trama riso</li><li>Pixel art</li><li>Profundidad de campo</li><li>Grano de película</li><li>Aberración cromática</li><li>Niebla</li><li>Brillo</li><li>Viñeta</li><li>Distorsión de lente</li><li>Partículas</li><li>Grunge</li><li>Vibración de línea</li>
+              <li>Super Riso</li><li>Trama riso</li><li>Pixel art</li><li>Profundidad de campo</li><li>Grano de película</li><li>Aberración cromática</li><li>Niebla</li><li>Brillo</li><li>Viñeta</li><li>Distorsión de lente</li><li>Partículas</li><li>Grunge</li><li>Vibración de línea</li><li>Tinta viva</li>
             </ul>
             <p class="muted">Todos combinables. Y cámara en mano opcional, en tres intensidades.</p>
+          </div>
+        </div>
+        <div class="grid cine-grid">
+          <div class="cine-col rv">
+            <div class="plate plate--video cine-shot">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/tinta-viva-poster.webp" width="960" height="720" aria-label="Retrato de un viejo de barba blanca y cara azul, dibujado con trazos de tinta: los gordos y finos de cada línea avanzan sin que el dibujo se mueva. Primero la cara, luego los ojos, la barba y la mano.">
+                <source src="../assets/video/tinta-viva.webm" type="video/webm">
+                <source src="../assets/video/tinta-viva.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">Tinta viva</span>
+            </div>
+            <h3 class="h-3">El dibujo quieto, la tinta no</h3>
+            <p>Con <span class="hand">Tinta viva</span>, los gordos y finos de tus trazos avanzan por la línea, como si la tinta siguiera corriendo por dentro. Nada tiembla y nada se mueve de su sitio. Tú no animas ni un fotograma.</p>
+            <p class="muted">Para trazos de Brush en modo Tinta. Eliges fuerza, tamaño de la mancha y ritmo, y sale igual en el vídeo.</p>
+          </div>
+          <div class="cine-col rv">
+            <div class="plate plate--video cine-shot">
+              <video class="js-autoplay" muted loop playsinline preload="none" poster="../assets/img/espacio-es-poster.webp" width="960" height="720" aria-label="La ventana Espacio en Diorame: las siete capas de un paisaje, de pie una detrás de otra. Al arrastrarlas hacia delante, el mago del camino se acerca y las colinas se quedan atrás.">
+                <source src="../assets/video/espacio-es.webm" type="video/webm">
+                <source src="../assets/video/espacio-es.mp4" type="video/mp4">
+              </video>
+              <span class="plate-tag">Espacio</span>
+            </div>
+            <h3 class="h-3">Cada capa, donde tú digas</h3>
+            <p>Tus capas se reparten solas en profundidad. ¿Quieres más aire entre dos? Abre <span class="hand">Espacio</span>: las ves de pie, una detrás de otra, y las arrastras hacia el fondo o hacia ti. La escena cambia mientras lo haces.</p>
+            <p class="muted">Vale para Cine, para Diorama y para ponerlo en la mesa. También con los fotogramas de una animación, en Cine.</p>
           </div>
         </div>
         <div class="grid cine-grid">
@@ -1039,7 +1083,7 @@
             <h3 class="faq-gname">Cine</h3>
             <details class="qa">
               <summary><span>¿Cuáles son los movimientos de cámara?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Hay 12 presets. El primero, Plana, es estático: tu escena de frente, como en Dibujo. Hay 10 movimientos automáticos: Adelante, Espiral, Yoyó, Pulso, Giro, Arco, Grúa, Travelling, Zoom y Narrativa. Y está Libre, una cámara que mueves a mano. Todos menos Plana usan la profundidad real de tus capas y admiten cámara en mano en tres intensidades; en los automáticos ajustas además la velocidad.</p></div></div>
+              <div class="qa-a"><div><p>Hay 12 presets. El primero, Plana, es estático: tu escena de frente, como en Dibujo. Hay 10 movimientos automáticos: Adelante, Espiral, Yoyó, Pulso, Giro, Arco, Grúa, Travelling, Zoom y Narrativa. Y está Libre, una cámara que mueves a mano. Todos menos Plana usan la profundidad real de tus capas y admiten cámara en mano en tres intensidades; en los automáticos ajustas además la velocidad y, menos en Narrativa, arrastras la escena para encuadrarla. La distancia focal va de 24 a 600 mm.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>¿Qué es la cámara Narrativa?</span><i aria-hidden="true"></i></summary>
@@ -1047,7 +1091,15 @@
             </details>
             <details class="qa">
               <summary><span>¿Qué efectos incluye?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Trece: Super Riso, trama riso, pixel art, profundidad de campo, grano de película, aberración cromática, niebla, brillo, viñeta, distorsión de lente, partículas, grunge y vibración de línea. Todos ajustables y combinables.</p></div></div>
+              <div class="qa-a"><div><p>Catorce: Super Riso, trama riso, pixel art, profundidad de campo, grano de película, aberración cromática, niebla, brillo, viñeta, distorsión de lente, partículas, grunge, vibración de línea y tinta viva. Todos ajustables y combinables.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Qué es Tinta viva?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Un efecto de Cine para los trazos hechos con Brush en modo Tinta. Los gordos y finos avanzan por la línea, como si la tinta siguiera corriendo por dentro, y la línea no se mueve de su sitio. Ajustas la fuerza, el tamaño de la mancha y el ritmo: continua, a 12 o a 4 poses por segundo. No cambia tu dibujo: al apagarlo vuelve el trazo de siempre. Sale en todo lo que exportas desde Cine, y en los vídeos la tinta cierra en bucle.</p></div></div>
+            </details>
+            <details class="qa">
+              <summary><span>¿Puedo elegir a qué distancia está cada capa?</span><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div><p>Sí, con Espacio. Es una ventana que enseña tus capas de pie, una detrás de otra: arrastras cada una hacia el fondo o hacia ti y la escena cambia mientras lo haces. Si no tocas nada, las capas se reparten solas. Se nota en Cine, en Diorama, en la mesa y en lo que exportas desde Cine; en Dibujar el lienzo sigue igual. Con «Repartir» vuelven todas a su sitio.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>¿Puedo usar los efectos sin el movimiento 3D?</span><i aria-hidden="true"></i></summary>
