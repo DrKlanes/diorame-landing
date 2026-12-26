@@ -51,6 +51,8 @@
     "Living ink: ink strokes that animate themselves, no frames needed",
     "Real-time riso, photocopy and stencil printing",
     "Import images and PSDs as layers",
+    "SVG import as an editable drawing",
+    "Vector copy and paste with other design apps",
     "Diorama mode: look into your drawing by tilting your phone or tablet",
     "Augmented reality: your drawing, layer by layer, on a real table",
     "Send a drawing to your phone by QR code or link, encrypted and direct",
@@ -346,7 +348,7 @@
       "name": "Can I import my drawings from other apps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Drag in up to 10 PNG, JPG or WebP images, or open a PSD, and each image or visible layer comes in as a Diorame layer, ordered by the number in the file name. If an image has no transparency, “Remove background” cuts it out with no AI. The eraser and “Paint inside” or “Paint behind” work on them, and in Cinema lens distortion bends them."
+        "text": "Yes. Drag in up to 10 PNG, JPG or WebP images, or open a PSD, and each image or visible layer comes in as a Diorame layer, ordered by the number in the file name. If an image has no transparency, “Remove background” cuts it out with no AI. The eraser and “Paint inside” or “Paint behind” work on them, and in Cinema lens distortion bends them. An SVG comes in as an editable drawing, and you can copy and paste vectors both ways with Illustrator, Figma and Affinity."
       }
     },
     {
@@ -597,7 +599,7 @@
               data-video="../assets/video/dibuja-brush.mp4" data-poster="../assets/img/dibuja-brush-poster.webp"
               data-alt="Timelapse of the same illustration: brush strokes add grass, texture and detail">
               <span class="tech-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.52 13.25C7.52 15.25 3.52 18.25 4.02 19.25C5.52 21.25 9.02 16.75 11.02 14.75M16.02 13.25L10.89 8.38L9.44 9.84C8.65 10.62 8.65 11.88 9.44 12.66L11.61 14.84C12.39 15.62 13.65 15.62 14.44 14.84L16.02 13.25ZM16.02 13.25L20.02 9.25L15.02 4.25L10.52 8.75M14.52 8.25L16.52 6.25"/></svg> Brush</span>
-              <span class="tech-desc"><span>Flowing, uniform or ink strokes, with a thickness you can change later. It brings the grass, the texture and the detail.</span></span>
+              <span class="tech-desc"><span>Flowing, uniform or ink strokes, with a thickness you can change later. It brings the grass, the texture and the detail. Smoothing gives you a long, clean line, and “Clean ink” keeps the thick and thin of ink with a smooth edge.</span></span>
             </button>
             <p class="sr-about">Plus: eraser, text with 5 custom fonts, layer moving and fixed colour palettes. Need a clean circle? Hold the end of the stroke still and you get a <a href="#perfect-shapes">perfect shape</a>. The constraints are part of the design, not a limit. Export to PNG, SVG or video, or save your project as a .dior file.</p>
           </div>
@@ -670,7 +672,7 @@
           </div>
           <div class="cine-col rv">
             <h3 class="h-3">Cinema video, no screen recording</h3>
-            <p>It renders frame by frame, with no stutter and Super Riso at full quality. You pick duration, 30 or 60 fps, size, quality (Standard, Maximum or Social, lighter for sharing) and the Format you framed.</p>
+            <p>It renders frame by frame, with no stutter and Super Riso at full quality. You pick duration, 30 or 60 fps, size, quality (Standard, Maximum or Social, lighter for sharing) and the Format you framed. With Narrative, “Full tour” renders the whole journey as a loop.</p>
             <p class="cine-star"><span class="hand">Record take</span>, with the Free camera: move the camera by hand, tweak whatever you like and, when you stop, Diorame renders your take as a video. No cursor, no interface, no stutter. Up to 60 seconds.</p>
           </div>
         </div>
@@ -812,20 +814,22 @@
                 <source src="../assets/video/importa-paisaje.webm" type="video/webm">
                 <source src="../assets/video/importa-paisaje.mp4" type="video/mp4">
               </video>
-              <span class="plate-tag">PSD and PNG</span>
+              <span class="plate-tag">PSD, PNG and SVG</span>
             </div>
-            <h3 class="h-2">Import<small>Your drawings from other apps, as layers.</small></h3>
-            <p>Draw wherever you like. Drag in your images or a PSD and each one comes into Diorame as a layer, with its own depth. What comes next (camera, focus, effects, printing) you already know.</p>
+            <h3 class="h-2">Import<small>Your drawings from other apps, brought in.</small></h3>
+            <p>Draw wherever you like. Drag in your images or a PSD and each one comes into Diorame as a layer, with its own depth. What comes next (camera, focus, effects, printing) you already know. An SVG comes in as an editable drawing, not a picture, and copy and paste takes your vectors there and back.</p>
             <details class="qa">
               <summary><span>How to import</span><i aria-hidden="true"></i></summary>
               <ol class="steps">
-                <li><b>Drop several at once.</b> Drag them onto the window or pick them with Shift in “Import image”. PNG, JPG or WebP, up to 10 per drawing, one per layer. They arrive in the order of the number in the file name: 1 at the bottom, 2 on top of it, and so on.</li>
+                <li><b>Drop several at once.</b> Drag them onto the window or pick them with Shift in “Import image or SVG”. PNG, JPG or WebP, up to 10 per drawing, one per layer. They arrive in the order of the number in the file name: 1 at the bottom, 2 on top of it, and so on.</li>
                 <li><b>Or open a PSD.</b> Every visible layer or group becomes a Diorame layer, in its place. Hidden layers, opacity and masks are respected. Layer styles and adjustment layers are lost, and it tells you so. If it has more than 10 layers, it tells you that too and imports nothing.</li>
+                <li><b>Or bring in an SVG.</b> Logos, outlined text and illustrations come in as shapes you can erase, move and paint, sharp at any zoom. Each top group is a layer. Gradients arrive as a single colour and text that is not outlined stays out, and it tells you so.</li>
+                <li><b>Or copy and paste.</b> With Illustrator, Figma and Affinity, both ways: copy a layer or the whole drawing and it arrives as vectors. What you brought from them goes back with its original nodes if you only moved, rotated, scaled or recoloured it. From Figma, use “Copy as SVG”.</li>
                 <li><b>Remove the background, no AI.</b> If the image has no transparency, a panel lets you set the tolerance, the edges and the inner holes, clear specks and crop to the drawing. You see the result before you apply it.</li>
                 <li><b>Keep drawing on top.</b> The eraser, “Paint inside” and “Paint behind” work on images, and so do Blob and Brush. In Cinema, lens distortion bends them like the rest of the drawing.</li>
               </ol>
               <dl class="specs">
-                <div><dt>Formats</dt><dd>PNG, JPG, WebP and PSD</dd></div>
+                <div><dt>Formats</dt><dd>PNG, JPG, WebP, PSD and SVG</dd></div>
                 <div><dt>Limit</dt><dd>10 images per drawing, up to 2048 px a side</dd></div>
                 <div><dt>Order</dt><dd>By the number in the file name</dd></div>
                 <div><dt>Background</dt><dd>Remove background, no AI</dd></div>
@@ -941,7 +945,7 @@
               <figcaption class="qs-cap" aria-hidden="true"><span class="c1">Draw and hold the end still…</span><span class="c2">…and the shape cleans itself up.</span><span class="c3">With <span class="qs-key">Shift</span>, perfect.</span></figcaption>
             </figure>
             <h3 class="h-2">Perfect shapes<small>You draw freehand, it comes out clean.</small></h3>
-            <p>With Blob or Brush, draw a line, a box or an oval by hand and hold the end of the stroke still. Diorame turns it into clean geometry.</p>
+            <p>With Blob or Brush, draw a line, a box or an oval by hand and hold the end of the stroke still. Diorame turns it into clean geometry. With the eraser, it cuts a clean window onto the layers behind.</p>
             <details class="qa">
               <summary><span>How to do it</span><i aria-hidden="true"></i></summary>
               <ol class="steps">
@@ -1076,7 +1080,7 @@
             </details>
             <details class="qa">
               <summary><span>Can I import my drawings from other apps?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Yes. Drag in up to 10 PNG, JPG or WebP images, or open a PSD, and each image or visible layer comes in as a Diorame layer, ordered by the number in the file name. If an image has no transparency, “Remove background” cuts it out with no AI. The eraser and “Paint inside” or “Paint behind” work on them, and in Cinema lens distortion bends them.</p></div></div>
+              <div class="qa-a"><div><p>Yes. Drag in up to 10 PNG, JPG or WebP images, or open a PSD, and each image or visible layer comes in as a Diorame layer, ordered by the number in the file name. If an image has no transparency, “Remove background” cuts it out with no AI. The eraser and “Paint inside” or “Paint behind” work on them, and in Cinema lens distortion bends them. An SVG comes in as an editable drawing, and you can copy and paste vectors both ways with Illustrator, Figma and Affinity.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-cinema">

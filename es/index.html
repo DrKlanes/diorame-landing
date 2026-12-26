@@ -51,6 +51,8 @@
     "Tinta viva: los trazos de tinta se animan solos, sin fotogramas",
     "Impresión riso, fotocopia y stencil en tiempo real",
     "Importación de imágenes y PSD como capas",
+    "Importación de SVG como dibujo editable",
+    "Copiar y pegar vectores con otras apps de diseño",
     "Modo Diorama: ver el dibujo inclinando el móvil o la tablet",
     "Realidad aumentada: el dibujo, capa por capa, sobre una mesa de verdad",
     "Envío del dibujo al móvil por código QR o enlace, cifrado y directo",
@@ -218,7 +220,7 @@
       "name": "¿Qué es la cámara Narrativa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Un movimiento que anima tu dibujo solo. En vez de un recorrido fijo, lee tus capas y compone un travelling que viaja por ellas de fondo a frente, deteniéndose en cada una. Cada dibujo genera su propia ruta. Con profundidad de campo, el foco viaja con la cámara. Un clic, cero configuración."
+        "text": "Un movimiento que anima tu dibujo solo. En vez de un recorrido fijo, lee tus capas y compone un travelling que viaja por ellas de fondo a frente, deteniéndose en cada una. Cada dibujo genera su propia ruta. Con profundidad de campo, el foco viaja con la cámara. Un clic, cero configuración. Al exportar vídeo, «Recorrido» saca el viaje entero en un bucle."
       }
     },
     {
@@ -346,7 +348,7 @@
       "name": "¿Puedo importar mis dibujos de otras apps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Arrastra hasta 10 imágenes PNG, JPG o WebP, o abre un PSD, y cada imagen o capa visible entra como una capa de Diorame, ordenadas por el número del nombre. Si una imagen no tiene transparencia, «Quitar fondo» la recorta sin IA. La goma y «Pintar dentro» o «Pintar detrás» actúan sobre ellas, y en Cine la distorsión de lente las curva."
+        "text": "Sí. Arrastra hasta 10 imágenes PNG, JPG o WebP, o abre un PSD, y cada imagen o capa visible entra como una capa de Diorame, ordenadas por el número del nombre. Si una imagen no tiene transparencia, «Quitar fondo» la recorta sin IA. La goma y «Pintar dentro» o «Pintar detrás» actúan sobre ellas, y en Cine la distorsión de lente las curva. Un SVG entra como dibujo editable, y con Illustrator, Figma y Affinity puedes copiar y pegar vectores en los dos sentidos."
       }
     },
     {
@@ -597,7 +599,7 @@
               data-video="../assets/video/dibuja-brush.mp4" data-poster="../assets/img/dibuja-brush-poster.webp"
               data-alt="Timelapse de la misma ilustración: los trazos de pincel añaden hierba, texturas y detalles">
               <span class="tech-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.52 13.25C7.52 15.25 3.52 18.25 4.02 19.25C5.52 21.25 9.02 16.75 11.02 14.75M16.02 13.25L10.89 8.38L9.44 9.84C8.65 10.62 8.65 11.88 9.44 12.66L11.61 14.84C12.39 15.62 13.65 15.62 14.44 14.84L16.02 13.25ZM16.02 13.25L20.02 9.25L15.02 4.25L10.52 8.75M14.52 8.25L16.52 6.25"/></svg> Brush</span>
-              <span class="tech-desc"><span>Trazos fluidos, uniformes o de tinta, con un grosor que puedes cambiar después. Es lo que da la hierba, las texturas y el detalle.</span></span>
+              <span class="tech-desc"><span>Trazos fluidos, uniformes o de tinta, con un grosor que puedes cambiar después. Es lo que da la hierba, las texturas y el detalle. Con Suavizado la línea sale larga y limpia, y «Tinta limpia» deja los gordos y finos de la tinta con el borde liso.</span></span>
             </button>
             <p class="sr-about">Y además: borrador, texto con 5 fuentes propias, mover capas y paletas de color fijas. ¿Un círculo limpio? Deja quieto el final del trazo y sale una <a href="#formas-perfectas">forma perfecta</a>. Las restricciones son parte del diseño, no un límite. Exporta a PNG, SVG o vídeo, o guarda tu proyecto en un archivo .dior.</p>
           </div>
@@ -670,7 +672,7 @@
           </div>
           <div class="cine-col rv">
             <h3 class="h-3">Vídeo de Cine, sin grabar la pantalla</h3>
-            <p>Se renderiza fotograma a fotograma, sin tirones y con Super Riso a calidad completa. Eliges duración, 30 o 60 fps, tamaño, calidad (Estándar, Máxima o Redes, más ligera para compartir) y el Formato que hayas encuadrado.</p>
+            <p>Se renderiza fotograma a fotograma, sin tirones y con Super Riso a calidad completa. Eliges duración, 30 o 60 fps, tamaño, calidad (Estándar, Máxima o Redes, más ligera para compartir) y el Formato que hayas encuadrado. Con Narrativa, «Recorrido» saca el viaje entero en un bucle.</p>
             <p class="cine-star"><span class="hand">Grabar toma</span>, con la cámara Libre: mueves la cámara a mano, ajustas lo que quieras y, al parar, Diorame renderiza tu toma como vídeo. Sin cursor, sin interfaz y sin tirones. Hasta 60 segundos.</p>
           </div>
         </div>
@@ -812,20 +814,22 @@
                 <source src="../assets/video/importa-paisaje.webm" type="video/webm">
                 <source src="../assets/video/importa-paisaje.mp4" type="video/mp4">
               </video>
-              <span class="plate-tag">PSD y PNG</span>
+              <span class="plate-tag">PSD, PNG y SVG</span>
             </div>
-            <h3 class="h-2">Importa<small>Tus dibujos de otras apps, como capas.</small></h3>
-            <p>Dibuja donde quieras. Arrastra tus imágenes o un PSD y cada una entra en Diorame como una capa, con su propia profundidad. Lo que sigue (cámara, foco, efectos, impresión) ya lo conoces.</p>
+            <h3 class="h-2">Importa<small>Tus dibujos de otras apps, dentro.</small></h3>
+            <p>Dibuja donde quieras. Arrastra tus imágenes o un PSD y cada una entra en Diorame como una capa, con su propia profundidad. Lo que sigue (cámara, foco, efectos, impresión) ya lo conoces. Un SVG entra como dibujo editable, no como foto, y con copiar y pegar tus vectores van y vuelven.</p>
             <details class="qa">
               <summary><span>Cómo se importa</span><i aria-hidden="true"></i></summary>
               <ol class="steps">
-                <li><b>Suelta varias a la vez.</b> Arrástralas a la ventana o elígelas con Mayús en «Importar imagen». PNG, JPG o WebP, hasta 10 por dibujo, una por capa. Entran ordenadas por el número del nombre: la 1 abajo, la 2 encima, y así.</li>
+                <li><b>Suelta varias a la vez.</b> Arrástralas a la ventana o elígelas con Mayús en «Importar imagen o SVG». PNG, JPG o WebP, hasta 10 por dibujo, una por capa. Entran ordenadas por el número del nombre: la 1 abajo, la 2 encima, y así.</li>
                 <li><b>O abre un PSD.</b> Cada capa o grupo visible pasa a ser una capa de Diorame, en su sitio. Se respetan las capas ocultas, la opacidad y las máscaras. Los estilos de capa y las capas de ajuste se pierden, y te avisa. Si trae más de 10 capas, también te avisa y no importa nada.</li>
+                <li><b>O trae un SVG.</b> Logos, texto en contornos e ilustraciones entran como formas que puedes borrar, mover y pintar, nítidas a cualquier zoom. Cada grupo principal es una capa. Los degradados entran con un solo color y el texto sin trazar no entra, y te avisa.</li>
+                <li><b>O copia y pega.</b> Con Illustrator, Figma y Affinity, en los dos sentidos: copia una capa o el dibujo entero y llega como vector. Lo que trajiste de ellas vuelve con sus nodos originales si solo lo has movido, girado, escalado o cambiado de color. Desde Figma, usa «Copiar como SVG».</li>
                 <li><b>Quita el fondo, sin IA.</b> Si la imagen no tiene transparencia, un panel te deja ajustar la tolerancia, los bordes y los huecos interiores, limpiar migas y recortar al dibujo. Ves el resultado antes de aplicarlo.</li>
                 <li><b>Sigue dibujando encima.</b> La goma, «Pintar dentro» y «Pintar detrás» actúan sobre las imágenes, y Blob y Brush también. En Cine la distorsión de lente las curva como al resto del dibujo.</li>
               </ol>
               <dl class="specs">
-                <div><dt>Formatos</dt><dd>PNG, JPG, WebP y PSD</dd></div>
+                <div><dt>Formatos</dt><dd>PNG, JPG, WebP, PSD y SVG</dd></div>
                 <div><dt>Límite</dt><dd>10 imágenes por dibujo, hasta 2048 px de lado</dd></div>
                 <div><dt>Orden</dt><dd>Por el número del nombre</dd></div>
                 <div><dt>Fondo</dt><dd>Quitar fondo, sin IA</dd></div>
@@ -941,7 +945,7 @@
               <figcaption class="qs-cap" aria-hidden="true"><span class="c1">Dibuja y deja quieto el final…</span><span class="c2">…y la forma se limpia sola.</span><span class="c3">Con <span class="qs-key">Mayús</span>, perfecta.</span></figcaption>
             </figure>
             <h3 class="h-2">Formas perfectas<small>Dibujas a pulso, sale limpio.</small></h3>
-            <p>Con Blob o Brush, dibuja a mano una línea, una caja o un óvalo y deja quieto el final del trazo. Diorame lo convierte en geometría limpia.</p>
+            <p>Con Blob o Brush, dibuja a mano una línea, una caja o un óvalo y deja quieto el final del trazo. Diorame lo convierte en geometría limpia. Con el borrador, abre una ventana limpia a las capas de detrás.</p>
             <details class="qa">
               <summary><span>Cómo se hace</span><i aria-hidden="true"></i></summary>
               <ol class="steps">
@@ -1076,7 +1080,7 @@
             </details>
             <details class="qa">
               <summary><span>¿Puedo importar mis dibujos de otras apps?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Sí. Arrastra hasta 10 imágenes PNG, JPG o WebP, o abre un PSD, y cada imagen o capa visible entra como una capa de Diorame, ordenadas por el número del nombre. Si una imagen no tiene transparencia, «Quitar fondo» la recorta sin IA. La goma y «Pintar dentro» o «Pintar detrás» actúan sobre ellas, y en Cine la distorsión de lente las curva.</p></div></div>
+              <div class="qa-a"><div><p>Sí. Arrastra hasta 10 imágenes PNG, JPG o WebP, o abre un PSD, y cada imagen o capa visible entra como una capa de Diorame, ordenadas por el número del nombre. Si una imagen no tiene transparencia, «Quitar fondo» la recorta sin IA. La goma y «Pintar dentro» o «Pintar detrás» actúan sobre ellas, y en Cine la distorsión de lente las curva. Un SVG entra como dibujo editable, y con Illustrator, Figma y Affinity puedes copiar y pegar vectores en los dos sentidos.</p></div></div>
             </details>
           </div>
           <div class="faq-group" id="faq-cine">
@@ -1087,7 +1091,7 @@
             </details>
             <details class="qa">
               <summary><span>¿Qué es la cámara Narrativa?</span><i aria-hidden="true"></i></summary>
-              <div class="qa-a"><div><p>Un movimiento que anima tu dibujo solo. En vez de un recorrido fijo, lee tus capas y compone un travelling que viaja por ellas de fondo a frente, deteniéndose en cada una. Cada dibujo genera su propia ruta. Con profundidad de campo, el foco viaja con la cámara. Un clic, cero configuración.</p></div></div>
+              <div class="qa-a"><div><p>Un movimiento que anima tu dibujo solo. En vez de un recorrido fijo, lee tus capas y compone un travelling que viaja por ellas de fondo a frente, deteniéndose en cada una. Cada dibujo genera su propia ruta. Con profundidad de campo, el foco viaja con la cámara. Un clic, cero configuración. Al exportar vídeo, «Recorrido» saca el viaje entero en un bucle.</p></div></div>
             </details>
             <details class="qa">
               <summary><span>¿Qué efectos incluye?</span><i aria-hidden="true"></i></summary>
