@@ -47,7 +47,7 @@ Pushing to `main` runs `deploy.yml`, which publishes the repository root to the 
 
 ## Copy and design rules
 
-- Spanish of Spain; no long dash; Diorame is free forever (say "úsalo", never "pruébalo"); no version numbers.
+- Spanish of Spain; no long dash; Diorame is free forever (say "úsalo", never "pruébalo"); no version numbers. The licence (CC BY-NC-SA) bars commercial use: say "código público" / "source-available", never "código abierto" / "open source".
 - Accent `#9a0ff8`, pill buttons, paper and ink look, hand-made feel. Tokens are in the first lines of `assets/site.css`.
 - Phones cannot draw (say so), but they can view: the Diorama section and its FAQ say that a phone is the place to look at a drawing as a diorama. Privacy wording for the transfer ("Send to phone"): encrypted, direct from device to device, no Diorame server holds the drawing; the two devices find each other through public third-party servers. Copy it from the app's `viewer.send.*` strings, never stronger.
 - Augmented reality ("Ponerlo en la mesa" / "Put it on your table") is part of Diorama: a sentence, a step and half of the picture in its card (`.duo`: the viewer "in your hand" on the left, the table on the right, in the same 4:3 space as the other cards), a FAQ, and the phone page with the same clip. It completes the phone viewer, it does not replace it or go before it. Never a section of its own. Where it works (iPhone and iPad in Safari or Chrome; Android in Chrome with ARCore) and what it says about the camera come from the app's `viewer.table.*` strings.
